@@ -1,0 +1,6393 @@
+[
+  {
+    "id": "book-001",
+    "slug": "sessiz-mektuplar-1",
+    "title": "Sessiz Mektuplar",
+    "subtitle": "Edebiyat Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-4",
+    "authorName": "Eylül Demirtaş",
+    "authorSlug": "eylul-demirtas",
+    "publisherId": "pub-2",
+    "publisherName": "Boğaziçi Kitap",
+    "publisherSlug": "bogazici-kitap",
+    "categoryIds": [
+      "cat-1",
+      "cat-2"
+    ],
+    "primaryCategorySlug": "edebiyat",
+    "coverImage": "/covers/book-001.svg",
+    "gallery": [
+      "/covers/book-001.svg"
+    ],
+    "listPrice": 137,
+    "price": 116.45,
+    "discountRate": 15,
+    "rating": 4.3,
+    "reviewCount": 31,
+    "pageCount": 135,
+    "publishYear": 2017,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051000137",
+    "description": "Sessiz Mektuplar, Eylül Demirtaş tarafından kaleme alınan ve Boğaziçi Kitap etiketiyle okurlarla buluşan sürükleyici bir edebiyat eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 13,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": true,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-001-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 116.45,
+        "listPrice": 137,
+        "stock": 13,
+        "isbn": "9786051000137"
+      },
+      {
+        "id": "book-001-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 161.45,
+        "listPrice": 197,
+        "stock": 6,
+        "isbn": "9786051000137-C"
+      }
+    ]
+  },
+  {
+    "id": "book-002",
+    "slug": "uzak-defterler-2",
+    "title": "Uzak Defterler",
+    "subtitle": "Edebiyat Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-8",
+    "authorName": "Aslı Aydın",
+    "authorSlug": "asli-aydin",
+    "publisherId": "pub-5",
+    "publisherName": "Gölge Kitabevi",
+    "publisherSlug": "golge-kitabevi",
+    "categoryIds": [
+      "cat-1",
+      "cat-2"
+    ],
+    "primaryCategorySlug": "edebiyat",
+    "coverImage": "/covers/book-002.svg",
+    "gallery": [
+      "/covers/book-002.svg"
+    ],
+    "listPrice": 154,
+    "price": 123.2,
+    "discountRate": 20,
+    "rating": 3.6,
+    "reviewCount": 50,
+    "pageCount": 158,
+    "publishYear": 2018,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051000274",
+    "description": "Uzak Defterler, Aslı Aydın tarafından kaleme alınan ve Gölge Kitabevi etiketiyle okurlarla buluşan sürükleyici bir edebiyat eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 18,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-002-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 123.2,
+        "listPrice": 154,
+        "stock": 18,
+        "isbn": "9786051000274"
+      },
+      {
+        "id": "book-002-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 168.2,
+        "listPrice": 214,
+        "stock": 9,
+        "isbn": "9786051000274-C"
+      }
+    ]
+  },
+  {
+    "id": "book-003",
+    "slug": "gumus-anlatilar-3",
+    "title": "Gümüş Anlatılar",
+    "subtitle": "Edebiyat Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-12",
+    "authorName": "İrem Koç",
+    "authorSlug": "i-rem-koc",
+    "publisherId": "pub-8",
+    "publisherName": "Nar Kitap",
+    "publisherSlug": "nar-kitap",
+    "categoryIds": [
+      "cat-1",
+      "cat-2"
+    ],
+    "primaryCategorySlug": "edebiyat",
+    "coverImage": "/covers/book-003.svg",
+    "gallery": [
+      "/covers/book-003.svg"
+    ],
+    "listPrice": 171,
+    "price": 128.25,
+    "discountRate": 25,
+    "rating": 4.3,
+    "reviewCount": 69,
+    "pageCount": 181,
+    "publishYear": 2019,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051000411",
+    "description": "Gümüş Anlatılar, İrem Koç tarafından kaleme alınan ve Nar Kitap etiketiyle okurlarla buluşan sürükleyici bir edebiyat eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 23,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-003-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 128.25,
+        "listPrice": 171,
+        "stock": 23,
+        "isbn": "9786051000411"
+      },
+      {
+        "id": "book-003-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 173.25,
+        "listPrice": 231,
+        "stock": 11,
+        "isbn": "9786051000411-C"
+      }
+    ]
+  },
+  {
+    "id": "book-004",
+    "slug": "sonsuz-golgeler-4",
+    "title": "Sonsuz Gölgeler",
+    "subtitle": "Edebiyat Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-16",
+    "authorName": "Derya Kaplan",
+    "authorSlug": "derya-kaplan",
+    "publisherId": "pub-1",
+    "publisherName": "Anadolu Yayınları",
+    "publisherSlug": "anadolu-yayinlari",
+    "categoryIds": [
+      "cat-1",
+      "cat-2"
+    ],
+    "primaryCategorySlug": "edebiyat",
+    "coverImage": "/covers/book-004.svg",
+    "gallery": [
+      "/covers/book-004.svg"
+    ],
+    "listPrice": 188,
+    "price": 131.6,
+    "discountRate": 30,
+    "rating": 3.6,
+    "reviewCount": 88,
+    "pageCount": 204,
+    "publishYear": 2020,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051000548",
+    "description": "Sonsuz Gölgeler, Derya Kaplan tarafından kaleme alınan ve Anadolu Yayınları etiketiyle okurlarla buluşan sürükleyici bir edebiyat eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 28,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-004-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 131.6,
+        "listPrice": 188,
+        "stock": 28,
+        "isbn": "9786051000548"
+      },
+      {
+        "id": "book-004-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 176.6,
+        "listPrice": 248,
+        "stock": 14,
+        "isbn": "9786051000548-C"
+      }
+    ]
+  },
+  {
+    "id": "book-005",
+    "slug": "kucuk-kiyilar-5",
+    "title": "Küçük Kıyılar",
+    "subtitle": "Edebiyat Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-4",
+    "authorName": "Eylül Demirtaş",
+    "authorSlug": "eylul-demirtas",
+    "publisherId": "pub-4",
+    "publisherName": "Deniz Edebiyat",
+    "publisherSlug": "deniz-edebiyat",
+    "categoryIds": [
+      "cat-1",
+      "cat-2"
+    ],
+    "primaryCategorySlug": "edebiyat",
+    "coverImage": "/covers/book-005.svg",
+    "gallery": [
+      "/covers/book-005.svg"
+    ],
+    "listPrice": 205,
+    "price": 133.25,
+    "discountRate": 35,
+    "rating": 4.3,
+    "reviewCount": 107,
+    "pageCount": 227,
+    "publishYear": 2021,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051000685",
+    "description": "Küçük Kıyılar, Eylül Demirtaş tarafından kaleme alınan ve Deniz Edebiyat etiketiyle okurlarla buluşan sürükleyici bir edebiyat eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 33,
+    "isBestseller": true,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Çok Satan",
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-005-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 133.25,
+        "listPrice": 205,
+        "stock": 33,
+        "isbn": "9786051000685"
+      },
+      {
+        "id": "book-005-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 178.25,
+        "listPrice": 265,
+        "stock": 16,
+        "isbn": "9786051000685-C"
+      }
+    ]
+  },
+  {
+    "id": "book-006",
+    "slug": "eski-i-zler-6",
+    "title": "Eski İzler",
+    "subtitle": "Edebiyat Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-8",
+    "authorName": "Aslı Aydın",
+    "authorSlug": "asli-aydin",
+    "publisherId": "pub-7",
+    "publisherName": "Mavi Kalem",
+    "publisherSlug": "mavi-kalem",
+    "categoryIds": [
+      "cat-1",
+      "cat-2"
+    ],
+    "primaryCategorySlug": "edebiyat",
+    "coverImage": "/covers/book-006.svg",
+    "gallery": [
+      "/covers/book-006.svg"
+    ],
+    "listPrice": 222,
+    "price": 133.2,
+    "discountRate": 40,
+    "rating": 3.6,
+    "reviewCount": 126,
+    "pageCount": 250,
+    "publishYear": 2022,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051000822",
+    "description": "Eski İzler, Aslı Aydın tarafından kaleme alınan ve Mavi Kalem etiketiyle okurlarla buluşan sürükleyici bir edebiyat eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 38,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-006-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 133.2,
+        "listPrice": 222,
+        "stock": 38,
+        "isbn": "9786051000822"
+      },
+      {
+        "id": "book-006-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 178.2,
+        "listPrice": 282,
+        "stock": 19,
+        "isbn": "9786051000822-C"
+      }
+    ]
+  },
+  {
+    "id": "book-007",
+    "slug": "kirik-gunlukler-7",
+    "title": "Kırık Günlükler",
+    "subtitle": "Edebiyat Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-12",
+    "authorName": "İrem Koç",
+    "authorSlug": "i-rem-koc",
+    "publisherId": "pub-10",
+    "publisherName": "Zirve Yayınları",
+    "publisherSlug": "zirve-yayinlari",
+    "categoryIds": [
+      "cat-1",
+      "cat-2"
+    ],
+    "primaryCategorySlug": "edebiyat",
+    "coverImage": "/covers/book-007.svg",
+    "gallery": [
+      "/covers/book-007.svg"
+    ],
+    "listPrice": 239,
+    "price": 215.1,
+    "discountRate": 10,
+    "rating": 4.3,
+    "reviewCount": 145,
+    "pageCount": 273,
+    "publishYear": 2023,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051000959",
+    "description": "Kırık Günlükler, İrem Koç tarafından kaleme alınan ve Zirve Yayınları etiketiyle okurlarla buluşan sürükleyici bir edebiyat eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 43,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-007-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 215.1,
+        "listPrice": 239,
+        "stock": 43,
+        "isbn": "9786051000959"
+      },
+      {
+        "id": "book-007-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 260.1,
+        "listPrice": 299,
+        "stock": 21,
+        "isbn": "9786051000959-C"
+      }
+    ]
+  },
+  {
+    "id": "book-008",
+    "slug": "yuksek-yollar-8",
+    "title": "Yüksek Yollar",
+    "subtitle": "Edebiyat Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-16",
+    "authorName": "Derya Kaplan",
+    "authorSlug": "derya-kaplan",
+    "publisherId": "pub-3",
+    "publisherName": "Çınar Basım",
+    "publisherSlug": "cinar-basim",
+    "categoryIds": [
+      "cat-1",
+      "cat-2"
+    ],
+    "primaryCategorySlug": "edebiyat",
+    "coverImage": "/covers/book-008.svg",
+    "gallery": [
+      "/covers/book-008.svg"
+    ],
+    "listPrice": 256,
+    "price": 217.6,
+    "discountRate": 15,
+    "rating": 3.6,
+    "reviewCount": 164,
+    "pageCount": 296,
+    "publishYear": 2024,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051001096",
+    "description": "Yüksek Yollar, Derya Kaplan tarafından kaleme alınan ve Çınar Basım etiketiyle okurlarla buluşan sürükleyici bir edebiyat eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 48,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-008-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 217.6,
+        "listPrice": 256,
+        "stock": 48,
+        "isbn": "9786051001096"
+      },
+      {
+        "id": "book-008-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 262.6,
+        "listPrice": 316,
+        "stock": 24,
+        "isbn": "9786051001096-C"
+      }
+    ]
+  },
+  {
+    "id": "book-009",
+    "slug": "sicak-pencereler-9",
+    "title": "Sıcak Pencereler",
+    "subtitle": "Edebiyat Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-4",
+    "authorName": "Eylül Demirtaş",
+    "authorSlug": "eylul-demirtas",
+    "publisherId": "pub-6",
+    "publisherName": "Kale Yayınları",
+    "publisherSlug": "kale-yayinlari",
+    "categoryIds": [
+      "cat-1",
+      "cat-2"
+    ],
+    "primaryCategorySlug": "edebiyat",
+    "coverImage": "/covers/book-009.svg",
+    "gallery": [
+      "/covers/book-009.svg"
+    ],
+    "listPrice": 273,
+    "price": 218.4,
+    "discountRate": 20,
+    "rating": 4.3,
+    "reviewCount": 183,
+    "pageCount": 319,
+    "publishYear": 2025,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051001233",
+    "description": "Sıcak Pencereler, Eylül Demirtaş tarafından kaleme alınan ve Kale Yayınları etiketiyle okurlarla buluşan sürükleyici bir edebiyat eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 53,
+    "isBestseller": false,
+    "isNewRelease": true,
+    "isFeatured": false,
+    "badges": [
+      "Yeni"
+    ],
+    "variants": [
+      {
+        "id": "book-009-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 218.4,
+        "listPrice": 273,
+        "stock": 53,
+        "isbn": "9786051001233"
+      },
+      {
+        "id": "book-009-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 263.4,
+        "listPrice": 333,
+        "stock": 26,
+        "isbn": "9786051001233-C"
+      }
+    ]
+  },
+  {
+    "id": "book-010",
+    "slug": "gizli-sehir-10",
+    "title": "Gizli Şehir",
+    "subtitle": "Roman Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-15",
+    "authorName": "Onur Güneş",
+    "authorSlug": "onur-gunes",
+    "publisherId": "pub-1",
+    "publisherName": "Anadolu Yayınları",
+    "publisherSlug": "anadolu-yayinlari",
+    "categoryIds": [
+      "cat-2",
+      "cat-3"
+    ],
+    "primaryCategorySlug": "roman",
+    "coverImage": "/covers/book-010.svg",
+    "gallery": [
+      "/covers/book-010.svg"
+    ],
+    "listPrice": 290,
+    "price": 217.5,
+    "discountRate": 25,
+    "rating": 3.6,
+    "reviewCount": 202,
+    "pageCount": 342,
+    "publishYear": 2026,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051001370",
+    "description": "Gizli Şehir, Onur Güneş tarafından kaleme alınan ve Anadolu Yayınları etiketiyle okurlarla buluşan sürükleyici bir roman eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 58,
+    "isBestseller": true,
+    "isNewRelease": true,
+    "isFeatured": true,
+    "badges": [
+      "Çok Satan",
+      "Yeni"
+    ],
+    "variants": [
+      {
+        "id": "book-010-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 217.5,
+        "listPrice": 290,
+        "stock": 58,
+        "isbn": "9786051001370"
+      },
+      {
+        "id": "book-010-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 262.5,
+        "listPrice": 350,
+        "stock": 29,
+        "isbn": "9786051001370-C"
+      }
+    ]
+  },
+  {
+    "id": "book-011",
+    "slug": "yeni-ev-11",
+    "title": "Yeni Ev",
+    "subtitle": "Roman Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-3",
+    "authorName": "Kerem Yalçın",
+    "authorSlug": "kerem-yalcin",
+    "publisherId": "pub-4",
+    "publisherName": "Deniz Edebiyat",
+    "publisherSlug": "deniz-edebiyat",
+    "categoryIds": [
+      "cat-2",
+      "cat-3"
+    ],
+    "primaryCategorySlug": "roman",
+    "coverImage": "/covers/book-011.svg",
+    "gallery": [
+      "/covers/book-011.svg"
+    ],
+    "listPrice": 307,
+    "price": 214.9,
+    "discountRate": 30,
+    "rating": 4.3,
+    "reviewCount": 221,
+    "pageCount": 365,
+    "publishYear": 2016,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051001507",
+    "description": "Yeni Ev, Kerem Yalçın tarafından kaleme alınan ve Deniz Edebiyat etiketiyle okurlarla buluşan sürükleyici bir roman eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 63,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-011-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 214.9,
+        "listPrice": 307,
+        "stock": 63,
+        "isbn": "9786051001507"
+      },
+      {
+        "id": "book-011-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 259.9,
+        "listPrice": 367,
+        "stock": 31,
+        "isbn": "9786051001507-C"
+      }
+    ]
+  },
+  {
+    "id": "book-012",
+    "slug": "derin-kopru-12",
+    "title": "Derin Köprü",
+    "subtitle": "Roman Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-7",
+    "authorName": "Burak Şahin",
+    "authorSlug": "burak-sahin",
+    "publisherId": "pub-7",
+    "publisherName": "Mavi Kalem",
+    "publisherSlug": "mavi-kalem",
+    "categoryIds": [
+      "cat-2",
+      "cat-3"
+    ],
+    "primaryCategorySlug": "roman",
+    "coverImage": "/covers/book-012.svg",
+    "gallery": [
+      "/covers/book-012.svg"
+    ],
+    "listPrice": 324,
+    "price": 210.6,
+    "discountRate": 35,
+    "rating": 3.6,
+    "reviewCount": 240,
+    "pageCount": 388,
+    "publishYear": 2017,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051001644",
+    "description": "Derin Köprü, Burak Şahin tarafından kaleme alınan ve Mavi Kalem etiketiyle okurlarla buluşan sürükleyici bir roman eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 8,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-012-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 210.6,
+        "listPrice": 324,
+        "stock": 8,
+        "isbn": "9786051001644"
+      },
+      {
+        "id": "book-012-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 255.6,
+        "listPrice": 384,
+        "stock": 4,
+        "isbn": "9786051001644-C"
+      }
+    ]
+  },
+  {
+    "id": "book-013",
+    "slug": "soguk-tren-13",
+    "title": "Soğuk Tren",
+    "subtitle": "Roman Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-11",
+    "authorName": "Kaan Çetin",
+    "authorSlug": "kaan-cetin",
+    "publisherId": "pub-10",
+    "publisherName": "Zirve Yayınları",
+    "publisherSlug": "zirve-yayinlari",
+    "categoryIds": [
+      "cat-2",
+      "cat-3"
+    ],
+    "primaryCategorySlug": "roman",
+    "coverImage": "/covers/book-013.svg",
+    "gallery": [
+      "/covers/book-013.svg"
+    ],
+    "listPrice": 341,
+    "price": 204.6,
+    "discountRate": 40,
+    "rating": 4.3,
+    "reviewCount": 259,
+    "pageCount": 411,
+    "publishYear": 2018,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051001781",
+    "description": "Soğuk Tren, Kaan Çetin tarafından kaleme alınan ve Zirve Yayınları etiketiyle okurlarla buluşan sürükleyici bir roman eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 13,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-013-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 204.6,
+        "listPrice": 341,
+        "stock": 13,
+        "isbn": "9786051001781"
+      },
+      {
+        "id": "book-013-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 249.6,
+        "listPrice": 401,
+        "stock": 6,
+        "isbn": "9786051001781-C"
+      }
+    ]
+  },
+  {
+    "id": "book-014",
+    "slug": "kayip-liman-14",
+    "title": "Kayıp Liman",
+    "subtitle": "Roman Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-15",
+    "authorName": "Onur Güneş",
+    "authorSlug": "onur-gunes",
+    "publisherId": "pub-3",
+    "publisherName": "Çınar Basım",
+    "publisherSlug": "cinar-basim",
+    "categoryIds": [
+      "cat-2",
+      "cat-3"
+    ],
+    "primaryCategorySlug": "roman",
+    "coverImage": "/covers/book-014.svg",
+    "gallery": [
+      "/covers/book-014.svg"
+    ],
+    "listPrice": 358,
+    "price": 322.2,
+    "discountRate": 10,
+    "rating": 3.6,
+    "reviewCount": 278,
+    "pageCount": 434,
+    "publishYear": 2019,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051001918",
+    "description": "Kayıp Liman, Onur Güneş tarafından kaleme alınan ve Çınar Basım etiketiyle okurlarla buluşan sürükleyici bir roman eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 18,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-014-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 322.2,
+        "listPrice": 358,
+        "stock": 18,
+        "isbn": "9786051001918"
+      },
+      {
+        "id": "book-014-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 367.2,
+        "listPrice": 418,
+        "stock": 9,
+        "isbn": "9786051001918-C"
+      }
+    ]
+  },
+  {
+    "id": "book-015",
+    "slug": "karanlik-bahce-15",
+    "title": "Karanlık Bahçe",
+    "subtitle": "Roman Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-3",
+    "authorName": "Kerem Yalçın",
+    "authorSlug": "kerem-yalcin",
+    "publisherId": "pub-6",
+    "publisherName": "Kale Yayınları",
+    "publisherSlug": "kale-yayinlari",
+    "categoryIds": [
+      "cat-2",
+      "cat-3"
+    ],
+    "primaryCategorySlug": "roman",
+    "coverImage": "/covers/book-015.svg",
+    "gallery": [
+      "/covers/book-015.svg"
+    ],
+    "listPrice": 375,
+    "price": 318.75,
+    "discountRate": 15,
+    "rating": 4.3,
+    "reviewCount": 297,
+    "pageCount": 457,
+    "publishYear": 2020,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051002055",
+    "description": "Karanlık Bahçe, Kerem Yalçın tarafından kaleme alınan ve Kale Yayınları etiketiyle okurlarla buluşan sürükleyici bir roman eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 23,
+    "isBestseller": true,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Çok Satan"
+    ],
+    "variants": [
+      {
+        "id": "book-015-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 318.75,
+        "listPrice": 375,
+        "stock": 23,
+        "isbn": "9786051002055"
+      },
+      {
+        "id": "book-015-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 363.75,
+        "listPrice": 435,
+        "stock": 11,
+        "isbn": "9786051002055-C"
+      }
+    ]
+  },
+  {
+    "id": "book-016",
+    "slug": "altin-otel-16",
+    "title": "Altın Otel",
+    "subtitle": "Roman Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-7",
+    "authorName": "Burak Şahin",
+    "authorSlug": "burak-sahin",
+    "publisherId": "pub-9",
+    "publisherName": "Pusula Basım",
+    "publisherSlug": "pusula-basim",
+    "categoryIds": [
+      "cat-2",
+      "cat-3"
+    ],
+    "primaryCategorySlug": "roman",
+    "coverImage": "/covers/book-016.svg",
+    "gallery": [
+      "/covers/book-016.svg"
+    ],
+    "listPrice": 392,
+    "price": 313.6,
+    "discountRate": 20,
+    "rating": 3.6,
+    "reviewCount": 316,
+    "pageCount": 480,
+    "publishYear": 2021,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051002192",
+    "description": "Altın Otel, Burak Şahin tarafından kaleme alınan ve Pusula Basım etiketiyle okurlarla buluşan sürükleyici bir roman eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 28,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-016-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 313.6,
+        "listPrice": 392,
+        "stock": 28,
+        "isbn": "9786051002192"
+      },
+      {
+        "id": "book-016-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 358.6,
+        "listPrice": 452,
+        "stock": 14,
+        "isbn": "9786051002192-C"
+      }
+    ]
+  },
+  {
+    "id": "book-017",
+    "slug": "mavi-ada-17",
+    "title": "Mavi Ada",
+    "subtitle": "Roman Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-11",
+    "authorName": "Kaan Çetin",
+    "authorSlug": "kaan-cetin",
+    "publisherId": "pub-2",
+    "publisherName": "Boğaziçi Kitap",
+    "publisherSlug": "bogazici-kitap",
+    "categoryIds": [
+      "cat-2",
+      "cat-3"
+    ],
+    "primaryCategorySlug": "roman",
+    "coverImage": "/covers/book-017.svg",
+    "gallery": [
+      "/covers/book-017.svg"
+    ],
+    "listPrice": 409,
+    "price": 306.75,
+    "discountRate": 25,
+    "rating": 4.3,
+    "reviewCount": 335,
+    "pageCount": 503,
+    "publishYear": 2022,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051002329",
+    "description": "Mavi Ada, Kaan Çetin tarafından kaleme alınan ve Boğaziçi Kitap etiketiyle okurlarla buluşan sürükleyici bir roman eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 0,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-017-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 306.75,
+        "listPrice": 409,
+        "stock": 0,
+        "isbn": "9786051002329"
+      },
+      {
+        "id": "book-017-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 351.75,
+        "listPrice": 469,
+        "stock": 0,
+        "isbn": "9786051002329-C"
+      }
+    ]
+  },
+  {
+    "id": "book-018",
+    "slug": "buyuk-kule-18",
+    "title": "Büyük Kule",
+    "subtitle": "Roman Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-15",
+    "authorName": "Onur Güneş",
+    "authorSlug": "onur-gunes",
+    "publisherId": "pub-5",
+    "publisherName": "Gölge Kitabevi",
+    "publisherSlug": "golge-kitabevi",
+    "categoryIds": [
+      "cat-2",
+      "cat-3"
+    ],
+    "primaryCategorySlug": "roman",
+    "coverImage": "/covers/book-018.svg",
+    "gallery": [
+      "/covers/book-018.svg"
+    ],
+    "listPrice": 426,
+    "price": 298.2,
+    "discountRate": 30,
+    "rating": 3.6,
+    "reviewCount": 354,
+    "pageCount": 526,
+    "publishYear": 2023,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051002466",
+    "description": "Büyük Kule, Onur Güneş tarafından kaleme alınan ve Gölge Kitabevi etiketiyle okurlarla buluşan sürükleyici bir roman eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 38,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-018-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 298.2,
+        "listPrice": 426,
+        "stock": 38,
+        "isbn": "9786051002466"
+      },
+      {
+        "id": "book-018-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 343.2,
+        "listPrice": 486,
+        "stock": 19,
+        "isbn": "9786051002466-C"
+      }
+    ]
+  },
+  {
+    "id": "book-019",
+    "slug": "sessiz-i-mparatorluk-19",
+    "title": "Sessiz İmparatorluk",
+    "subtitle": "Tarih Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-10",
+    "authorName": "Ceren Yıldırım",
+    "authorSlug": "ceren-yildirim",
+    "publisherId": "pub-10",
+    "publisherName": "Zirve Yayınları",
+    "publisherSlug": "zirve-yayinlari",
+    "categoryIds": [
+      "cat-3",
+      "cat-4"
+    ],
+    "primaryCategorySlug": "tarih",
+    "coverImage": "/covers/book-019.svg",
+    "gallery": [
+      "/covers/book-019.svg"
+    ],
+    "listPrice": 443,
+    "price": 287.95,
+    "discountRate": 35,
+    "rating": 4.3,
+    "reviewCount": 373,
+    "pageCount": 549,
+    "publishYear": 2024,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051002603",
+    "description": "Sessiz İmparatorluk, Ceren Yıldırım tarafından kaleme alınan ve Zirve Yayınları etiketiyle okurlarla buluşan sürükleyici bir tarih eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 43,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": true,
+    "badges": [
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-019-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 287.95,
+        "listPrice": 443,
+        "stock": 43,
+        "isbn": "9786051002603"
+      },
+      {
+        "id": "book-019-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 332.95,
+        "listPrice": 503,
+        "stock": 21,
+        "isbn": "9786051002603-C"
+      }
+    ]
+  },
+  {
+    "id": "book-020",
+    "slug": "uzak-savaslar-20",
+    "title": "Uzak Savaşlar",
+    "subtitle": "Tarih Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-14",
+    "authorName": "Melis Öztürk",
+    "authorSlug": "melis-ozturk",
+    "publisherId": "pub-3",
+    "publisherName": "Çınar Basım",
+    "publisherSlug": "cinar-basim",
+    "categoryIds": [
+      "cat-3",
+      "cat-4"
+    ],
+    "primaryCategorySlug": "tarih",
+    "coverImage": "/covers/book-020.svg",
+    "gallery": [
+      "/covers/book-020.svg"
+    ],
+    "listPrice": 120,
+    "price": 72,
+    "discountRate": 40,
+    "rating": 3.6,
+    "reviewCount": 392,
+    "pageCount": 572,
+    "publishYear": 2025,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051002740",
+    "description": "Uzak Savaşlar, Melis Öztürk tarafından kaleme alınan ve Çınar Basım etiketiyle okurlarla buluşan sürükleyici bir tarih eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 48,
+    "isBestseller": true,
+    "isNewRelease": true,
+    "isFeatured": false,
+    "badges": [
+      "Çok Satan",
+      "Yeni",
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-020-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 72,
+        "listPrice": 120,
+        "stock": 48,
+        "isbn": "9786051002740"
+      },
+      {
+        "id": "book-020-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 117,
+        "listPrice": 180,
+        "stock": 24,
+        "isbn": "9786051002740-C"
+      }
+    ]
+  },
+  {
+    "id": "book-021",
+    "slug": "gumus-medeniyet-21",
+    "title": "Gümüş Medeniyet",
+    "subtitle": "Tarih Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-2",
+    "authorName": "Defne Karahan",
+    "authorSlug": "defne-karahan",
+    "publisherId": "pub-6",
+    "publisherName": "Kale Yayınları",
+    "publisherSlug": "kale-yayinlari",
+    "categoryIds": [
+      "cat-3",
+      "cat-4"
+    ],
+    "primaryCategorySlug": "tarih",
+    "coverImage": "/covers/book-021.svg",
+    "gallery": [
+      "/covers/book-021.svg"
+    ],
+    "listPrice": 137,
+    "price": 123.3,
+    "discountRate": 10,
+    "rating": 4.3,
+    "reviewCount": 411,
+    "pageCount": 115,
+    "publishYear": 2026,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051002877",
+    "description": "Gümüş Medeniyet, Defne Karahan tarafından kaleme alınan ve Kale Yayınları etiketiyle okurlarla buluşan sürükleyici bir tarih eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 53,
+    "isBestseller": false,
+    "isNewRelease": true,
+    "isFeatured": false,
+    "badges": [
+      "Yeni"
+    ],
+    "variants": [
+      {
+        "id": "book-021-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 123.3,
+        "listPrice": 137,
+        "stock": 53,
+        "isbn": "9786051002877"
+      },
+      {
+        "id": "book-021-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 168.3,
+        "listPrice": 197,
+        "stock": 26,
+        "isbn": "9786051002877-C"
+      }
+    ]
+  },
+  {
+    "id": "book-022",
+    "slug": "sonsuz-anadolu-22",
+    "title": "Sonsuz Anadolu",
+    "subtitle": "Tarih Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-6",
+    "authorName": "Zeynep Aksoy",
+    "authorSlug": "zeynep-aksoy",
+    "publisherId": "pub-9",
+    "publisherName": "Pusula Basım",
+    "publisherSlug": "pusula-basim",
+    "categoryIds": [
+      "cat-3",
+      "cat-4"
+    ],
+    "primaryCategorySlug": "tarih",
+    "coverImage": "/covers/book-022.svg",
+    "gallery": [
+      "/covers/book-022.svg"
+    ],
+    "listPrice": 154,
+    "price": 130.9,
+    "discountRate": 15,
+    "rating": 3.6,
+    "reviewCount": 430,
+    "pageCount": 138,
+    "publishYear": 2016,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051003014",
+    "description": "Sonsuz Anadolu, Zeynep Aksoy tarafından kaleme alınan ve Pusula Basım etiketiyle okurlarla buluşan sürükleyici bir tarih eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 58,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-022-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 130.9,
+        "listPrice": 154,
+        "stock": 58,
+        "isbn": "9786051003014"
+      },
+      {
+        "id": "book-022-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 175.9,
+        "listPrice": 214,
+        "stock": 29,
+        "isbn": "9786051003014-C"
+      }
+    ]
+  },
+  {
+    "id": "book-023",
+    "slug": "kucuk-devrim-23",
+    "title": "Küçük Devrim",
+    "subtitle": "Tarih Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-10",
+    "authorName": "Ceren Yıldırım",
+    "authorSlug": "ceren-yildirim",
+    "publisherId": "pub-2",
+    "publisherName": "Boğaziçi Kitap",
+    "publisherSlug": "bogazici-kitap",
+    "categoryIds": [
+      "cat-3",
+      "cat-4"
+    ],
+    "primaryCategorySlug": "tarih",
+    "coverImage": "/covers/book-023.svg",
+    "gallery": [
+      "/covers/book-023.svg"
+    ],
+    "listPrice": 171,
+    "price": 136.8,
+    "discountRate": 20,
+    "rating": 4.3,
+    "reviewCount": 29,
+    "pageCount": 161,
+    "publishYear": 2017,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051003151",
+    "description": "Küçük Devrim, Ceren Yıldırım tarafından kaleme alınan ve Boğaziçi Kitap etiketiyle okurlarla buluşan sürükleyici bir tarih eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 63,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-023-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 136.8,
+        "listPrice": 171,
+        "stock": 63,
+        "isbn": "9786051003151"
+      },
+      {
+        "id": "book-023-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 181.8,
+        "listPrice": 231,
+        "stock": 31,
+        "isbn": "9786051003151-C"
+      }
+    ]
+  },
+  {
+    "id": "book-024",
+    "slug": "eski-kayitlar-24",
+    "title": "Eski Kayıtlar",
+    "subtitle": "Tarih Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-14",
+    "authorName": "Melis Öztürk",
+    "authorSlug": "melis-ozturk",
+    "publisherId": "pub-5",
+    "publisherName": "Gölge Kitabevi",
+    "publisherSlug": "golge-kitabevi",
+    "categoryIds": [
+      "cat-3",
+      "cat-4"
+    ],
+    "primaryCategorySlug": "tarih",
+    "coverImage": "/covers/book-024.svg",
+    "gallery": [
+      "/covers/book-024.svg"
+    ],
+    "listPrice": 188,
+    "price": 141,
+    "discountRate": 25,
+    "rating": 3.6,
+    "reviewCount": 48,
+    "pageCount": 184,
+    "publishYear": 2018,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051003288",
+    "description": "Eski Kayıtlar, Melis Öztürk tarafından kaleme alınan ve Gölge Kitabevi etiketiyle okurlarla buluşan sürükleyici bir tarih eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 8,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-024-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 141,
+        "listPrice": 188,
+        "stock": 8,
+        "isbn": "9786051003288"
+      },
+      {
+        "id": "book-024-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 186,
+        "listPrice": 248,
+        "stock": 4,
+        "isbn": "9786051003288-C"
+      }
+    ]
+  },
+  {
+    "id": "book-025",
+    "slug": "kirik-hanedan-25",
+    "title": "Kırık Hanedan",
+    "subtitle": "Tarih Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-2",
+    "authorName": "Defne Karahan",
+    "authorSlug": "defne-karahan",
+    "publisherId": "pub-8",
+    "publisherName": "Nar Kitap",
+    "publisherSlug": "nar-kitap",
+    "categoryIds": [
+      "cat-3",
+      "cat-4"
+    ],
+    "primaryCategorySlug": "tarih",
+    "coverImage": "/covers/book-025.svg",
+    "gallery": [
+      "/covers/book-025.svg"
+    ],
+    "listPrice": 205,
+    "price": 143.5,
+    "discountRate": 30,
+    "rating": 4.3,
+    "reviewCount": 67,
+    "pageCount": 207,
+    "publishYear": 2019,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051003425",
+    "description": "Kırık Hanedan, Defne Karahan tarafından kaleme alınan ve Nar Kitap etiketiyle okurlarla buluşan sürükleyici bir tarih eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 13,
+    "isBestseller": true,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Çok Satan"
+    ],
+    "variants": [
+      {
+        "id": "book-025-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 143.5,
+        "listPrice": 205,
+        "stock": 13,
+        "isbn": "9786051003425"
+      },
+      {
+        "id": "book-025-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 188.5,
+        "listPrice": 265,
+        "stock": 6,
+        "isbn": "9786051003425-C"
+      }
+    ]
+  },
+  {
+    "id": "book-026",
+    "slug": "yuksek-seferler-26",
+    "title": "Yüksek Seferler",
+    "subtitle": "Tarih Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-6",
+    "authorName": "Zeynep Aksoy",
+    "authorSlug": "zeynep-aksoy",
+    "publisherId": "pub-1",
+    "publisherName": "Anadolu Yayınları",
+    "publisherSlug": "anadolu-yayinlari",
+    "categoryIds": [
+      "cat-3",
+      "cat-4"
+    ],
+    "primaryCategorySlug": "tarih",
+    "coverImage": "/covers/book-026.svg",
+    "gallery": [
+      "/covers/book-026.svg"
+    ],
+    "listPrice": 222,
+    "price": 144.3,
+    "discountRate": 35,
+    "rating": 3.6,
+    "reviewCount": 86,
+    "pageCount": 230,
+    "publishYear": 2020,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051003562",
+    "description": "Yüksek Seferler, Zeynep Aksoy tarafından kaleme alınan ve Anadolu Yayınları etiketiyle okurlarla buluşan sürükleyici bir tarih eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 18,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-026-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 144.3,
+        "listPrice": 222,
+        "stock": 18,
+        "isbn": "9786051003562"
+      },
+      {
+        "id": "book-026-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 189.3,
+        "listPrice": 282,
+        "stock": 9,
+        "isbn": "9786051003562-C"
+      }
+    ]
+  },
+  {
+    "id": "book-027",
+    "slug": "sicak-chronik-27",
+    "title": "Sıcak Chronik",
+    "subtitle": "Tarih Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-10",
+    "authorName": "Ceren Yıldırım",
+    "authorSlug": "ceren-yildirim",
+    "publisherId": "pub-4",
+    "publisherName": "Deniz Edebiyat",
+    "publisherSlug": "deniz-edebiyat",
+    "categoryIds": [
+      "cat-3",
+      "cat-4"
+    ],
+    "primaryCategorySlug": "tarih",
+    "coverImage": "/covers/book-027.svg",
+    "gallery": [
+      "/covers/book-027.svg"
+    ],
+    "listPrice": 239,
+    "price": 143.4,
+    "discountRate": 40,
+    "rating": 4.3,
+    "reviewCount": 105,
+    "pageCount": 253,
+    "publishYear": 2021,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051003699",
+    "description": "Sıcak Chronik, Ceren Yıldırım tarafından kaleme alınan ve Deniz Edebiyat etiketiyle okurlarla buluşan sürükleyici bir tarih eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 23,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-027-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 143.4,
+        "listPrice": 239,
+        "stock": 23,
+        "isbn": "9786051003699"
+      },
+      {
+        "id": "book-027-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 188.4,
+        "listPrice": 299,
+        "stock": 11,
+        "isbn": "9786051003699-C"
+      }
+    ]
+  },
+  {
+    "id": "book-028",
+    "slug": "gizli-akil-28",
+    "title": "Gizli Akıl",
+    "subtitle": "Felsefe Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-5",
+    "authorName": "Mert Özdemir",
+    "authorSlug": "mert-ozdemir",
+    "publisherId": "pub-9",
+    "publisherName": "Pusula Basım",
+    "publisherSlug": "pusula-basim",
+    "categoryIds": [
+      "cat-4",
+      "cat-5"
+    ],
+    "primaryCategorySlug": "felsefe",
+    "coverImage": "/covers/book-028.svg",
+    "gallery": [
+      "/covers/book-028.svg"
+    ],
+    "listPrice": 256,
+    "price": 230.4,
+    "discountRate": 10,
+    "rating": 3.6,
+    "reviewCount": 124,
+    "pageCount": 276,
+    "publishYear": 2022,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051003836",
+    "description": "Gizli Akıl, Mert Özdemir tarafından kaleme alınan ve Pusula Basım etiketiyle okurlarla buluşan sürükleyici bir felsefe eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 28,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": true,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-028-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 230.4,
+        "listPrice": 256,
+        "stock": 28,
+        "isbn": "9786051003836"
+      },
+      {
+        "id": "book-028-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 275.4,
+        "listPrice": 316,
+        "stock": 14,
+        "isbn": "9786051003836-C"
+      }
+    ]
+  },
+  {
+    "id": "book-029",
+    "slug": "yeni-varlik-29",
+    "title": "Yeni Varlık",
+    "subtitle": "Felsefe Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-9",
+    "authorName": "Emre Kılıç",
+    "authorSlug": "emre-kilic",
+    "publisherId": "pub-2",
+    "publisherName": "Boğaziçi Kitap",
+    "publisherSlug": "bogazici-kitap",
+    "categoryIds": [
+      "cat-4",
+      "cat-5"
+    ],
+    "primaryCategorySlug": "felsefe",
+    "coverImage": "/covers/book-029.svg",
+    "gallery": [
+      "/covers/book-029.svg"
+    ],
+    "listPrice": 273,
+    "price": 232.05,
+    "discountRate": 15,
+    "rating": 4.3,
+    "reviewCount": 143,
+    "pageCount": 299,
+    "publishYear": 2023,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051003973",
+    "description": "Yeni Varlık, Emre Kılıç tarafından kaleme alınan ve Boğaziçi Kitap etiketiyle okurlarla buluşan sürükleyici bir felsefe eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 33,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-029-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 232.05,
+        "listPrice": 273,
+        "stock": 33,
+        "isbn": "9786051003973"
+      },
+      {
+        "id": "book-029-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 277.05,
+        "listPrice": 333,
+        "stock": 16,
+        "isbn": "9786051003973-C"
+      }
+    ]
+  },
+  {
+    "id": "book-030",
+    "slug": "derin-ozgurluk-30",
+    "title": "Derin Özgürlük",
+    "subtitle": "Felsefe Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-13",
+    "authorName": "Hakan Arslan",
+    "authorSlug": "hakan-arslan",
+    "publisherId": "pub-5",
+    "publisherName": "Gölge Kitabevi",
+    "publisherSlug": "golge-kitabevi",
+    "categoryIds": [
+      "cat-4",
+      "cat-5"
+    ],
+    "primaryCategorySlug": "felsefe",
+    "coverImage": "/covers/book-030.svg",
+    "gallery": [
+      "/covers/book-030.svg"
+    ],
+    "listPrice": 290,
+    "price": 232,
+    "discountRate": 20,
+    "rating": 3.6,
+    "reviewCount": 162,
+    "pageCount": 322,
+    "publishYear": 2024,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051004110",
+    "description": "Derin Özgürlük, Hakan Arslan tarafından kaleme alınan ve Gölge Kitabevi etiketiyle okurlarla buluşan sürükleyici bir felsefe eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 38,
+    "isBestseller": true,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Çok Satan"
+    ],
+    "variants": [
+      {
+        "id": "book-030-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 232,
+        "listPrice": 290,
+        "stock": 38,
+        "isbn": "9786051004110"
+      },
+      {
+        "id": "book-030-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 277,
+        "listPrice": 350,
+        "stock": 19,
+        "isbn": "9786051004110-C"
+      }
+    ]
+  },
+  {
+    "id": "book-031",
+    "slug": "soguk-erdem-31",
+    "title": "Soğuk Erdem",
+    "subtitle": "Felsefe Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-1",
+    "authorName": "Selim Aras",
+    "authorSlug": "selim-aras",
+    "publisherId": "pub-8",
+    "publisherName": "Nar Kitap",
+    "publisherSlug": "nar-kitap",
+    "categoryIds": [
+      "cat-4",
+      "cat-5"
+    ],
+    "primaryCategorySlug": "felsefe",
+    "coverImage": "/covers/book-031.svg",
+    "gallery": [
+      "/covers/book-031.svg"
+    ],
+    "listPrice": 307,
+    "price": 230.25,
+    "discountRate": 25,
+    "rating": 4.3,
+    "reviewCount": 181,
+    "pageCount": 345,
+    "publishYear": 2025,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051004247",
+    "description": "Soğuk Erdem, Selim Aras tarafından kaleme alınan ve Nar Kitap etiketiyle okurlarla buluşan sürükleyici bir felsefe eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 43,
+    "isBestseller": false,
+    "isNewRelease": true,
+    "isFeatured": false,
+    "badges": [
+      "Yeni"
+    ],
+    "variants": [
+      {
+        "id": "book-031-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 230.25,
+        "listPrice": 307,
+        "stock": 43,
+        "isbn": "9786051004247"
+      },
+      {
+        "id": "book-031-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 275.25,
+        "listPrice": 367,
+        "stock": 21,
+        "isbn": "9786051004247-C"
+      }
+    ]
+  },
+  {
+    "id": "book-032",
+    "slug": "kayip-zaman-32",
+    "title": "Kayıp Zaman",
+    "subtitle": "Felsefe Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-5",
+    "authorName": "Mert Özdemir",
+    "authorSlug": "mert-ozdemir",
+    "publisherId": "pub-1",
+    "publisherName": "Anadolu Yayınları",
+    "publisherSlug": "anadolu-yayinlari",
+    "categoryIds": [
+      "cat-4",
+      "cat-5"
+    ],
+    "primaryCategorySlug": "felsefe",
+    "coverImage": "/covers/book-032.svg",
+    "gallery": [
+      "/covers/book-032.svg"
+    ],
+    "listPrice": 324,
+    "price": 226.8,
+    "discountRate": 30,
+    "rating": 3.6,
+    "reviewCount": 200,
+    "pageCount": 368,
+    "publishYear": 2026,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051004384",
+    "description": "Kayıp Zaman, Mert Özdemir tarafından kaleme alınan ve Anadolu Yayınları etiketiyle okurlarla buluşan sürükleyici bir felsefe eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 48,
+    "isBestseller": false,
+    "isNewRelease": true,
+    "isFeatured": false,
+    "badges": [
+      "Yeni"
+    ],
+    "variants": [
+      {
+        "id": "book-032-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 226.8,
+        "listPrice": 324,
+        "stock": 48,
+        "isbn": "9786051004384"
+      },
+      {
+        "id": "book-032-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 271.8,
+        "listPrice": 384,
+        "stock": 24,
+        "isbn": "9786051004384-C"
+      }
+    ]
+  },
+  {
+    "id": "book-033",
+    "slug": "karanlik-anlam-33",
+    "title": "Karanlık Anlam",
+    "subtitle": "Felsefe Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-9",
+    "authorName": "Emre Kılıç",
+    "authorSlug": "emre-kilic",
+    "publisherId": "pub-4",
+    "publisherName": "Deniz Edebiyat",
+    "publisherSlug": "deniz-edebiyat",
+    "categoryIds": [
+      "cat-4",
+      "cat-5"
+    ],
+    "primaryCategorySlug": "felsefe",
+    "coverImage": "/covers/book-033.svg",
+    "gallery": [
+      "/covers/book-033.svg"
+    ],
+    "listPrice": 341,
+    "price": 221.65,
+    "discountRate": 35,
+    "rating": 4.3,
+    "reviewCount": 219,
+    "pageCount": 391,
+    "publishYear": 2016,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051004521",
+    "description": "Karanlık Anlam, Emre Kılıç tarafından kaleme alınan ve Deniz Edebiyat etiketiyle okurlarla buluşan sürükleyici bir felsefe eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 53,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-033-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 221.65,
+        "listPrice": 341,
+        "stock": 53,
+        "isbn": "9786051004521"
+      },
+      {
+        "id": "book-033-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 266.65,
+        "listPrice": 401,
+        "stock": 26,
+        "isbn": "9786051004521-C"
+      }
+    ]
+  },
+  {
+    "id": "book-034",
+    "slug": "altin-dusunce-34",
+    "title": "Altın Düşünce",
+    "subtitle": "Felsefe Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-13",
+    "authorName": "Hakan Arslan",
+    "authorSlug": "hakan-arslan",
+    "publisherId": "pub-7",
+    "publisherName": "Mavi Kalem",
+    "publisherSlug": "mavi-kalem",
+    "categoryIds": [
+      "cat-4",
+      "cat-5"
+    ],
+    "primaryCategorySlug": "felsefe",
+    "coverImage": "/covers/book-034.svg",
+    "gallery": [
+      "/covers/book-034.svg"
+    ],
+    "listPrice": 358,
+    "price": 214.8,
+    "discountRate": 40,
+    "rating": 3.6,
+    "reviewCount": 238,
+    "pageCount": 414,
+    "publishYear": 2017,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051004658",
+    "description": "Altın Düşünce, Hakan Arslan tarafından kaleme alınan ve Mavi Kalem etiketiyle okurlarla buluşan sürükleyici bir felsefe eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 0,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-034-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 214.8,
+        "listPrice": 358,
+        "stock": 0,
+        "isbn": "9786051004658"
+      },
+      {
+        "id": "book-034-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 259.8,
+        "listPrice": 418,
+        "stock": 0,
+        "isbn": "9786051004658-C"
+      }
+    ]
+  },
+  {
+    "id": "book-035",
+    "slug": "mavi-bilgelik-35",
+    "title": "Mavi Bilgelik",
+    "subtitle": "Felsefe Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-1",
+    "authorName": "Selim Aras",
+    "authorSlug": "selim-aras",
+    "publisherId": "pub-10",
+    "publisherName": "Zirve Yayınları",
+    "publisherSlug": "zirve-yayinlari",
+    "categoryIds": [
+      "cat-4",
+      "cat-5"
+    ],
+    "primaryCategorySlug": "felsefe",
+    "coverImage": "/covers/book-035.svg",
+    "gallery": [
+      "/covers/book-035.svg"
+    ],
+    "listPrice": 375,
+    "price": 337.5,
+    "discountRate": 10,
+    "rating": 4.3,
+    "reviewCount": 257,
+    "pageCount": 437,
+    "publishYear": 2018,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051004795",
+    "description": "Mavi Bilgelik, Selim Aras tarafından kaleme alınan ve Zirve Yayınları etiketiyle okurlarla buluşan sürükleyici bir felsefe eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 63,
+    "isBestseller": true,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Çok Satan"
+    ],
+    "variants": [
+      {
+        "id": "book-035-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 337.5,
+        "listPrice": 375,
+        "stock": 63,
+        "isbn": "9786051004795"
+      },
+      {
+        "id": "book-035-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 382.5,
+        "listPrice": 435,
+        "stock": 31,
+        "isbn": "9786051004795-C"
+      }
+    ]
+  },
+  {
+    "id": "book-036",
+    "slug": "buyuk-sorgu-36",
+    "title": "Büyük Sorgu",
+    "subtitle": "Felsefe Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-5",
+    "authorName": "Mert Özdemir",
+    "authorSlug": "mert-ozdemir",
+    "publisherId": "pub-3",
+    "publisherName": "Çınar Basım",
+    "publisherSlug": "cinar-basim",
+    "categoryIds": [
+      "cat-4",
+      "cat-5"
+    ],
+    "primaryCategorySlug": "felsefe",
+    "coverImage": "/covers/book-036.svg",
+    "gallery": [
+      "/covers/book-036.svg"
+    ],
+    "listPrice": 392,
+    "price": 333.2,
+    "discountRate": 15,
+    "rating": 3.6,
+    "reviewCount": 276,
+    "pageCount": 460,
+    "publishYear": 2019,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051004932",
+    "description": "Büyük Sorgu, Mert Özdemir tarafından kaleme alınan ve Çınar Basım etiketiyle okurlarla buluşan sürükleyici bir felsefe eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 8,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-036-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 333.2,
+        "listPrice": 392,
+        "stock": 8,
+        "isbn": "9786051004932"
+      },
+      {
+        "id": "book-036-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 378.2,
+        "listPrice": 452,
+        "stock": 4,
+        "isbn": "9786051004932-C"
+      }
+    ]
+  },
+  {
+    "id": "book-037",
+    "slug": "sessiz-kozmos-37",
+    "title": "Sessiz Kozmos",
+    "subtitle": "Bilim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-16",
+    "authorName": "Derya Kaplan",
+    "authorSlug": "derya-kaplan",
+    "publisherId": "pub-8",
+    "publisherName": "Nar Kitap",
+    "publisherSlug": "nar-kitap",
+    "categoryIds": [
+      "cat-5",
+      "cat-6"
+    ],
+    "primaryCategorySlug": "bilim",
+    "coverImage": "/covers/book-037.svg",
+    "gallery": [
+      "/covers/book-037.svg"
+    ],
+    "listPrice": 409,
+    "price": 327.2,
+    "discountRate": 20,
+    "rating": 4.3,
+    "reviewCount": 295,
+    "pageCount": 483,
+    "publishYear": 2020,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051005069",
+    "description": "Sessiz Kozmos, Derya Kaplan tarafından kaleme alınan ve Nar Kitap etiketiyle okurlarla buluşan sürükleyici bir bilim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 13,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": true,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-037-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 327.2,
+        "listPrice": 409,
+        "stock": 13,
+        "isbn": "9786051005069"
+      },
+      {
+        "id": "book-037-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 372.2,
+        "listPrice": 469,
+        "stock": 6,
+        "isbn": "9786051005069-C"
+      }
+    ]
+  },
+  {
+    "id": "book-038",
+    "slug": "uzak-atom-38",
+    "title": "Uzak Atom",
+    "subtitle": "Bilim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-4",
+    "authorName": "Eylül Demirtaş",
+    "authorSlug": "eylul-demirtas",
+    "publisherId": "pub-1",
+    "publisherName": "Anadolu Yayınları",
+    "publisherSlug": "anadolu-yayinlari",
+    "categoryIds": [
+      "cat-5",
+      "cat-6"
+    ],
+    "primaryCategorySlug": "bilim",
+    "coverImage": "/covers/book-038.svg",
+    "gallery": [
+      "/covers/book-038.svg"
+    ],
+    "listPrice": 426,
+    "price": 319.5,
+    "discountRate": 25,
+    "rating": 3.6,
+    "reviewCount": 314,
+    "pageCount": 506,
+    "publishYear": 2021,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051005206",
+    "description": "Uzak Atom, Eylül Demirtaş tarafından kaleme alınan ve Anadolu Yayınları etiketiyle okurlarla buluşan sürükleyici bir bilim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 18,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-038-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 319.5,
+        "listPrice": 426,
+        "stock": 18,
+        "isbn": "9786051005206"
+      },
+      {
+        "id": "book-038-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 364.5,
+        "listPrice": 486,
+        "stock": 9,
+        "isbn": "9786051005206-C"
+      }
+    ]
+  },
+  {
+    "id": "book-039",
+    "slug": "gumus-zeka-39",
+    "title": "Gümüş Zeka",
+    "subtitle": "Bilim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-8",
+    "authorName": "Aslı Aydın",
+    "authorSlug": "asli-aydin",
+    "publisherId": "pub-4",
+    "publisherName": "Deniz Edebiyat",
+    "publisherSlug": "deniz-edebiyat",
+    "categoryIds": [
+      "cat-5",
+      "cat-6"
+    ],
+    "primaryCategorySlug": "bilim",
+    "coverImage": "/covers/book-039.svg",
+    "gallery": [
+      "/covers/book-039.svg"
+    ],
+    "listPrice": 443,
+    "price": 310.1,
+    "discountRate": 30,
+    "rating": 4.3,
+    "reviewCount": 333,
+    "pageCount": 529,
+    "publishYear": 2022,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051005343",
+    "description": "Gümüş Zeka, Aslı Aydın tarafından kaleme alınan ve Deniz Edebiyat etiketiyle okurlarla buluşan sürükleyici bir bilim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 23,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-039-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 310.1,
+        "listPrice": 443,
+        "stock": 23,
+        "isbn": "9786051005343"
+      },
+      {
+        "id": "book-039-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 355.1,
+        "listPrice": 503,
+        "stock": 11,
+        "isbn": "9786051005343-C"
+      }
+    ]
+  },
+  {
+    "id": "book-040",
+    "slug": "sonsuz-genom-40",
+    "title": "Sonsuz Genom",
+    "subtitle": "Bilim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-12",
+    "authorName": "İrem Koç",
+    "authorSlug": "i-rem-koc",
+    "publisherId": "pub-7",
+    "publisherName": "Mavi Kalem",
+    "publisherSlug": "mavi-kalem",
+    "categoryIds": [
+      "cat-5",
+      "cat-6"
+    ],
+    "primaryCategorySlug": "bilim",
+    "coverImage": "/covers/book-040.svg",
+    "gallery": [
+      "/covers/book-040.svg"
+    ],
+    "listPrice": 120,
+    "price": 78,
+    "discountRate": 35,
+    "rating": 3.6,
+    "reviewCount": 352,
+    "pageCount": 552,
+    "publishYear": 2023,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051005480",
+    "description": "Sonsuz Genom, İrem Koç tarafından kaleme alınan ve Mavi Kalem etiketiyle okurlarla buluşan sürükleyici bir bilim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 28,
+    "isBestseller": true,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Çok Satan",
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-040-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 78,
+        "listPrice": 120,
+        "stock": 28,
+        "isbn": "9786051005480"
+      },
+      {
+        "id": "book-040-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 123,
+        "listPrice": 180,
+        "stock": 14,
+        "isbn": "9786051005480-C"
+      }
+    ]
+  },
+  {
+    "id": "book-041",
+    "slug": "kucuk-isik-41",
+    "title": "Küçük Işık",
+    "subtitle": "Bilim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-16",
+    "authorName": "Derya Kaplan",
+    "authorSlug": "derya-kaplan",
+    "publisherId": "pub-10",
+    "publisherName": "Zirve Yayınları",
+    "publisherSlug": "zirve-yayinlari",
+    "categoryIds": [
+      "cat-5",
+      "cat-6"
+    ],
+    "primaryCategorySlug": "bilim",
+    "coverImage": "/covers/book-041.svg",
+    "gallery": [
+      "/covers/book-041.svg"
+    ],
+    "listPrice": 137,
+    "price": 82.2,
+    "discountRate": 40,
+    "rating": 4.3,
+    "reviewCount": 371,
+    "pageCount": 575,
+    "publishYear": 2024,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051005617",
+    "description": "Küçük Işık, Derya Kaplan tarafından kaleme alınan ve Zirve Yayınları etiketiyle okurlarla buluşan sürükleyici bir bilim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 33,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-041-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 82.2,
+        "listPrice": 137,
+        "stock": 33,
+        "isbn": "9786051005617"
+      },
+      {
+        "id": "book-041-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 127.2,
+        "listPrice": 197,
+        "stock": 16,
+        "isbn": "9786051005617-C"
+      }
+    ]
+  },
+  {
+    "id": "book-042",
+    "slug": "eski-kuantum-42",
+    "title": "Eski Kuantum",
+    "subtitle": "Bilim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-4",
+    "authorName": "Eylül Demirtaş",
+    "authorSlug": "eylul-demirtas",
+    "publisherId": "pub-3",
+    "publisherName": "Çınar Basım",
+    "publisherSlug": "cinar-basim",
+    "categoryIds": [
+      "cat-5",
+      "cat-6"
+    ],
+    "primaryCategorySlug": "bilim",
+    "coverImage": "/covers/book-042.svg",
+    "gallery": [
+      "/covers/book-042.svg"
+    ],
+    "listPrice": 154,
+    "price": 138.6,
+    "discountRate": 10,
+    "rating": 3.6,
+    "reviewCount": 390,
+    "pageCount": 118,
+    "publishYear": 2025,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051005754",
+    "description": "Eski Kuantum, Eylül Demirtaş tarafından kaleme alınan ve Çınar Basım etiketiyle okurlarla buluşan sürükleyici bir bilim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 38,
+    "isBestseller": false,
+    "isNewRelease": true,
+    "isFeatured": false,
+    "badges": [
+      "Yeni"
+    ],
+    "variants": [
+      {
+        "id": "book-042-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 138.6,
+        "listPrice": 154,
+        "stock": 38,
+        "isbn": "9786051005754"
+      },
+      {
+        "id": "book-042-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 183.6,
+        "listPrice": 214,
+        "stock": 19,
+        "isbn": "9786051005754-C"
+      }
+    ]
+  },
+  {
+    "id": "book-043",
+    "slug": "kirik-evrim-43",
+    "title": "Kırık Evrim",
+    "subtitle": "Bilim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-8",
+    "authorName": "Aslı Aydın",
+    "authorSlug": "asli-aydin",
+    "publisherId": "pub-6",
+    "publisherName": "Kale Yayınları",
+    "publisherSlug": "kale-yayinlari",
+    "categoryIds": [
+      "cat-5",
+      "cat-6"
+    ],
+    "primaryCategorySlug": "bilim",
+    "coverImage": "/covers/book-043.svg",
+    "gallery": [
+      "/covers/book-043.svg"
+    ],
+    "listPrice": 171,
+    "price": 145.35,
+    "discountRate": 15,
+    "rating": 4.3,
+    "reviewCount": 409,
+    "pageCount": 141,
+    "publishYear": 2026,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051005891",
+    "description": "Kırık Evrim, Aslı Aydın tarafından kaleme alınan ve Kale Yayınları etiketiyle okurlarla buluşan sürükleyici bir bilim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 43,
+    "isBestseller": false,
+    "isNewRelease": true,
+    "isFeatured": false,
+    "badges": [
+      "Yeni"
+    ],
+    "variants": [
+      {
+        "id": "book-043-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 145.35,
+        "listPrice": 171,
+        "stock": 43,
+        "isbn": "9786051005891"
+      },
+      {
+        "id": "book-043-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 190.35,
+        "listPrice": 231,
+        "stock": 21,
+        "isbn": "9786051005891-C"
+      }
+    ]
+  },
+  {
+    "id": "book-044",
+    "slug": "yuksek-enerji-44",
+    "title": "Yüksek Enerji",
+    "subtitle": "Bilim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-12",
+    "authorName": "İrem Koç",
+    "authorSlug": "i-rem-koc",
+    "publisherId": "pub-9",
+    "publisherName": "Pusula Basım",
+    "publisherSlug": "pusula-basim",
+    "categoryIds": [
+      "cat-5",
+      "cat-6"
+    ],
+    "primaryCategorySlug": "bilim",
+    "coverImage": "/covers/book-044.svg",
+    "gallery": [
+      "/covers/book-044.svg"
+    ],
+    "listPrice": 188,
+    "price": 150.4,
+    "discountRate": 20,
+    "rating": 3.6,
+    "reviewCount": 428,
+    "pageCount": 164,
+    "publishYear": 2016,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051006028",
+    "description": "Yüksek Enerji, İrem Koç tarafından kaleme alınan ve Pusula Basım etiketiyle okurlarla buluşan sürükleyici bir bilim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 48,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-044-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 150.4,
+        "listPrice": 188,
+        "stock": 48,
+        "isbn": "9786051006028"
+      },
+      {
+        "id": "book-044-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 195.4,
+        "listPrice": 248,
+        "stock": 24,
+        "isbn": "9786051006028-C"
+      }
+    ]
+  },
+  {
+    "id": "book-045",
+    "slug": "sicak-gezegen-45",
+    "title": "Sıcak Gezegen",
+    "subtitle": "Bilim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-16",
+    "authorName": "Derya Kaplan",
+    "authorSlug": "derya-kaplan",
+    "publisherId": "pub-2",
+    "publisherName": "Boğaziçi Kitap",
+    "publisherSlug": "bogazici-kitap",
+    "categoryIds": [
+      "cat-5",
+      "cat-6"
+    ],
+    "primaryCategorySlug": "bilim",
+    "coverImage": "/covers/book-045.svg",
+    "gallery": [
+      "/covers/book-045.svg"
+    ],
+    "listPrice": 205,
+    "price": 153.75,
+    "discountRate": 25,
+    "rating": 4.3,
+    "reviewCount": 27,
+    "pageCount": 187,
+    "publishYear": 2017,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051006165",
+    "description": "Sıcak Gezegen, Derya Kaplan tarafından kaleme alınan ve Boğaziçi Kitap etiketiyle okurlarla buluşan sürükleyici bir bilim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 53,
+    "isBestseller": true,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Çok Satan"
+    ],
+    "variants": [
+      {
+        "id": "book-045-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 153.75,
+        "listPrice": 205,
+        "stock": 53,
+        "isbn": "9786051006165"
+      },
+      {
+        "id": "book-045-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 198.75,
+        "listPrice": 265,
+        "stock": 26,
+        "isbn": "9786051006165-C"
+      }
+    ]
+  },
+  {
+    "id": "book-046",
+    "slug": "gizli-odak-46",
+    "title": "Gizli Odak",
+    "subtitle": "Kişisel Gelişim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-11",
+    "authorName": "Kaan Çetin",
+    "authorSlug": "kaan-cetin",
+    "publisherId": "pub-7",
+    "publisherName": "Mavi Kalem",
+    "publisherSlug": "mavi-kalem",
+    "categoryIds": [
+      "cat-6",
+      "cat-7"
+    ],
+    "primaryCategorySlug": "kisisel-gelisim",
+    "coverImage": "/covers/book-046.svg",
+    "gallery": [
+      "/covers/book-046.svg"
+    ],
+    "listPrice": 222,
+    "price": 155.4,
+    "discountRate": 30,
+    "rating": 3.6,
+    "reviewCount": 46,
+    "pageCount": 210,
+    "publishYear": 2018,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051006302",
+    "description": "Gizli Odak, Kaan Çetin tarafından kaleme alınan ve Mavi Kalem etiketiyle okurlarla buluşan sürükleyici bir kişisel gelişim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 58,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": true,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-046-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 155.4,
+        "listPrice": 222,
+        "stock": 58,
+        "isbn": "9786051006302"
+      },
+      {
+        "id": "book-046-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 200.4,
+        "listPrice": 282,
+        "stock": 29,
+        "isbn": "9786051006302-C"
+      }
+    ]
+  },
+  {
+    "id": "book-047",
+    "slug": "yeni-disiplin-47",
+    "title": "Yeni Disiplin",
+    "subtitle": "Kişisel Gelişim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-15",
+    "authorName": "Onur Güneş",
+    "authorSlug": "onur-gunes",
+    "publisherId": "pub-10",
+    "publisherName": "Zirve Yayınları",
+    "publisherSlug": "zirve-yayinlari",
+    "categoryIds": [
+      "cat-6",
+      "cat-7"
+    ],
+    "primaryCategorySlug": "kisisel-gelisim",
+    "coverImage": "/covers/book-047.svg",
+    "gallery": [
+      "/covers/book-047.svg"
+    ],
+    "listPrice": 239,
+    "price": 155.35,
+    "discountRate": 35,
+    "rating": 4.3,
+    "reviewCount": 65,
+    "pageCount": 233,
+    "publishYear": 2019,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051006439",
+    "description": "Yeni Disiplin, Onur Güneş tarafından kaleme alınan ve Zirve Yayınları etiketiyle okurlarla buluşan sürükleyici bir kişisel gelişim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 63,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-047-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 155.35,
+        "listPrice": 239,
+        "stock": 63,
+        "isbn": "9786051006439"
+      },
+      {
+        "id": "book-047-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 200.35,
+        "listPrice": 299,
+        "stock": 31,
+        "isbn": "9786051006439-C"
+      }
+    ]
+  },
+  {
+    "id": "book-048",
+    "slug": "derin-aliskanliklar-48",
+    "title": "Derin Alışkanlıklar",
+    "subtitle": "Kişisel Gelişim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-3",
+    "authorName": "Kerem Yalçın",
+    "authorSlug": "kerem-yalcin",
+    "publisherId": "pub-3",
+    "publisherName": "Çınar Basım",
+    "publisherSlug": "cinar-basim",
+    "categoryIds": [
+      "cat-6",
+      "cat-7"
+    ],
+    "primaryCategorySlug": "kisisel-gelisim",
+    "coverImage": "/covers/book-048.svg",
+    "gallery": [
+      "/covers/book-048.svg"
+    ],
+    "listPrice": 256,
+    "price": 153.6,
+    "discountRate": 40,
+    "rating": 3.6,
+    "reviewCount": 84,
+    "pageCount": 256,
+    "publishYear": 2020,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051006576",
+    "description": "Derin Alışkanlıklar, Kerem Yalçın tarafından kaleme alınan ve Çınar Basım etiketiyle okurlarla buluşan sürükleyici bir kişisel gelişim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 8,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-048-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 153.6,
+        "listPrice": 256,
+        "stock": 8,
+        "isbn": "9786051006576"
+      },
+      {
+        "id": "book-048-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 198.6,
+        "listPrice": 316,
+        "stock": 4,
+        "isbn": "9786051006576-C"
+      }
+    ]
+  },
+  {
+    "id": "book-049",
+    "slug": "soguk-denge-49",
+    "title": "Soğuk Denge",
+    "subtitle": "Kişisel Gelişim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-7",
+    "authorName": "Burak Şahin",
+    "authorSlug": "burak-sahin",
+    "publisherId": "pub-6",
+    "publisherName": "Kale Yayınları",
+    "publisherSlug": "kale-yayinlari",
+    "categoryIds": [
+      "cat-6",
+      "cat-7"
+    ],
+    "primaryCategorySlug": "kisisel-gelisim",
+    "coverImage": "/covers/book-049.svg",
+    "gallery": [
+      "/covers/book-049.svg"
+    ],
+    "listPrice": 273,
+    "price": 245.7,
+    "discountRate": 10,
+    "rating": 4.3,
+    "reviewCount": 103,
+    "pageCount": 279,
+    "publishYear": 2021,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051006713",
+    "description": "Soğuk Denge, Burak Şahin tarafından kaleme alınan ve Kale Yayınları etiketiyle okurlarla buluşan sürükleyici bir kişisel gelişim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 13,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-049-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 245.7,
+        "listPrice": 273,
+        "stock": 13,
+        "isbn": "9786051006713"
+      },
+      {
+        "id": "book-049-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 290.7,
+        "listPrice": 333,
+        "stock": 6,
+        "isbn": "9786051006713-C"
+      }
+    ]
+  },
+  {
+    "id": "book-050",
+    "slug": "kayip-adimlar-50",
+    "title": "Kayıp Adımlar",
+    "subtitle": "Kişisel Gelişim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-11",
+    "authorName": "Kaan Çetin",
+    "authorSlug": "kaan-cetin",
+    "publisherId": "pub-9",
+    "publisherName": "Pusula Basım",
+    "publisherSlug": "pusula-basim",
+    "categoryIds": [
+      "cat-6",
+      "cat-7"
+    ],
+    "primaryCategorySlug": "kisisel-gelisim",
+    "coverImage": "/covers/book-050.svg",
+    "gallery": [
+      "/covers/book-050.svg"
+    ],
+    "listPrice": 290,
+    "price": 246.5,
+    "discountRate": 15,
+    "rating": 3.6,
+    "reviewCount": 122,
+    "pageCount": 302,
+    "publishYear": 2022,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051006850",
+    "description": "Kayıp Adımlar, Kaan Çetin tarafından kaleme alınan ve Pusula Basım etiketiyle okurlarla buluşan sürükleyici bir kişisel gelişim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 18,
+    "isBestseller": true,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Çok Satan"
+    ],
+    "variants": [
+      {
+        "id": "book-050-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 246.5,
+        "listPrice": 290,
+        "stock": 18,
+        "isbn": "9786051006850"
+      },
+      {
+        "id": "book-050-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 291.5,
+        "listPrice": 350,
+        "stock": 9,
+        "isbn": "9786051006850-C"
+      }
+    ]
+  },
+  {
+    "id": "book-051",
+    "slug": "karanlik-cesaret-51",
+    "title": "Karanlık Cesaret",
+    "subtitle": "Kişisel Gelişim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-15",
+    "authorName": "Onur Güneş",
+    "authorSlug": "onur-gunes",
+    "publisherId": "pub-2",
+    "publisherName": "Boğaziçi Kitap",
+    "publisherSlug": "bogazici-kitap",
+    "categoryIds": [
+      "cat-6",
+      "cat-7"
+    ],
+    "primaryCategorySlug": "kisisel-gelisim",
+    "coverImage": "/covers/book-051.svg",
+    "gallery": [
+      "/covers/book-051.svg"
+    ],
+    "listPrice": 307,
+    "price": 245.6,
+    "discountRate": 20,
+    "rating": 4.3,
+    "reviewCount": 141,
+    "pageCount": 325,
+    "publishYear": 2023,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051006987",
+    "description": "Karanlık Cesaret, Onur Güneş tarafından kaleme alınan ve Boğaziçi Kitap etiketiyle okurlarla buluşan sürükleyici bir kişisel gelişim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 0,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-051-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 245.6,
+        "listPrice": 307,
+        "stock": 0,
+        "isbn": "9786051006987"
+      },
+      {
+        "id": "book-051-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 290.6,
+        "listPrice": 367,
+        "stock": 0,
+        "isbn": "9786051006987-C"
+      }
+    ]
+  },
+  {
+    "id": "book-052",
+    "slug": "altin-ritim-52",
+    "title": "Altın Ritim",
+    "subtitle": "Kişisel Gelişim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-3",
+    "authorName": "Kerem Yalçın",
+    "authorSlug": "kerem-yalcin",
+    "publisherId": "pub-5",
+    "publisherName": "Gölge Kitabevi",
+    "publisherSlug": "golge-kitabevi",
+    "categoryIds": [
+      "cat-6",
+      "cat-7"
+    ],
+    "primaryCategorySlug": "kisisel-gelisim",
+    "coverImage": "/covers/book-052.svg",
+    "gallery": [
+      "/covers/book-052.svg"
+    ],
+    "listPrice": 324,
+    "price": 243,
+    "discountRate": 25,
+    "rating": 3.6,
+    "reviewCount": 160,
+    "pageCount": 348,
+    "publishYear": 2024,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051007124",
+    "description": "Altın Ritim, Kerem Yalçın tarafından kaleme alınan ve Gölge Kitabevi etiketiyle okurlarla buluşan sürükleyici bir kişisel gelişim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 28,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-052-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 243,
+        "listPrice": 324,
+        "stock": 28,
+        "isbn": "9786051007124"
+      },
+      {
+        "id": "book-052-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 288,
+        "listPrice": 384,
+        "stock": 14,
+        "isbn": "9786051007124-C"
+      }
+    ]
+  },
+  {
+    "id": "book-053",
+    "slug": "mavi-ustalik-53",
+    "title": "Mavi Ustalık",
+    "subtitle": "Kişisel Gelişim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-7",
+    "authorName": "Burak Şahin",
+    "authorSlug": "burak-sahin",
+    "publisherId": "pub-8",
+    "publisherName": "Nar Kitap",
+    "publisherSlug": "nar-kitap",
+    "categoryIds": [
+      "cat-6",
+      "cat-7"
+    ],
+    "primaryCategorySlug": "kisisel-gelisim",
+    "coverImage": "/covers/book-053.svg",
+    "gallery": [
+      "/covers/book-053.svg"
+    ],
+    "listPrice": 341,
+    "price": 238.7,
+    "discountRate": 30,
+    "rating": 4.3,
+    "reviewCount": 179,
+    "pageCount": 371,
+    "publishYear": 2025,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051007261",
+    "description": "Mavi Ustalık, Burak Şahin tarafından kaleme alınan ve Nar Kitap etiketiyle okurlarla buluşan sürükleyici bir kişisel gelişim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 33,
+    "isBestseller": false,
+    "isNewRelease": true,
+    "isFeatured": false,
+    "badges": [
+      "Yeni"
+    ],
+    "variants": [
+      {
+        "id": "book-053-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 238.7,
+        "listPrice": 341,
+        "stock": 33,
+        "isbn": "9786051007261"
+      },
+      {
+        "id": "book-053-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 283.7,
+        "listPrice": 401,
+        "stock": 16,
+        "isbn": "9786051007261-C"
+      }
+    ]
+  },
+  {
+    "id": "book-054",
+    "slug": "buyuk-sabah-54",
+    "title": "Büyük Sabah",
+    "subtitle": "Kişisel Gelişim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-11",
+    "authorName": "Kaan Çetin",
+    "authorSlug": "kaan-cetin",
+    "publisherId": "pub-1",
+    "publisherName": "Anadolu Yayınları",
+    "publisherSlug": "anadolu-yayinlari",
+    "categoryIds": [
+      "cat-6",
+      "cat-7"
+    ],
+    "primaryCategorySlug": "kisisel-gelisim",
+    "coverImage": "/covers/book-054.svg",
+    "gallery": [
+      "/covers/book-054.svg"
+    ],
+    "listPrice": 358,
+    "price": 232.7,
+    "discountRate": 35,
+    "rating": 3.6,
+    "reviewCount": 198,
+    "pageCount": 394,
+    "publishYear": 2026,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051007398",
+    "description": "Büyük Sabah, Kaan Çetin tarafından kaleme alınan ve Anadolu Yayınları etiketiyle okurlarla buluşan sürükleyici bir kişisel gelişim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 38,
+    "isBestseller": false,
+    "isNewRelease": true,
+    "isFeatured": false,
+    "badges": [
+      "Yeni",
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-054-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 232.7,
+        "listPrice": 358,
+        "stock": 38,
+        "isbn": "9786051007398"
+      },
+      {
+        "id": "book-054-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 277.7,
+        "listPrice": 418,
+        "stock": 19,
+        "isbn": "9786051007398-C"
+      }
+    ]
+  },
+  {
+    "id": "book-055",
+    "slug": "sessiz-orman-55",
+    "title": "Sessiz Orman",
+    "subtitle": "Çocuk Kitapları Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-6",
+    "authorName": "Zeynep Aksoy",
+    "authorSlug": "zeynep-aksoy",
+    "publisherId": "pub-6",
+    "publisherName": "Kale Yayınları",
+    "publisherSlug": "kale-yayinlari",
+    "categoryIds": [
+      "cat-7",
+      "cat-8"
+    ],
+    "primaryCategorySlug": "cocuk-kitaplari",
+    "coverImage": "/covers/book-055.svg",
+    "gallery": [
+      "/covers/book-055.svg"
+    ],
+    "listPrice": 375,
+    "price": 225,
+    "discountRate": 40,
+    "rating": 4.3,
+    "reviewCount": 217,
+    "pageCount": 417,
+    "publishYear": 2016,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051007535",
+    "description": "Sessiz Orman, Zeynep Aksoy tarafından kaleme alınan ve Kale Yayınları etiketiyle okurlarla buluşan sürükleyici bir çocuk kitapları eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 43,
+    "isBestseller": true,
+    "isNewRelease": false,
+    "isFeatured": true,
+    "badges": [
+      "Çok Satan",
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-055-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 225,
+        "listPrice": 375,
+        "stock": 43,
+        "isbn": "9786051007535"
+      },
+      {
+        "id": "book-055-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 270,
+        "listPrice": 435,
+        "stock": 21,
+        "isbn": "9786051007535-C"
+      }
+    ]
+  },
+  {
+    "id": "book-056",
+    "slug": "uzak-ejderha-56",
+    "title": "Uzak Ejderha",
+    "subtitle": "Çocuk Kitapları Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-10",
+    "authorName": "Ceren Yıldırım",
+    "authorSlug": "ceren-yildirim",
+    "publisherId": "pub-9",
+    "publisherName": "Pusula Basım",
+    "publisherSlug": "pusula-basim",
+    "categoryIds": [
+      "cat-7",
+      "cat-8"
+    ],
+    "primaryCategorySlug": "cocuk-kitaplari",
+    "coverImage": "/covers/book-056.svg",
+    "gallery": [
+      "/covers/book-056.svg"
+    ],
+    "listPrice": 392,
+    "price": 352.8,
+    "discountRate": 10,
+    "rating": 3.6,
+    "reviewCount": 236,
+    "pageCount": 440,
+    "publishYear": 2017,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051007672",
+    "description": "Uzak Ejderha, Ceren Yıldırım tarafından kaleme alınan ve Pusula Basım etiketiyle okurlarla buluşan sürükleyici bir çocuk kitapları eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 48,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-056-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 352.8,
+        "listPrice": 392,
+        "stock": 48,
+        "isbn": "9786051007672"
+      },
+      {
+        "id": "book-056-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 397.8,
+        "listPrice": 452,
+        "stock": 24,
+        "isbn": "9786051007672-C"
+      }
+    ]
+  },
+  {
+    "id": "book-057",
+    "slug": "gumus-yildiz-57",
+    "title": "Gümüş Yıldız",
+    "subtitle": "Çocuk Kitapları Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-14",
+    "authorName": "Melis Öztürk",
+    "authorSlug": "melis-ozturk",
+    "publisherId": "pub-2",
+    "publisherName": "Boğaziçi Kitap",
+    "publisherSlug": "bogazici-kitap",
+    "categoryIds": [
+      "cat-7",
+      "cat-8"
+    ],
+    "primaryCategorySlug": "cocuk-kitaplari",
+    "coverImage": "/covers/book-057.svg",
+    "gallery": [
+      "/covers/book-057.svg"
+    ],
+    "listPrice": 409,
+    "price": 347.65,
+    "discountRate": 15,
+    "rating": 4.3,
+    "reviewCount": 255,
+    "pageCount": 463,
+    "publishYear": 2018,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051007809",
+    "description": "Gümüş Yıldız, Melis Öztürk tarafından kaleme alınan ve Boğaziçi Kitap etiketiyle okurlarla buluşan sürükleyici bir çocuk kitapları eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 53,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-057-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 347.65,
+        "listPrice": 409,
+        "stock": 53,
+        "isbn": "9786051007809"
+      },
+      {
+        "id": "book-057-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 392.65,
+        "listPrice": 469,
+        "stock": 26,
+        "isbn": "9786051007809-C"
+      }
+    ]
+  },
+  {
+    "id": "book-058",
+    "slug": "sonsuz-kedi-58",
+    "title": "Sonsuz Kedi",
+    "subtitle": "Çocuk Kitapları Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-2",
+    "authorName": "Defne Karahan",
+    "authorSlug": "defne-karahan",
+    "publisherId": "pub-5",
+    "publisherName": "Gölge Kitabevi",
+    "publisherSlug": "golge-kitabevi",
+    "categoryIds": [
+      "cat-7",
+      "cat-8"
+    ],
+    "primaryCategorySlug": "cocuk-kitaplari",
+    "coverImage": "/covers/book-058.svg",
+    "gallery": [
+      "/covers/book-058.svg"
+    ],
+    "listPrice": 426,
+    "price": 340.8,
+    "discountRate": 20,
+    "rating": 3.6,
+    "reviewCount": 274,
+    "pageCount": 486,
+    "publishYear": 2019,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051007946",
+    "description": "Sonsuz Kedi, Defne Karahan tarafından kaleme alınan ve Gölge Kitabevi etiketiyle okurlarla buluşan sürükleyici bir çocuk kitapları eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 58,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-058-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 340.8,
+        "listPrice": 426,
+        "stock": 58,
+        "isbn": "9786051007946"
+      },
+      {
+        "id": "book-058-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 385.8,
+        "listPrice": 486,
+        "stock": 29,
+        "isbn": "9786051007946-C"
+      }
+    ]
+  },
+  {
+    "id": "book-059",
+    "slug": "kucuk-bulut-59",
+    "title": "Küçük Bulut",
+    "subtitle": "Çocuk Kitapları Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-6",
+    "authorName": "Zeynep Aksoy",
+    "authorSlug": "zeynep-aksoy",
+    "publisherId": "pub-8",
+    "publisherName": "Nar Kitap",
+    "publisherSlug": "nar-kitap",
+    "categoryIds": [
+      "cat-7",
+      "cat-8"
+    ],
+    "primaryCategorySlug": "cocuk-kitaplari",
+    "coverImage": "/covers/book-059.svg",
+    "gallery": [
+      "/covers/book-059.svg"
+    ],
+    "listPrice": 443,
+    "price": 332.25,
+    "discountRate": 25,
+    "rating": 4.3,
+    "reviewCount": 293,
+    "pageCount": 509,
+    "publishYear": 2020,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051008083",
+    "description": "Küçük Bulut, Zeynep Aksoy tarafından kaleme alınan ve Nar Kitap etiketiyle okurlarla buluşan sürükleyici bir çocuk kitapları eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 63,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-059-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 332.25,
+        "listPrice": 443,
+        "stock": 63,
+        "isbn": "9786051008083"
+      },
+      {
+        "id": "book-059-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 377.25,
+        "listPrice": 503,
+        "stock": 31,
+        "isbn": "9786051008083-C"
+      }
+    ]
+  },
+  {
+    "id": "book-060",
+    "slug": "eski-gemi-60",
+    "title": "Eski Gemi",
+    "subtitle": "Çocuk Kitapları Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-10",
+    "authorName": "Ceren Yıldırım",
+    "authorSlug": "ceren-yildirim",
+    "publisherId": "pub-1",
+    "publisherName": "Anadolu Yayınları",
+    "publisherSlug": "anadolu-yayinlari",
+    "categoryIds": [
+      "cat-7",
+      "cat-8"
+    ],
+    "primaryCategorySlug": "cocuk-kitaplari",
+    "coverImage": "/covers/book-060.svg",
+    "gallery": [
+      "/covers/book-060.svg"
+    ],
+    "listPrice": 120,
+    "price": 84,
+    "discountRate": 30,
+    "rating": 3.6,
+    "reviewCount": 312,
+    "pageCount": 532,
+    "publishYear": 2021,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051008220",
+    "description": "Eski Gemi, Ceren Yıldırım tarafından kaleme alınan ve Anadolu Yayınları etiketiyle okurlarla buluşan sürükleyici bir çocuk kitapları eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 8,
+    "isBestseller": true,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Çok Satan"
+    ],
+    "variants": [
+      {
+        "id": "book-060-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 84,
+        "listPrice": 120,
+        "stock": 8,
+        "isbn": "9786051008220"
+      },
+      {
+        "id": "book-060-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 129,
+        "listPrice": 180,
+        "stock": 4,
+        "isbn": "9786051008220-C"
+      }
+    ]
+  },
+  {
+    "id": "book-061",
+    "slug": "kirik-masal-61",
+    "title": "Kırık Masal",
+    "subtitle": "Çocuk Kitapları Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-14",
+    "authorName": "Melis Öztürk",
+    "authorSlug": "melis-ozturk",
+    "publisherId": "pub-4",
+    "publisherName": "Deniz Edebiyat",
+    "publisherSlug": "deniz-edebiyat",
+    "categoryIds": [
+      "cat-7",
+      "cat-8"
+    ],
+    "primaryCategorySlug": "cocuk-kitaplari",
+    "coverImage": "/covers/book-061.svg",
+    "gallery": [
+      "/covers/book-061.svg"
+    ],
+    "listPrice": 137,
+    "price": 89.05,
+    "discountRate": 35,
+    "rating": 4.3,
+    "reviewCount": 331,
+    "pageCount": 555,
+    "publishYear": 2022,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051008357",
+    "description": "Kırık Masal, Melis Öztürk tarafından kaleme alınan ve Deniz Edebiyat etiketiyle okurlarla buluşan sürükleyici bir çocuk kitapları eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 13,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-061-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 89.05,
+        "listPrice": 137,
+        "stock": 13,
+        "isbn": "9786051008357"
+      },
+      {
+        "id": "book-061-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 134.05,
+        "listPrice": 197,
+        "stock": 6,
+        "isbn": "9786051008357-C"
+      }
+    ]
+  },
+  {
+    "id": "book-062",
+    "slug": "yuksek-harita-62",
+    "title": "Yüksek Harita",
+    "subtitle": "Çocuk Kitapları Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-2",
+    "authorName": "Defne Karahan",
+    "authorSlug": "defne-karahan",
+    "publisherId": "pub-7",
+    "publisherName": "Mavi Kalem",
+    "publisherSlug": "mavi-kalem",
+    "categoryIds": [
+      "cat-7",
+      "cat-8"
+    ],
+    "primaryCategorySlug": "cocuk-kitaplari",
+    "coverImage": "/covers/book-062.svg",
+    "gallery": [
+      "/covers/book-062.svg"
+    ],
+    "listPrice": 154,
+    "price": 92.4,
+    "discountRate": 40,
+    "rating": 3.6,
+    "reviewCount": 350,
+    "pageCount": 578,
+    "publishYear": 2023,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051008494",
+    "description": "Yüksek Harita, Defne Karahan tarafından kaleme alınan ve Mavi Kalem etiketiyle okurlarla buluşan sürükleyici bir çocuk kitapları eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 18,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-062-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 92.4,
+        "listPrice": 154,
+        "stock": 18,
+        "isbn": "9786051008494"
+      },
+      {
+        "id": "book-062-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 137.4,
+        "listPrice": 214,
+        "stock": 9,
+        "isbn": "9786051008494-C"
+      }
+    ]
+  },
+  {
+    "id": "book-063",
+    "slug": "sicak-saat-63",
+    "title": "Sıcak Saat",
+    "subtitle": "Çocuk Kitapları Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-6",
+    "authorName": "Zeynep Aksoy",
+    "authorSlug": "zeynep-aksoy",
+    "publisherId": "pub-10",
+    "publisherName": "Zirve Yayınları",
+    "publisherSlug": "zirve-yayinlari",
+    "categoryIds": [
+      "cat-7",
+      "cat-8"
+    ],
+    "primaryCategorySlug": "cocuk-kitaplari",
+    "coverImage": "/covers/book-063.svg",
+    "gallery": [
+      "/covers/book-063.svg"
+    ],
+    "listPrice": 171,
+    "price": 153.9,
+    "discountRate": 10,
+    "rating": 4.3,
+    "reviewCount": 369,
+    "pageCount": 121,
+    "publishYear": 2024,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051008631",
+    "description": "Sıcak Saat, Zeynep Aksoy tarafından kaleme alınan ve Zirve Yayınları etiketiyle okurlarla buluşan sürükleyici bir çocuk kitapları eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 23,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-063-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 153.9,
+        "listPrice": 171,
+        "stock": 23,
+        "isbn": "9786051008631"
+      },
+      {
+        "id": "book-063-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 198.9,
+        "listPrice": 231,
+        "stock": 11,
+        "isbn": "9786051008631-C"
+      }
+    ]
+  },
+  {
+    "id": "book-064",
+    "slug": "gizli-zihin-64",
+    "title": "Gizli Zihin",
+    "subtitle": "Psikoloji Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-1",
+    "authorName": "Selim Aras",
+    "authorSlug": "selim-aras",
+    "publisherId": "pub-5",
+    "publisherName": "Gölge Kitabevi",
+    "publisherSlug": "golge-kitabevi",
+    "categoryIds": [
+      "cat-8",
+      "cat-9"
+    ],
+    "primaryCategorySlug": "psikoloji",
+    "coverImage": "/covers/book-064.svg",
+    "gallery": [
+      "/covers/book-064.svg"
+    ],
+    "listPrice": 188,
+    "price": 159.8,
+    "discountRate": 15,
+    "rating": 3.6,
+    "reviewCount": 388,
+    "pageCount": 144,
+    "publishYear": 2025,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051008768",
+    "description": "Gizli Zihin, Selim Aras tarafından kaleme alınan ve Gölge Kitabevi etiketiyle okurlarla buluşan sürükleyici bir psikoloji eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 28,
+    "isBestseller": false,
+    "isNewRelease": true,
+    "isFeatured": true,
+    "badges": [
+      "Yeni"
+    ],
+    "variants": [
+      {
+        "id": "book-064-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 159.8,
+        "listPrice": 188,
+        "stock": 28,
+        "isbn": "9786051008768"
+      },
+      {
+        "id": "book-064-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 204.8,
+        "listPrice": 248,
+        "stock": 14,
+        "isbn": "9786051008768-C"
+      }
+    ]
+  },
+  {
+    "id": "book-065",
+    "slug": "yeni-hafiza-65",
+    "title": "Yeni Hafıza",
+    "subtitle": "Psikoloji Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-5",
+    "authorName": "Mert Özdemir",
+    "authorSlug": "mert-ozdemir",
+    "publisherId": "pub-8",
+    "publisherName": "Nar Kitap",
+    "publisherSlug": "nar-kitap",
+    "categoryIds": [
+      "cat-8",
+      "cat-9"
+    ],
+    "primaryCategorySlug": "psikoloji",
+    "coverImage": "/covers/book-065.svg",
+    "gallery": [
+      "/covers/book-065.svg"
+    ],
+    "listPrice": 205,
+    "price": 164,
+    "discountRate": 20,
+    "rating": 4.3,
+    "reviewCount": 407,
+    "pageCount": 167,
+    "publishYear": 2026,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051008905",
+    "description": "Yeni Hafıza, Mert Özdemir tarafından kaleme alınan ve Nar Kitap etiketiyle okurlarla buluşan sürükleyici bir psikoloji eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 33,
+    "isBestseller": true,
+    "isNewRelease": true,
+    "isFeatured": false,
+    "badges": [
+      "Çok Satan",
+      "Yeni"
+    ],
+    "variants": [
+      {
+        "id": "book-065-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 164,
+        "listPrice": 205,
+        "stock": 33,
+        "isbn": "9786051008905"
+      },
+      {
+        "id": "book-065-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 209,
+        "listPrice": 265,
+        "stock": 16,
+        "isbn": "9786051008905-C"
+      }
+    ]
+  },
+  {
+    "id": "book-066",
+    "slug": "derin-duygular-66",
+    "title": "Derin Duygular",
+    "subtitle": "Psikoloji Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-9",
+    "authorName": "Emre Kılıç",
+    "authorSlug": "emre-kilic",
+    "publisherId": "pub-1",
+    "publisherName": "Anadolu Yayınları",
+    "publisherSlug": "anadolu-yayinlari",
+    "categoryIds": [
+      "cat-8",
+      "cat-9"
+    ],
+    "primaryCategorySlug": "psikoloji",
+    "coverImage": "/covers/book-066.svg",
+    "gallery": [
+      "/covers/book-066.svg"
+    ],
+    "listPrice": 222,
+    "price": 166.5,
+    "discountRate": 25,
+    "rating": 3.6,
+    "reviewCount": 426,
+    "pageCount": 190,
+    "publishYear": 2016,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051009042",
+    "description": "Derin Duygular, Emre Kılıç tarafından kaleme alınan ve Anadolu Yayınları etiketiyle okurlarla buluşan sürükleyici bir psikoloji eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 38,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-066-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 166.5,
+        "listPrice": 222,
+        "stock": 38,
+        "isbn": "9786051009042"
+      },
+      {
+        "id": "book-066-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 211.5,
+        "listPrice": 282,
+        "stock": 19,
+        "isbn": "9786051009042-C"
+      }
+    ]
+  },
+  {
+    "id": "book-067",
+    "slug": "soguk-bilinc-67",
+    "title": "Soğuk Bilinç",
+    "subtitle": "Psikoloji Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-13",
+    "authorName": "Hakan Arslan",
+    "authorSlug": "hakan-arslan",
+    "publisherId": "pub-4",
+    "publisherName": "Deniz Edebiyat",
+    "publisherSlug": "deniz-edebiyat",
+    "categoryIds": [
+      "cat-8",
+      "cat-9"
+    ],
+    "primaryCategorySlug": "psikoloji",
+    "coverImage": "/covers/book-067.svg",
+    "gallery": [
+      "/covers/book-067.svg"
+    ],
+    "listPrice": 239,
+    "price": 167.3,
+    "discountRate": 30,
+    "rating": 4.3,
+    "reviewCount": 25,
+    "pageCount": 213,
+    "publishYear": 2017,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051009179",
+    "description": "Soğuk Bilinç, Hakan Arslan tarafından kaleme alınan ve Deniz Edebiyat etiketiyle okurlarla buluşan sürükleyici bir psikoloji eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 43,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-067-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 167.3,
+        "listPrice": 239,
+        "stock": 43,
+        "isbn": "9786051009179"
+      },
+      {
+        "id": "book-067-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 212.3,
+        "listPrice": 299,
+        "stock": 21,
+        "isbn": "9786051009179-C"
+      }
+    ]
+  },
+  {
+    "id": "book-068",
+    "slug": "kayip-baglanma-68",
+    "title": "Kayıp Bağlanma",
+    "subtitle": "Psikoloji Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-1",
+    "authorName": "Selim Aras",
+    "authorSlug": "selim-aras",
+    "publisherId": "pub-7",
+    "publisherName": "Mavi Kalem",
+    "publisherSlug": "mavi-kalem",
+    "categoryIds": [
+      "cat-8",
+      "cat-9"
+    ],
+    "primaryCategorySlug": "psikoloji",
+    "coverImage": "/covers/book-068.svg",
+    "gallery": [
+      "/covers/book-068.svg"
+    ],
+    "listPrice": 256,
+    "price": 166.4,
+    "discountRate": 35,
+    "rating": 3.6,
+    "reviewCount": 44,
+    "pageCount": 236,
+    "publishYear": 2018,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051009316",
+    "description": "Kayıp Bağlanma, Selim Aras tarafından kaleme alınan ve Mavi Kalem etiketiyle okurlarla buluşan sürükleyici bir psikoloji eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 0,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-068-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 166.4,
+        "listPrice": 256,
+        "stock": 0,
+        "isbn": "9786051009316"
+      },
+      {
+        "id": "book-068-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 211.4,
+        "listPrice": 316,
+        "stock": 0,
+        "isbn": "9786051009316-C"
+      }
+    ]
+  },
+  {
+    "id": "book-069",
+    "slug": "karanlik-ruya-69",
+    "title": "Karanlık Rüya",
+    "subtitle": "Psikoloji Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-5",
+    "authorName": "Mert Özdemir",
+    "authorSlug": "mert-ozdemir",
+    "publisherId": "pub-10",
+    "publisherName": "Zirve Yayınları",
+    "publisherSlug": "zirve-yayinlari",
+    "categoryIds": [
+      "cat-8",
+      "cat-9"
+    ],
+    "primaryCategorySlug": "psikoloji",
+    "coverImage": "/covers/book-069.svg",
+    "gallery": [
+      "/covers/book-069.svg"
+    ],
+    "listPrice": 273,
+    "price": 163.8,
+    "discountRate": 40,
+    "rating": 4.3,
+    "reviewCount": 63,
+    "pageCount": 259,
+    "publishYear": 2019,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051009453",
+    "description": "Karanlık Rüya, Mert Özdemir tarafından kaleme alınan ve Zirve Yayınları etiketiyle okurlarla buluşan sürükleyici bir psikoloji eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 53,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-069-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 163.8,
+        "listPrice": 273,
+        "stock": 53,
+        "isbn": "9786051009453"
+      },
+      {
+        "id": "book-069-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 208.8,
+        "listPrice": 333,
+        "stock": 26,
+        "isbn": "9786051009453-C"
+      }
+    ]
+  },
+  {
+    "id": "book-070",
+    "slug": "altin-korku-70",
+    "title": "Altın Korku",
+    "subtitle": "Psikoloji Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-9",
+    "authorName": "Emre Kılıç",
+    "authorSlug": "emre-kilic",
+    "publisherId": "pub-3",
+    "publisherName": "Çınar Basım",
+    "publisherSlug": "cinar-basim",
+    "categoryIds": [
+      "cat-8",
+      "cat-9"
+    ],
+    "primaryCategorySlug": "psikoloji",
+    "coverImage": "/covers/book-070.svg",
+    "gallery": [
+      "/covers/book-070.svg"
+    ],
+    "listPrice": 290,
+    "price": 261,
+    "discountRate": 10,
+    "rating": 3.6,
+    "reviewCount": 82,
+    "pageCount": 282,
+    "publishYear": 2020,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051009590",
+    "description": "Altın Korku, Emre Kılıç tarafından kaleme alınan ve Çınar Basım etiketiyle okurlarla buluşan sürükleyici bir psikoloji eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 58,
+    "isBestseller": true,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Çok Satan"
+    ],
+    "variants": [
+      {
+        "id": "book-070-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 261,
+        "listPrice": 290,
+        "stock": 58,
+        "isbn": "9786051009590"
+      },
+      {
+        "id": "book-070-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 306,
+        "listPrice": 350,
+        "stock": 29,
+        "isbn": "9786051009590-C"
+      }
+    ]
+  },
+  {
+    "id": "book-071",
+    "slug": "mavi-empati-71",
+    "title": "Mavi Empati",
+    "subtitle": "Psikoloji Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-13",
+    "authorName": "Hakan Arslan",
+    "authorSlug": "hakan-arslan",
+    "publisherId": "pub-6",
+    "publisherName": "Kale Yayınları",
+    "publisherSlug": "kale-yayinlari",
+    "categoryIds": [
+      "cat-8",
+      "cat-9"
+    ],
+    "primaryCategorySlug": "psikoloji",
+    "coverImage": "/covers/book-071.svg",
+    "gallery": [
+      "/covers/book-071.svg"
+    ],
+    "listPrice": 307,
+    "price": 260.95,
+    "discountRate": 15,
+    "rating": 4.3,
+    "reviewCount": 101,
+    "pageCount": 305,
+    "publishYear": 2021,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051009727",
+    "description": "Mavi Empati, Hakan Arslan tarafından kaleme alınan ve Kale Yayınları etiketiyle okurlarla buluşan sürükleyici bir psikoloji eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 63,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-071-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 260.95,
+        "listPrice": 307,
+        "stock": 63,
+        "isbn": "9786051009727"
+      },
+      {
+        "id": "book-071-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 305.95,
+        "listPrice": 367,
+        "stock": 31,
+        "isbn": "9786051009727-C"
+      }
+    ]
+  },
+  {
+    "id": "book-072",
+    "slug": "buyuk-ayna-72",
+    "title": "Büyük Ayna",
+    "subtitle": "Psikoloji Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-1",
+    "authorName": "Selim Aras",
+    "authorSlug": "selim-aras",
+    "publisherId": "pub-9",
+    "publisherName": "Pusula Basım",
+    "publisherSlug": "pusula-basim",
+    "categoryIds": [
+      "cat-8",
+      "cat-9"
+    ],
+    "primaryCategorySlug": "psikoloji",
+    "coverImage": "/covers/book-072.svg",
+    "gallery": [
+      "/covers/book-072.svg"
+    ],
+    "listPrice": 324,
+    "price": 259.2,
+    "discountRate": 20,
+    "rating": 3.6,
+    "reviewCount": 120,
+    "pageCount": 328,
+    "publishYear": 2022,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051009864",
+    "description": "Büyük Ayna, Selim Aras tarafından kaleme alınan ve Pusula Basım etiketiyle okurlarla buluşan sürükleyici bir psikoloji eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 8,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-072-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 259.2,
+        "listPrice": 324,
+        "stock": 8,
+        "isbn": "9786051009864"
+      },
+      {
+        "id": "book-072-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 304.2,
+        "listPrice": 384,
+        "stock": 4,
+        "isbn": "9786051009864-C"
+      }
+    ]
+  },
+  {
+    "id": "book-073",
+    "slug": "sessiz-piyasa-73",
+    "title": "Sessiz Piyasa",
+    "subtitle": "Ekonomi ve İş Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-12",
+    "authorName": "İrem Koç",
+    "authorSlug": "i-rem-koc",
+    "publisherId": "pub-4",
+    "publisherName": "Deniz Edebiyat",
+    "publisherSlug": "deniz-edebiyat",
+    "categoryIds": [
+      "cat-9",
+      "cat-10"
+    ],
+    "primaryCategorySlug": "ekonomi-ve-i-s",
+    "coverImage": "/covers/book-073.svg",
+    "gallery": [
+      "/covers/book-073.svg"
+    ],
+    "listPrice": 341,
+    "price": 255.75,
+    "discountRate": 25,
+    "rating": 4.3,
+    "reviewCount": 139,
+    "pageCount": 351,
+    "publishYear": 2023,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051010001",
+    "description": "Sessiz Piyasa, İrem Koç tarafından kaleme alınan ve Deniz Edebiyat etiketiyle okurlarla buluşan sürükleyici bir ekonomi ve i̇ş eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 13,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": true,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-073-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 255.75,
+        "listPrice": 341,
+        "stock": 13,
+        "isbn": "9786051010001"
+      },
+      {
+        "id": "book-073-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 300.75,
+        "listPrice": 401,
+        "stock": 6,
+        "isbn": "9786051010001-C"
+      }
+    ]
+  },
+  {
+    "id": "book-074",
+    "slug": "uzak-strateji-74",
+    "title": "Uzak Strateji",
+    "subtitle": "Ekonomi ve İş Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-16",
+    "authorName": "Derya Kaplan",
+    "authorSlug": "derya-kaplan",
+    "publisherId": "pub-7",
+    "publisherName": "Mavi Kalem",
+    "publisherSlug": "mavi-kalem",
+    "categoryIds": [
+      "cat-9",
+      "cat-10"
+    ],
+    "primaryCategorySlug": "ekonomi-ve-i-s",
+    "coverImage": "/covers/book-074.svg",
+    "gallery": [
+      "/covers/book-074.svg"
+    ],
+    "listPrice": 358,
+    "price": 250.6,
+    "discountRate": 30,
+    "rating": 3.6,
+    "reviewCount": 158,
+    "pageCount": 374,
+    "publishYear": 2024,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051010138",
+    "description": "Uzak Strateji, Derya Kaplan tarafından kaleme alınan ve Mavi Kalem etiketiyle okurlarla buluşan sürükleyici bir ekonomi ve i̇ş eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 18,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-074-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 250.6,
+        "listPrice": 358,
+        "stock": 18,
+        "isbn": "9786051010138"
+      },
+      {
+        "id": "book-074-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 295.6,
+        "listPrice": 418,
+        "stock": 9,
+        "isbn": "9786051010138-C"
+      }
+    ]
+  },
+  {
+    "id": "book-075",
+    "slug": "gumus-girisim-75",
+    "title": "Gümüş Girişim",
+    "subtitle": "Ekonomi ve İş Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-4",
+    "authorName": "Eylül Demirtaş",
+    "authorSlug": "eylul-demirtas",
+    "publisherId": "pub-10",
+    "publisherName": "Zirve Yayınları",
+    "publisherSlug": "zirve-yayinlari",
+    "categoryIds": [
+      "cat-9",
+      "cat-10"
+    ],
+    "primaryCategorySlug": "ekonomi-ve-i-s",
+    "coverImage": "/covers/book-075.svg",
+    "gallery": [
+      "/covers/book-075.svg"
+    ],
+    "listPrice": 375,
+    "price": 243.75,
+    "discountRate": 35,
+    "rating": 4.3,
+    "reviewCount": 177,
+    "pageCount": 397,
+    "publishYear": 2025,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051010275",
+    "description": "Gümüş Girişim, Eylül Demirtaş tarafından kaleme alınan ve Zirve Yayınları etiketiyle okurlarla buluşan sürükleyici bir ekonomi ve i̇ş eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 23,
+    "isBestseller": true,
+    "isNewRelease": true,
+    "isFeatured": false,
+    "badges": [
+      "Çok Satan",
+      "Yeni",
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-075-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 243.75,
+        "listPrice": 375,
+        "stock": 23,
+        "isbn": "9786051010275"
+      },
+      {
+        "id": "book-075-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 288.75,
+        "listPrice": 435,
+        "stock": 11,
+        "isbn": "9786051010275-C"
+      }
+    ]
+  },
+  {
+    "id": "book-076",
+    "slug": "sonsuz-sermaye-76",
+    "title": "Sonsuz Sermaye",
+    "subtitle": "Ekonomi ve İş Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-8",
+    "authorName": "Aslı Aydın",
+    "authorSlug": "asli-aydin",
+    "publisherId": "pub-3",
+    "publisherName": "Çınar Basım",
+    "publisherSlug": "cinar-basim",
+    "categoryIds": [
+      "cat-9",
+      "cat-10"
+    ],
+    "primaryCategorySlug": "ekonomi-ve-i-s",
+    "coverImage": "/covers/book-076.svg",
+    "gallery": [
+      "/covers/book-076.svg"
+    ],
+    "listPrice": 392,
+    "price": 235.2,
+    "discountRate": 40,
+    "rating": 3.6,
+    "reviewCount": 196,
+    "pageCount": 420,
+    "publishYear": 2026,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051010412",
+    "description": "Sonsuz Sermaye, Aslı Aydın tarafından kaleme alınan ve Çınar Basım etiketiyle okurlarla buluşan sürükleyici bir ekonomi ve i̇ş eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 28,
+    "isBestseller": false,
+    "isNewRelease": true,
+    "isFeatured": false,
+    "badges": [
+      "Yeni",
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-076-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 235.2,
+        "listPrice": 392,
+        "stock": 28,
+        "isbn": "9786051010412"
+      },
+      {
+        "id": "book-076-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 280.2,
+        "listPrice": 452,
+        "stock": 14,
+        "isbn": "9786051010412-C"
+      }
+    ]
+  },
+  {
+    "id": "book-077",
+    "slug": "kucuk-liderlik-77",
+    "title": "Küçük Liderlik",
+    "subtitle": "Ekonomi ve İş Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-12",
+    "authorName": "İrem Koç",
+    "authorSlug": "i-rem-koc",
+    "publisherId": "pub-6",
+    "publisherName": "Kale Yayınları",
+    "publisherSlug": "kale-yayinlari",
+    "categoryIds": [
+      "cat-9",
+      "cat-10"
+    ],
+    "primaryCategorySlug": "ekonomi-ve-i-s",
+    "coverImage": "/covers/book-077.svg",
+    "gallery": [
+      "/covers/book-077.svg"
+    ],
+    "listPrice": 409,
+    "price": 368.1,
+    "discountRate": 10,
+    "rating": 4.3,
+    "reviewCount": 215,
+    "pageCount": 443,
+    "publishYear": 2016,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051010549",
+    "description": "Küçük Liderlik, İrem Koç tarafından kaleme alınan ve Kale Yayınları etiketiyle okurlarla buluşan sürükleyici bir ekonomi ve i̇ş eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 33,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-077-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 368.1,
+        "listPrice": 409,
+        "stock": 33,
+        "isbn": "9786051010549"
+      },
+      {
+        "id": "book-077-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 413.1,
+        "listPrice": 469,
+        "stock": 16,
+        "isbn": "9786051010549-C"
+      }
+    ]
+  },
+  {
+    "id": "book-078",
+    "slug": "eski-gelecek-78",
+    "title": "Eski Gelecek",
+    "subtitle": "Ekonomi ve İş Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-16",
+    "authorName": "Derya Kaplan",
+    "authorSlug": "derya-kaplan",
+    "publisherId": "pub-9",
+    "publisherName": "Pusula Basım",
+    "publisherSlug": "pusula-basim",
+    "categoryIds": [
+      "cat-9",
+      "cat-10"
+    ],
+    "primaryCategorySlug": "ekonomi-ve-i-s",
+    "coverImage": "/covers/book-078.svg",
+    "gallery": [
+      "/covers/book-078.svg"
+    ],
+    "listPrice": 426,
+    "price": 362.1,
+    "discountRate": 15,
+    "rating": 3.6,
+    "reviewCount": 234,
+    "pageCount": 466,
+    "publishYear": 2017,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051010686",
+    "description": "Eski Gelecek, Derya Kaplan tarafından kaleme alınan ve Pusula Basım etiketiyle okurlarla buluşan sürükleyici bir ekonomi ve i̇ş eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 38,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-078-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 362.1,
+        "listPrice": 426,
+        "stock": 38,
+        "isbn": "9786051010686"
+      },
+      {
+        "id": "book-078-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 407.1,
+        "listPrice": 486,
+        "stock": 19,
+        "isbn": "9786051010686-C"
+      }
+    ]
+  },
+  {
+    "id": "book-079",
+    "slug": "kirik-deger-79",
+    "title": "Kırık Değer",
+    "subtitle": "Ekonomi ve İş Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-4",
+    "authorName": "Eylül Demirtaş",
+    "authorSlug": "eylul-demirtas",
+    "publisherId": "pub-2",
+    "publisherName": "Boğaziçi Kitap",
+    "publisherSlug": "bogazici-kitap",
+    "categoryIds": [
+      "cat-9",
+      "cat-10"
+    ],
+    "primaryCategorySlug": "ekonomi-ve-i-s",
+    "coverImage": "/covers/book-079.svg",
+    "gallery": [
+      "/covers/book-079.svg"
+    ],
+    "listPrice": 443,
+    "price": 354.4,
+    "discountRate": 20,
+    "rating": 4.3,
+    "reviewCount": 253,
+    "pageCount": 489,
+    "publishYear": 2018,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051010823",
+    "description": "Kırık Değer, Eylül Demirtaş tarafından kaleme alınan ve Boğaziçi Kitap etiketiyle okurlarla buluşan sürükleyici bir ekonomi ve i̇ş eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 43,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-079-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 354.4,
+        "listPrice": 443,
+        "stock": 43,
+        "isbn": "9786051010823"
+      },
+      {
+        "id": "book-079-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 399.4,
+        "listPrice": 503,
+        "stock": 21,
+        "isbn": "9786051010823-C"
+      }
+    ]
+  },
+  {
+    "id": "book-080",
+    "slug": "yuksek-buyume-80",
+    "title": "Yüksek Büyüme",
+    "subtitle": "Ekonomi ve İş Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-8",
+    "authorName": "Aslı Aydın",
+    "authorSlug": "asli-aydin",
+    "publisherId": "pub-5",
+    "publisherName": "Gölge Kitabevi",
+    "publisherSlug": "golge-kitabevi",
+    "categoryIds": [
+      "cat-9",
+      "cat-10"
+    ],
+    "primaryCategorySlug": "ekonomi-ve-i-s",
+    "coverImage": "/covers/book-080.svg",
+    "gallery": [
+      "/covers/book-080.svg"
+    ],
+    "listPrice": 120,
+    "price": 90,
+    "discountRate": 25,
+    "rating": 3.6,
+    "reviewCount": 272,
+    "pageCount": 512,
+    "publishYear": 2019,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051010960",
+    "description": "Yüksek Büyüme, Aslı Aydın tarafından kaleme alınan ve Gölge Kitabevi etiketiyle okurlarla buluşan sürükleyici bir ekonomi ve i̇ş eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 48,
+    "isBestseller": true,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Çok Satan"
+    ],
+    "variants": [
+      {
+        "id": "book-080-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 90,
+        "listPrice": 120,
+        "stock": 48,
+        "isbn": "9786051010960"
+      },
+      {
+        "id": "book-080-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 135,
+        "listPrice": 180,
+        "stock": 24,
+        "isbn": "9786051010960-C"
+      }
+    ]
+  },
+  {
+    "id": "book-081",
+    "slug": "sicak-karar-81",
+    "title": "Sıcak Karar",
+    "subtitle": "Ekonomi ve İş Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-12",
+    "authorName": "İrem Koç",
+    "authorSlug": "i-rem-koc",
+    "publisherId": "pub-8",
+    "publisherName": "Nar Kitap",
+    "publisherSlug": "nar-kitap",
+    "categoryIds": [
+      "cat-9",
+      "cat-10"
+    ],
+    "primaryCategorySlug": "ekonomi-ve-i-s",
+    "coverImage": "/covers/book-081.svg",
+    "gallery": [
+      "/covers/book-081.svg"
+    ],
+    "listPrice": 137,
+    "price": 95.9,
+    "discountRate": 30,
+    "rating": 4.3,
+    "reviewCount": 291,
+    "pageCount": 535,
+    "publishYear": 2020,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051011097",
+    "description": "Sıcak Karar, İrem Koç tarafından kaleme alınan ve Nar Kitap etiketiyle okurlarla buluşan sürükleyici bir ekonomi ve i̇ş eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 53,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-081-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 95.9,
+        "listPrice": 137,
+        "stock": 53,
+        "isbn": "9786051011097"
+      },
+      {
+        "id": "book-081-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 140.9,
+        "listPrice": 197,
+        "stock": 26,
+        "isbn": "9786051011097-C"
+      }
+    ]
+  },
+  {
+    "id": "book-082",
+    "slug": "gizli-dizeler-82",
+    "title": "Gizli Dizeler",
+    "subtitle": "Şiir Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-7",
+    "authorName": "Burak Şahin",
+    "authorSlug": "burak-sahin",
+    "publisherId": "pub-3",
+    "publisherName": "Çınar Basım",
+    "publisherSlug": "cinar-basim",
+    "categoryIds": [
+      "cat-10",
+      "cat-11"
+    ],
+    "primaryCategorySlug": "siir",
+    "coverImage": "/covers/book-082.svg",
+    "gallery": [
+      "/covers/book-082.svg"
+    ],
+    "listPrice": 154,
+    "price": 100.1,
+    "discountRate": 35,
+    "rating": 3.6,
+    "reviewCount": 310,
+    "pageCount": 558,
+    "publishYear": 2021,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051011234",
+    "description": "Gizli Dizeler, Burak Şahin tarafından kaleme alınan ve Çınar Basım etiketiyle okurlarla buluşan sürükleyici bir şiir eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 58,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": true,
+    "badges": [
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-082-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 100.1,
+        "listPrice": 154,
+        "stock": 58,
+        "isbn": "9786051011234"
+      },
+      {
+        "id": "book-082-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 145.1,
+        "listPrice": 214,
+        "stock": 29,
+        "isbn": "9786051011234-C"
+      }
+    ]
+  },
+  {
+    "id": "book-083",
+    "slug": "yeni-ruzgar-83",
+    "title": "Yeni Rüzgar",
+    "subtitle": "Şiir Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-11",
+    "authorName": "Kaan Çetin",
+    "authorSlug": "kaan-cetin",
+    "publisherId": "pub-6",
+    "publisherName": "Kale Yayınları",
+    "publisherSlug": "kale-yayinlari",
+    "categoryIds": [
+      "cat-10",
+      "cat-11"
+    ],
+    "primaryCategorySlug": "siir",
+    "coverImage": "/covers/book-083.svg",
+    "gallery": [
+      "/covers/book-083.svg"
+    ],
+    "listPrice": 171,
+    "price": 102.6,
+    "discountRate": 40,
+    "rating": 4.3,
+    "reviewCount": 329,
+    "pageCount": 581,
+    "publishYear": 2022,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051011371",
+    "description": "Yeni Rüzgar, Kaan Çetin tarafından kaleme alınan ve Kale Yayınları etiketiyle okurlarla buluşan sürükleyici bir şiir eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 63,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-083-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 102.6,
+        "listPrice": 171,
+        "stock": 63,
+        "isbn": "9786051011371"
+      },
+      {
+        "id": "book-083-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 147.6,
+        "listPrice": 231,
+        "stock": 31,
+        "isbn": "9786051011371-C"
+      }
+    ]
+  },
+  {
+    "id": "book-084",
+    "slug": "derin-gece-84",
+    "title": "Derin Gece",
+    "subtitle": "Şiir Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-15",
+    "authorName": "Onur Güneş",
+    "authorSlug": "onur-gunes",
+    "publisherId": "pub-9",
+    "publisherName": "Pusula Basım",
+    "publisherSlug": "pusula-basim",
+    "categoryIds": [
+      "cat-10",
+      "cat-11"
+    ],
+    "primaryCategorySlug": "siir",
+    "coverImage": "/covers/book-084.svg",
+    "gallery": [
+      "/covers/book-084.svg"
+    ],
+    "listPrice": 188,
+    "price": 169.2,
+    "discountRate": 10,
+    "rating": 3.6,
+    "reviewCount": 348,
+    "pageCount": 124,
+    "publishYear": 2023,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051011508",
+    "description": "Derin Gece, Onur Güneş tarafından kaleme alınan ve Pusula Basım etiketiyle okurlarla buluşan sürükleyici bir şiir eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 8,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-084-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 169.2,
+        "listPrice": 188,
+        "stock": 8,
+        "isbn": "9786051011508"
+      },
+      {
+        "id": "book-084-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 214.2,
+        "listPrice": 248,
+        "stock": 4,
+        "isbn": "9786051011508-C"
+      }
+    ]
+  },
+  {
+    "id": "book-085",
+    "slug": "soguk-deniz-85",
+    "title": "Soğuk Deniz",
+    "subtitle": "Şiir Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-3",
+    "authorName": "Kerem Yalçın",
+    "authorSlug": "kerem-yalcin",
+    "publisherId": "pub-2",
+    "publisherName": "Boğaziçi Kitap",
+    "publisherSlug": "bogazici-kitap",
+    "categoryIds": [
+      "cat-10",
+      "cat-11"
+    ],
+    "primaryCategorySlug": "siir",
+    "coverImage": "/covers/book-085.svg",
+    "gallery": [
+      "/covers/book-085.svg"
+    ],
+    "listPrice": 205,
+    "price": 174.25,
+    "discountRate": 15,
+    "rating": 4.3,
+    "reviewCount": 367,
+    "pageCount": 147,
+    "publishYear": 2024,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051011645",
+    "description": "Soğuk Deniz, Kerem Yalçın tarafından kaleme alınan ve Boğaziçi Kitap etiketiyle okurlarla buluşan sürükleyici bir şiir eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 0,
+    "isBestseller": true,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Çok Satan"
+    ],
+    "variants": [
+      {
+        "id": "book-085-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 174.25,
+        "listPrice": 205,
+        "stock": 0,
+        "isbn": "9786051011645"
+      },
+      {
+        "id": "book-085-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 219.25,
+        "listPrice": 265,
+        "stock": 0,
+        "isbn": "9786051011645-C"
+      }
+    ]
+  },
+  {
+    "id": "book-086",
+    "slug": "kayip-ask-86",
+    "title": "Kayıp Aşk",
+    "subtitle": "Şiir Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-7",
+    "authorName": "Burak Şahin",
+    "authorSlug": "burak-sahin",
+    "publisherId": "pub-5",
+    "publisherName": "Gölge Kitabevi",
+    "publisherSlug": "golge-kitabevi",
+    "categoryIds": [
+      "cat-10",
+      "cat-11"
+    ],
+    "primaryCategorySlug": "siir",
+    "coverImage": "/covers/book-086.svg",
+    "gallery": [
+      "/covers/book-086.svg"
+    ],
+    "listPrice": 222,
+    "price": 177.6,
+    "discountRate": 20,
+    "rating": 3.6,
+    "reviewCount": 386,
+    "pageCount": 170,
+    "publishYear": 2025,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051011782",
+    "description": "Kayıp Aşk, Burak Şahin tarafından kaleme alınan ve Gölge Kitabevi etiketiyle okurlarla buluşan sürükleyici bir şiir eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 18,
+    "isBestseller": false,
+    "isNewRelease": true,
+    "isFeatured": false,
+    "badges": [
+      "Yeni"
+    ],
+    "variants": [
+      {
+        "id": "book-086-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 177.6,
+        "listPrice": 222,
+        "stock": 18,
+        "isbn": "9786051011782"
+      },
+      {
+        "id": "book-086-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 222.6,
+        "listPrice": 282,
+        "stock": 9,
+        "isbn": "9786051011782-C"
+      }
+    ]
+  },
+  {
+    "id": "book-087",
+    "slug": "karanlik-guz-87",
+    "title": "Karanlık Güz",
+    "subtitle": "Şiir Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-11",
+    "authorName": "Kaan Çetin",
+    "authorSlug": "kaan-cetin",
+    "publisherId": "pub-8",
+    "publisherName": "Nar Kitap",
+    "publisherSlug": "nar-kitap",
+    "categoryIds": [
+      "cat-10",
+      "cat-11"
+    ],
+    "primaryCategorySlug": "siir",
+    "coverImage": "/covers/book-087.svg",
+    "gallery": [
+      "/covers/book-087.svg"
+    ],
+    "listPrice": 239,
+    "price": 179.25,
+    "discountRate": 25,
+    "rating": 4.3,
+    "reviewCount": 405,
+    "pageCount": 193,
+    "publishYear": 2026,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051011919",
+    "description": "Karanlık Güz, Kaan Çetin tarafından kaleme alınan ve Nar Kitap etiketiyle okurlarla buluşan sürükleyici bir şiir eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 23,
+    "isBestseller": false,
+    "isNewRelease": true,
+    "isFeatured": false,
+    "badges": [
+      "Yeni"
+    ],
+    "variants": [
+      {
+        "id": "book-087-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 179.25,
+        "listPrice": 239,
+        "stock": 23,
+        "isbn": "9786051011919"
+      },
+      {
+        "id": "book-087-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 224.25,
+        "listPrice": 299,
+        "stock": 11,
+        "isbn": "9786051011919-C"
+      }
+    ]
+  },
+  {
+    "id": "book-088",
+    "slug": "altin-nehir-88",
+    "title": "Altın Nehir",
+    "subtitle": "Şiir Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-15",
+    "authorName": "Onur Güneş",
+    "authorSlug": "onur-gunes",
+    "publisherId": "pub-1",
+    "publisherName": "Anadolu Yayınları",
+    "publisherSlug": "anadolu-yayinlari",
+    "categoryIds": [
+      "cat-10",
+      "cat-11"
+    ],
+    "primaryCategorySlug": "siir",
+    "coverImage": "/covers/book-088.svg",
+    "gallery": [
+      "/covers/book-088.svg"
+    ],
+    "listPrice": 256,
+    "price": 179.2,
+    "discountRate": 30,
+    "rating": 3.6,
+    "reviewCount": 424,
+    "pageCount": 216,
+    "publishYear": 2016,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051012056",
+    "description": "Altın Nehir, Onur Güneş tarafından kaleme alınan ve Anadolu Yayınları etiketiyle okurlarla buluşan sürükleyici bir şiir eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 28,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-088-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 179.2,
+        "listPrice": 256,
+        "stock": 28,
+        "isbn": "9786051012056"
+      },
+      {
+        "id": "book-088-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 224.2,
+        "listPrice": 316,
+        "stock": 14,
+        "isbn": "9786051012056-C"
+      }
+    ]
+  },
+  {
+    "id": "book-089",
+    "slug": "mavi-sarki-89",
+    "title": "Mavi Şarkı",
+    "subtitle": "Şiir Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-3",
+    "authorName": "Kerem Yalçın",
+    "authorSlug": "kerem-yalcin",
+    "publisherId": "pub-4",
+    "publisherName": "Deniz Edebiyat",
+    "publisherSlug": "deniz-edebiyat",
+    "categoryIds": [
+      "cat-10",
+      "cat-11"
+    ],
+    "primaryCategorySlug": "siir",
+    "coverImage": "/covers/book-089.svg",
+    "gallery": [
+      "/covers/book-089.svg"
+    ],
+    "listPrice": 273,
+    "price": 177.45,
+    "discountRate": 35,
+    "rating": 4.3,
+    "reviewCount": 23,
+    "pageCount": 239,
+    "publishYear": 2017,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051012193",
+    "description": "Mavi Şarkı, Kerem Yalçın tarafından kaleme alınan ve Deniz Edebiyat etiketiyle okurlarla buluşan sürükleyici bir şiir eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 33,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-089-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 177.45,
+        "listPrice": 273,
+        "stock": 33,
+        "isbn": "9786051012193"
+      },
+      {
+        "id": "book-089-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 222.45,
+        "listPrice": 333,
+        "stock": 16,
+        "isbn": "9786051012193-C"
+      }
+    ]
+  },
+  {
+    "id": "book-090",
+    "slug": "buyuk-sabir-90",
+    "title": "Büyük Sabır",
+    "subtitle": "Şiir Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-7",
+    "authorName": "Burak Şahin",
+    "authorSlug": "burak-sahin",
+    "publisherId": "pub-7",
+    "publisherName": "Mavi Kalem",
+    "publisherSlug": "mavi-kalem",
+    "categoryIds": [
+      "cat-10",
+      "cat-11"
+    ],
+    "primaryCategorySlug": "siir",
+    "coverImage": "/covers/book-090.svg",
+    "gallery": [
+      "/covers/book-090.svg"
+    ],
+    "listPrice": 290,
+    "price": 174,
+    "discountRate": 40,
+    "rating": 3.6,
+    "reviewCount": 42,
+    "pageCount": 262,
+    "publishYear": 2018,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051012330",
+    "description": "Büyük Sabır, Burak Şahin tarafından kaleme alınan ve Mavi Kalem etiketiyle okurlarla buluşan sürükleyici bir şiir eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 38,
+    "isBestseller": true,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Çok Satan",
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-090-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 174,
+        "listPrice": 290,
+        "stock": 38,
+        "isbn": "9786051012330"
+      },
+      {
+        "id": "book-090-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 219,
+        "listPrice": 350,
+        "stock": 19,
+        "isbn": "9786051012330-C"
+      }
+    ]
+  },
+  {
+    "id": "book-091",
+    "slug": "sessiz-sorusturma-91",
+    "title": "Sessiz Soruşturma",
+    "subtitle": "Polisiye ve Gerilim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-2",
+    "authorName": "Defne Karahan",
+    "authorSlug": "defne-karahan",
+    "publisherId": "pub-2",
+    "publisherName": "Boğaziçi Kitap",
+    "publisherSlug": "bogazici-kitap",
+    "categoryIds": [
+      "cat-11",
+      "cat-12"
+    ],
+    "primaryCategorySlug": "polisiye-ve-gerilim",
+    "coverImage": "/covers/book-091.svg",
+    "gallery": [
+      "/covers/book-091.svg"
+    ],
+    "listPrice": 307,
+    "price": 276.3,
+    "discountRate": 10,
+    "rating": 4.3,
+    "reviewCount": 61,
+    "pageCount": 285,
+    "publishYear": 2019,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051012467",
+    "description": "Sessiz Soruşturma, Defne Karahan tarafından kaleme alınan ve Boğaziçi Kitap etiketiyle okurlarla buluşan sürükleyici bir polisiye ve gerilim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 43,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": true,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-091-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 276.3,
+        "listPrice": 307,
+        "stock": 43,
+        "isbn": "9786051012467"
+      },
+      {
+        "id": "book-091-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 321.3,
+        "listPrice": 367,
+        "stock": 21,
+        "isbn": "9786051012467-C"
+      }
+    ]
+  },
+  {
+    "id": "book-092",
+    "slug": "uzak-dosya-92",
+    "title": "Uzak Dosya",
+    "subtitle": "Polisiye ve Gerilim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-6",
+    "authorName": "Zeynep Aksoy",
+    "authorSlug": "zeynep-aksoy",
+    "publisherId": "pub-5",
+    "publisherName": "Gölge Kitabevi",
+    "publisherSlug": "golge-kitabevi",
+    "categoryIds": [
+      "cat-11",
+      "cat-12"
+    ],
+    "primaryCategorySlug": "polisiye-ve-gerilim",
+    "coverImage": "/covers/book-092.svg",
+    "gallery": [
+      "/covers/book-092.svg"
+    ],
+    "listPrice": 324,
+    "price": 275.4,
+    "discountRate": 15,
+    "rating": 3.6,
+    "reviewCount": 80,
+    "pageCount": 308,
+    "publishYear": 2020,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051012604",
+    "description": "Uzak Dosya, Zeynep Aksoy tarafından kaleme alınan ve Gölge Kitabevi etiketiyle okurlarla buluşan sürükleyici bir polisiye ve gerilim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 48,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-092-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 275.4,
+        "listPrice": 324,
+        "stock": 48,
+        "isbn": "9786051012604"
+      },
+      {
+        "id": "book-092-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 320.4,
+        "listPrice": 384,
+        "stock": 24,
+        "isbn": "9786051012604-C"
+      }
+    ]
+  },
+  {
+    "id": "book-093",
+    "slug": "gumus-cinayet-93",
+    "title": "Gümüş Cinayet",
+    "subtitle": "Polisiye ve Gerilim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-10",
+    "authorName": "Ceren Yıldırım",
+    "authorSlug": "ceren-yildirim",
+    "publisherId": "pub-8",
+    "publisherName": "Nar Kitap",
+    "publisherSlug": "nar-kitap",
+    "categoryIds": [
+      "cat-11",
+      "cat-12"
+    ],
+    "primaryCategorySlug": "polisiye-ve-gerilim",
+    "coverImage": "/covers/book-093.svg",
+    "gallery": [
+      "/covers/book-093.svg"
+    ],
+    "listPrice": 341,
+    "price": 272.8,
+    "discountRate": 20,
+    "rating": 4.3,
+    "reviewCount": 99,
+    "pageCount": 331,
+    "publishYear": 2021,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051012741",
+    "description": "Gümüş Cinayet, Ceren Yıldırım tarafından kaleme alınan ve Nar Kitap etiketiyle okurlarla buluşan sürükleyici bir polisiye ve gerilim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 53,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-093-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 272.8,
+        "listPrice": 341,
+        "stock": 53,
+        "isbn": "9786051012741"
+      },
+      {
+        "id": "book-093-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 317.8,
+        "listPrice": 401,
+        "stock": 26,
+        "isbn": "9786051012741-C"
+      }
+    ]
+  },
+  {
+    "id": "book-094",
+    "slug": "sonsuz-tuzak-94",
+    "title": "Sonsuz Tuzak",
+    "subtitle": "Polisiye ve Gerilim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-14",
+    "authorName": "Melis Öztürk",
+    "authorSlug": "melis-ozturk",
+    "publisherId": "pub-1",
+    "publisherName": "Anadolu Yayınları",
+    "publisherSlug": "anadolu-yayinlari",
+    "categoryIds": [
+      "cat-11",
+      "cat-12"
+    ],
+    "primaryCategorySlug": "polisiye-ve-gerilim",
+    "coverImage": "/covers/book-094.svg",
+    "gallery": [
+      "/covers/book-094.svg"
+    ],
+    "listPrice": 358,
+    "price": 268.5,
+    "discountRate": 25,
+    "rating": 3.6,
+    "reviewCount": 118,
+    "pageCount": 354,
+    "publishYear": 2022,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051012878",
+    "description": "Sonsuz Tuzak, Melis Öztürk tarafından kaleme alınan ve Anadolu Yayınları etiketiyle okurlarla buluşan sürükleyici bir polisiye ve gerilim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 58,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-094-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 268.5,
+        "listPrice": 358,
+        "stock": 58,
+        "isbn": "9786051012878"
+      },
+      {
+        "id": "book-094-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 313.5,
+        "listPrice": 418,
+        "stock": 29,
+        "isbn": "9786051012878-C"
+      }
+    ]
+  },
+  {
+    "id": "book-095",
+    "slug": "kucuk-i-pucu-95",
+    "title": "Küçük İpucu",
+    "subtitle": "Polisiye ve Gerilim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-2",
+    "authorName": "Defne Karahan",
+    "authorSlug": "defne-karahan",
+    "publisherId": "pub-4",
+    "publisherName": "Deniz Edebiyat",
+    "publisherSlug": "deniz-edebiyat",
+    "categoryIds": [
+      "cat-11",
+      "cat-12"
+    ],
+    "primaryCategorySlug": "polisiye-ve-gerilim",
+    "coverImage": "/covers/book-095.svg",
+    "gallery": [
+      "/covers/book-095.svg"
+    ],
+    "listPrice": 375,
+    "price": 262.5,
+    "discountRate": 30,
+    "rating": 4.3,
+    "reviewCount": 137,
+    "pageCount": 377,
+    "publishYear": 2023,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051013015",
+    "description": "Küçük İpucu, Defne Karahan tarafından kaleme alınan ve Deniz Edebiyat etiketiyle okurlarla buluşan sürükleyici bir polisiye ve gerilim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 63,
+    "isBestseller": true,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Çok Satan"
+    ],
+    "variants": [
+      {
+        "id": "book-095-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 262.5,
+        "listPrice": 375,
+        "stock": 63,
+        "isbn": "9786051013015"
+      },
+      {
+        "id": "book-095-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 307.5,
+        "listPrice": 435,
+        "stock": 31,
+        "isbn": "9786051013015-C"
+      }
+    ]
+  },
+  {
+    "id": "book-096",
+    "slug": "eski-geceyarisi-96",
+    "title": "Eski Geceyarısı",
+    "subtitle": "Polisiye ve Gerilim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-6",
+    "authorName": "Zeynep Aksoy",
+    "authorSlug": "zeynep-aksoy",
+    "publisherId": "pub-7",
+    "publisherName": "Mavi Kalem",
+    "publisherSlug": "mavi-kalem",
+    "categoryIds": [
+      "cat-11",
+      "cat-12"
+    ],
+    "primaryCategorySlug": "polisiye-ve-gerilim",
+    "coverImage": "/covers/book-096.svg",
+    "gallery": [
+      "/covers/book-096.svg"
+    ],
+    "listPrice": 392,
+    "price": 254.8,
+    "discountRate": 35,
+    "rating": 3.6,
+    "reviewCount": 156,
+    "pageCount": 400,
+    "publishYear": 2024,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051013152",
+    "description": "Eski Geceyarısı, Zeynep Aksoy tarafından kaleme alınan ve Mavi Kalem etiketiyle okurlarla buluşan sürükleyici bir polisiye ve gerilim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 8,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-096-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 254.8,
+        "listPrice": 392,
+        "stock": 8,
+        "isbn": "9786051013152"
+      },
+      {
+        "id": "book-096-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 299.8,
+        "listPrice": 452,
+        "stock": 4,
+        "isbn": "9786051013152-C"
+      }
+    ]
+  },
+  {
+    "id": "book-097",
+    "slug": "kirik-tanik-97",
+    "title": "Kırık Tanık",
+    "subtitle": "Polisiye ve Gerilim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-10",
+    "authorName": "Ceren Yıldırım",
+    "authorSlug": "ceren-yildirim",
+    "publisherId": "pub-10",
+    "publisherName": "Zirve Yayınları",
+    "publisherSlug": "zirve-yayinlari",
+    "categoryIds": [
+      "cat-11",
+      "cat-12"
+    ],
+    "primaryCategorySlug": "polisiye-ve-gerilim",
+    "coverImage": "/covers/book-097.svg",
+    "gallery": [
+      "/covers/book-097.svg"
+    ],
+    "listPrice": 409,
+    "price": 245.4,
+    "discountRate": 40,
+    "rating": 4.3,
+    "reviewCount": 175,
+    "pageCount": 423,
+    "publishYear": 2025,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051013289",
+    "description": "Kırık Tanık, Ceren Yıldırım tarafından kaleme alınan ve Zirve Yayınları etiketiyle okurlarla buluşan sürükleyici bir polisiye ve gerilim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 13,
+    "isBestseller": false,
+    "isNewRelease": true,
+    "isFeatured": false,
+    "badges": [
+      "Yeni",
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-097-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 245.4,
+        "listPrice": 409,
+        "stock": 13,
+        "isbn": "9786051013289"
+      },
+      {
+        "id": "book-097-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 290.4,
+        "listPrice": 469,
+        "stock": 6,
+        "isbn": "9786051013289-C"
+      }
+    ]
+  },
+  {
+    "id": "book-098",
+    "slug": "yuksek-kacis-98",
+    "title": "Yüksek Kaçış",
+    "subtitle": "Polisiye ve Gerilim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-14",
+    "authorName": "Melis Öztürk",
+    "authorSlug": "melis-ozturk",
+    "publisherId": "pub-3",
+    "publisherName": "Çınar Basım",
+    "publisherSlug": "cinar-basim",
+    "categoryIds": [
+      "cat-11",
+      "cat-12"
+    ],
+    "primaryCategorySlug": "polisiye-ve-gerilim",
+    "coverImage": "/covers/book-098.svg",
+    "gallery": [
+      "/covers/book-098.svg"
+    ],
+    "listPrice": 426,
+    "price": 383.4,
+    "discountRate": 10,
+    "rating": 3.6,
+    "reviewCount": 194,
+    "pageCount": 446,
+    "publishYear": 2026,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051013426",
+    "description": "Yüksek Kaçış, Melis Öztürk tarafından kaleme alınan ve Çınar Basım etiketiyle okurlarla buluşan sürükleyici bir polisiye ve gerilim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 18,
+    "isBestseller": false,
+    "isNewRelease": true,
+    "isFeatured": false,
+    "badges": [
+      "Yeni"
+    ],
+    "variants": [
+      {
+        "id": "book-098-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 383.4,
+        "listPrice": 426,
+        "stock": 18,
+        "isbn": "9786051013426"
+      },
+      {
+        "id": "book-098-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 428.4,
+        "listPrice": 486,
+        "stock": 9,
+        "isbn": "9786051013426-C"
+      }
+    ]
+  },
+  {
+    "id": "book-099",
+    "slug": "sicak-sifre-99",
+    "title": "Sıcak Şifre",
+    "subtitle": "Polisiye ve Gerilim Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-2",
+    "authorName": "Defne Karahan",
+    "authorSlug": "defne-karahan",
+    "publisherId": "pub-6",
+    "publisherName": "Kale Yayınları",
+    "publisherSlug": "kale-yayinlari",
+    "categoryIds": [
+      "cat-11",
+      "cat-12"
+    ],
+    "primaryCategorySlug": "polisiye-ve-gerilim",
+    "coverImage": "/covers/book-099.svg",
+    "gallery": [
+      "/covers/book-099.svg"
+    ],
+    "listPrice": 443,
+    "price": 376.55,
+    "discountRate": 15,
+    "rating": 4.3,
+    "reviewCount": 213,
+    "pageCount": 469,
+    "publishYear": 2016,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051013563",
+    "description": "Sıcak Şifre, Defne Karahan tarafından kaleme alınan ve Kale Yayınları etiketiyle okurlarla buluşan sürükleyici bir polisiye ve gerilim eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 23,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-099-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 376.55,
+        "listPrice": 443,
+        "stock": 23,
+        "isbn": "9786051013563"
+      },
+      {
+        "id": "book-099-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 421.55,
+        "listPrice": 503,
+        "stock": 11,
+        "isbn": "9786051013563-C"
+      }
+    ]
+  },
+  {
+    "id": "book-100",
+    "slug": "gizli-macera-100",
+    "title": "Gizli Macera",
+    "subtitle": "Çizgi Roman Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-13",
+    "authorName": "Hakan Arslan",
+    "authorSlug": "hakan-arslan",
+    "publisherId": "pub-1",
+    "publisherName": "Anadolu Yayınları",
+    "publisherSlug": "anadolu-yayinlari",
+    "categoryIds": [
+      "cat-12",
+      "cat-1"
+    ],
+    "primaryCategorySlug": "cizgi-roman",
+    "coverImage": "/covers/book-100.svg",
+    "gallery": [
+      "/covers/book-100.svg"
+    ],
+    "listPrice": 120,
+    "price": 96,
+    "discountRate": 20,
+    "rating": 3.6,
+    "reviewCount": 232,
+    "pageCount": 492,
+    "publishYear": 2017,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051013700",
+    "description": "Gizli Macera, Hakan Arslan tarafından kaleme alınan ve Anadolu Yayınları etiketiyle okurlarla buluşan sürükleyici bir çizgi roman eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 28,
+    "isBestseller": true,
+    "isNewRelease": false,
+    "isFeatured": true,
+    "badges": [
+      "Çok Satan"
+    ],
+    "variants": [
+      {
+        "id": "book-100-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 96,
+        "listPrice": 120,
+        "stock": 28,
+        "isbn": "9786051013700"
+      },
+      {
+        "id": "book-100-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 141,
+        "listPrice": 180,
+        "stock": 14,
+        "isbn": "9786051013700-C"
+      }
+    ]
+  },
+  {
+    "id": "book-101",
+    "slug": "yeni-efsane-101",
+    "title": "Yeni Efsane",
+    "subtitle": "Çizgi Roman Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-1",
+    "authorName": "Selim Aras",
+    "authorSlug": "selim-aras",
+    "publisherId": "pub-4",
+    "publisherName": "Deniz Edebiyat",
+    "publisherSlug": "deniz-edebiyat",
+    "categoryIds": [
+      "cat-12",
+      "cat-1"
+    ],
+    "primaryCategorySlug": "cizgi-roman",
+    "coverImage": "/covers/book-101.svg",
+    "gallery": [
+      "/covers/book-101.svg"
+    ],
+    "listPrice": 137,
+    "price": 102.75,
+    "discountRate": 25,
+    "rating": 4.3,
+    "reviewCount": 251,
+    "pageCount": 515,
+    "publishYear": 2018,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051013837",
+    "description": "Yeni Efsane, Selim Aras tarafından kaleme alınan ve Deniz Edebiyat etiketiyle okurlarla buluşan sürükleyici bir çizgi roman eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 33,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-101-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 102.75,
+        "listPrice": 137,
+        "stock": 33,
+        "isbn": "9786051013837"
+      },
+      {
+        "id": "book-101-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 147.75,
+        "listPrice": 197,
+        "stock": 16,
+        "isbn": "9786051013837-C"
+      }
+    ]
+  },
+  {
+    "id": "book-102",
+    "slug": "derin-savasci-102",
+    "title": "Derin Savaşçı",
+    "subtitle": "Çizgi Roman Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-5",
+    "authorName": "Mert Özdemir",
+    "authorSlug": "mert-ozdemir",
+    "publisherId": "pub-7",
+    "publisherName": "Mavi Kalem",
+    "publisherSlug": "mavi-kalem",
+    "categoryIds": [
+      "cat-12",
+      "cat-1"
+    ],
+    "primaryCategorySlug": "cizgi-roman",
+    "coverImage": "/covers/book-102.svg",
+    "gallery": [
+      "/covers/book-102.svg"
+    ],
+    "listPrice": 154,
+    "price": 107.8,
+    "discountRate": 30,
+    "rating": 3.6,
+    "reviewCount": 270,
+    "pageCount": 538,
+    "publishYear": 2019,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051013974",
+    "description": "Derin Savaşçı, Mert Özdemir tarafından kaleme alınan ve Mavi Kalem etiketiyle okurlarla buluşan sürükleyici bir çizgi roman eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 0,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-102-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 107.8,
+        "listPrice": 154,
+        "stock": 0,
+        "isbn": "9786051013974"
+      },
+      {
+        "id": "book-102-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 152.8,
+        "listPrice": 214,
+        "stock": 0,
+        "isbn": "9786051013974-C"
+      }
+    ]
+  },
+  {
+    "id": "book-103",
+    "slug": "soguk-sokak-103",
+    "title": "Soğuk Sokak",
+    "subtitle": "Çizgi Roman Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-9",
+    "authorName": "Emre Kılıç",
+    "authorSlug": "emre-kilic",
+    "publisherId": "pub-10",
+    "publisherName": "Zirve Yayınları",
+    "publisherSlug": "zirve-yayinlari",
+    "categoryIds": [
+      "cat-12",
+      "cat-1"
+    ],
+    "primaryCategorySlug": "cizgi-roman",
+    "coverImage": "/covers/book-103.svg",
+    "gallery": [
+      "/covers/book-103.svg"
+    ],
+    "listPrice": 171,
+    "price": 111.15,
+    "discountRate": 35,
+    "rating": 4.3,
+    "reviewCount": 289,
+    "pageCount": 561,
+    "publishYear": 2020,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051014111",
+    "description": "Soğuk Sokak, Emre Kılıç tarafından kaleme alınan ve Zirve Yayınları etiketiyle okurlarla buluşan sürükleyici bir çizgi roman eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 43,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-103-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 111.15,
+        "listPrice": 171,
+        "stock": 43,
+        "isbn": "9786051014111"
+      },
+      {
+        "id": "book-103-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 156.15,
+        "listPrice": 231,
+        "stock": 21,
+        "isbn": "9786051014111-C"
+      }
+    ]
+  },
+  {
+    "id": "book-104",
+    "slug": "kayip-portal-104",
+    "title": "Kayıp Portal",
+    "subtitle": "Çizgi Roman Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-13",
+    "authorName": "Hakan Arslan",
+    "authorSlug": "hakan-arslan",
+    "publisherId": "pub-3",
+    "publisherName": "Çınar Basım",
+    "publisherSlug": "cinar-basim",
+    "categoryIds": [
+      "cat-12",
+      "cat-1"
+    ],
+    "primaryCategorySlug": "cizgi-roman",
+    "coverImage": "/covers/book-104.svg",
+    "gallery": [
+      "/covers/book-104.svg"
+    ],
+    "listPrice": 188,
+    "price": 112.8,
+    "discountRate": 40,
+    "rating": 3.6,
+    "reviewCount": 308,
+    "pageCount": 584,
+    "publishYear": 2021,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051014248",
+    "description": "Kayıp Portal, Hakan Arslan tarafından kaleme alınan ve Çınar Basım etiketiyle okurlarla buluşan sürükleyici bir çizgi roman eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 48,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Fırsat"
+    ],
+    "variants": [
+      {
+        "id": "book-104-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 112.8,
+        "listPrice": 188,
+        "stock": 48,
+        "isbn": "9786051014248"
+      },
+      {
+        "id": "book-104-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 157.8,
+        "listPrice": 248,
+        "stock": 24,
+        "isbn": "9786051014248-C"
+      }
+    ]
+  },
+  {
+    "id": "book-105",
+    "slug": "karanlik-golge-105",
+    "title": "Karanlık Gölge",
+    "subtitle": "Çizgi Roman Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-1",
+    "authorName": "Selim Aras",
+    "authorSlug": "selim-aras",
+    "publisherId": "pub-6",
+    "publisherName": "Kale Yayınları",
+    "publisherSlug": "kale-yayinlari",
+    "categoryIds": [
+      "cat-12",
+      "cat-1"
+    ],
+    "primaryCategorySlug": "cizgi-roman",
+    "coverImage": "/covers/book-105.svg",
+    "gallery": [
+      "/covers/book-105.svg"
+    ],
+    "listPrice": 205,
+    "price": 184.5,
+    "discountRate": 10,
+    "rating": 4.3,
+    "reviewCount": 327,
+    "pageCount": 127,
+    "publishYear": 2022,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051014385",
+    "description": "Karanlık Gölge, Selim Aras tarafından kaleme alınan ve Kale Yayınları etiketiyle okurlarla buluşan sürükleyici bir çizgi roman eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 53,
+    "isBestseller": true,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [
+      "Çok Satan"
+    ],
+    "variants": [
+      {
+        "id": "book-105-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 184.5,
+        "listPrice": 205,
+        "stock": 53,
+        "isbn": "9786051014385"
+      },
+      {
+        "id": "book-105-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 229.5,
+        "listPrice": 265,
+        "stock": 26,
+        "isbn": "9786051014385-C"
+      }
+    ]
+  },
+  {
+    "id": "book-106",
+    "slug": "altin-kaptan-106",
+    "title": "Altın Kaptan",
+    "subtitle": "Çizgi Roman Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-5",
+    "authorName": "Mert Özdemir",
+    "authorSlug": "mert-ozdemir",
+    "publisherId": "pub-9",
+    "publisherName": "Pusula Basım",
+    "publisherSlug": "pusula-basim",
+    "categoryIds": [
+      "cat-12",
+      "cat-1"
+    ],
+    "primaryCategorySlug": "cizgi-roman",
+    "coverImage": "/covers/book-106.svg",
+    "gallery": [
+      "/covers/book-106.svg"
+    ],
+    "listPrice": 222,
+    "price": 188.7,
+    "discountRate": 15,
+    "rating": 3.6,
+    "reviewCount": 346,
+    "pageCount": 150,
+    "publishYear": 2023,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051014522",
+    "description": "Altın Kaptan, Mert Özdemir tarafından kaleme alınan ve Pusula Basım etiketiyle okurlarla buluşan sürükleyici bir çizgi roman eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 58,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-106-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 188.7,
+        "listPrice": 222,
+        "stock": 58,
+        "isbn": "9786051014522"
+      },
+      {
+        "id": "book-106-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 233.7,
+        "listPrice": 282,
+        "stock": 29,
+        "isbn": "9786051014522-C"
+      }
+    ]
+  },
+  {
+    "id": "book-107",
+    "slug": "mavi-kayit-107",
+    "title": "Mavi Kayıt",
+    "subtitle": "Çizgi Roman Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-9",
+    "authorName": "Emre Kılıç",
+    "authorSlug": "emre-kilic",
+    "publisherId": "pub-2",
+    "publisherName": "Boğaziçi Kitap",
+    "publisherSlug": "bogazici-kitap",
+    "categoryIds": [
+      "cat-12",
+      "cat-1"
+    ],
+    "primaryCategorySlug": "cizgi-roman",
+    "coverImage": "/covers/book-107.svg",
+    "gallery": [
+      "/covers/book-107.svg"
+    ],
+    "listPrice": 239,
+    "price": 191.2,
+    "discountRate": 20,
+    "rating": 4.3,
+    "reviewCount": 365,
+    "pageCount": 173,
+    "publishYear": 2024,
+    "language": "Türkçe",
+    "paperType": "Enzo Kitap Kağıdı",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051014659",
+    "description": "Mavi Kayıt, Emre Kılıç tarafından kaleme alınan ve Boğaziçi Kitap etiketiyle okurlarla buluşan sürükleyici bir çizgi roman eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 63,
+    "isBestseller": false,
+    "isNewRelease": false,
+    "isFeatured": false,
+    "badges": [],
+    "variants": [
+      {
+        "id": "book-107-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 191.2,
+        "listPrice": 239,
+        "stock": 63,
+        "isbn": "9786051014659"
+      },
+      {
+        "id": "book-107-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 236.2,
+        "listPrice": 299,
+        "stock": 31,
+        "isbn": "9786051014659-C"
+      }
+    ]
+  },
+  {
+    "id": "book-108",
+    "slug": "buyuk-dongu-108",
+    "title": "Büyük Döngü",
+    "subtitle": "Çizgi Roman Dizisi — Özel Örnek Baskı",
+    "authorId": "aut-13",
+    "authorName": "Hakan Arslan",
+    "authorSlug": "hakan-arslan",
+    "publisherId": "pub-5",
+    "publisherName": "Gölge Kitabevi",
+    "publisherSlug": "golge-kitabevi",
+    "categoryIds": [
+      "cat-12",
+      "cat-1"
+    ],
+    "primaryCategorySlug": "cizgi-roman",
+    "coverImage": "/covers/book-108.svg",
+    "gallery": [
+      "/covers/book-108.svg"
+    ],
+    "listPrice": 256,
+    "price": 192,
+    "discountRate": 25,
+    "rating": 3.6,
+    "reviewCount": 384,
+    "pageCount": 196,
+    "publishYear": 2025,
+    "language": "Türkçe",
+    "paperType": "1. Hamur",
+    "dimensions": "13.5 x 21 cm",
+    "isbn": "9786051014796",
+    "description": "Büyük Döngü, Hakan Arslan tarafından kaleme alınan ve Gölge Kitabevi etiketiyle okurlarla buluşan sürükleyici bir çizgi roman eseridir. Bu içerik eğitim amaçlı proje kapsamında oluşturulmuş örnek bir açıklamadır.",
+    "stock": 8,
+    "isBestseller": false,
+    "isNewRelease": true,
+    "isFeatured": false,
+    "badges": [
+      "Yeni"
+    ],
+    "variants": [
+      {
+        "id": "book-108-karton",
+        "format": "karton-kapak",
+        "label": "Karton Kapak",
+        "price": 192,
+        "listPrice": 256,
+        "stock": 8,
+        "isbn": "9786051014796"
+      },
+      {
+        "id": "book-108-ciltli",
+        "format": "ciltli",
+        "label": "Ciltli Özel Baskı",
+        "price": 237,
+        "listPrice": 316,
+        "stock": 4,
+        "isbn": "9786051014796-C"
+      }
+    ]
+  }
+]

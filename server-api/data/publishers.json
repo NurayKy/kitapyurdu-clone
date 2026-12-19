@@ -1,0 +1,92 @@
+[
+  {
+    "id": "pub-1",
+    "name": "Anadolu Yayınları",
+    "logoText": "AY",
+    "foundedYear": 1988,
+    "description": "Edebiyat ve tarih alanında köklü yayıncılık.",
+    "slug": "anadolu-yayinlari",
+    "bookCount": 11
+  },
+  {
+    "id": "pub-2",
+    "name": "Boğaziçi Kitap",
+    "logoText": "BK",
+    "foundedYear": 1995,
+    "description": "Akademik, felsefe ve düşünce kitapları.",
+    "slug": "bogazici-kitap",
+    "bookCount": 11
+  },
+  {
+    "id": "pub-3",
+    "name": "Çınar Basım",
+    "logoText": "ÇB",
+    "foundedYear": 2001,
+    "description": "Çağdaş roman ve gençlik edebiyatı.",
+    "slug": "cinar-basim",
+    "bookCount": 11
+  },
+  {
+    "id": "pub-4",
+    "name": "Deniz Edebiyat",
+    "logoText": "DE",
+    "foundedYear": 1992,
+    "description": "Şiir, deneme ve seçkin çeviri eserler.",
+    "slug": "deniz-edebiyat",
+    "bookCount": 11
+  },
+  {
+    "id": "pub-5",
+    "name": "Gölge Kitabevi",
+    "logoText": "GK",
+    "foundedYear": 2007,
+    "description": "Polisiye, gerilim ve çizgi roman uzmanı.",
+    "slug": "golge-kitabevi",
+    "bookCount": 11
+  },
+  {
+    "id": "pub-6",
+    "name": "Kale Yayınları",
+    "logoText": "KY",
+    "foundedYear": 1984,
+    "description": "Araştırma, tarih ve kültür dizileri.",
+    "slug": "kale-yayinlari",
+    "bookCount": 11
+  },
+  {
+    "id": "pub-7",
+    "name": "Mavi Kalem",
+    "logoText": "MK",
+    "foundedYear": 2010,
+    "description": "Çocuk kitapları ve eğitim serileri.",
+    "slug": "mavi-kalem",
+    "bookCount": 11
+  },
+  {
+    "id": "pub-8",
+    "name": "Nar Kitap",
+    "logoText": "NK",
+    "foundedYear": 2004,
+    "description": "Psikoloji ve kişisel gelişim eserleri.",
+    "slug": "nar-kitap",
+    "bookCount": 10
+  },
+  {
+    "id": "pub-9",
+    "name": "Pusula Basım",
+    "logoText": "PB",
+    "foundedYear": 1999,
+    "description": "Bilim, teknoloji ve ekonomi yayınları.",
+    "slug": "pusula-basim",
+    "bookCount": 10
+  },
+  {
+    "id": "pub-10",
+    "name": "Zirve Yayınları",
+    "logoText": "ZY",
+    "foundedYear": 2013,
+    "description": "Çok satan güncel kurgu ve deneme kitapları.",
+    "slug": "zirve-yayinlari",
+    "bookCount": 11
+  }
+]

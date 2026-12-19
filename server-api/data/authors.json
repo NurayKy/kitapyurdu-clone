@@ -1,0 +1,146 @@
+[
+  {
+    "id": "aut-1",
+    "name": "Selim Aras",
+    "country": "Türkiye",
+    "bio": "Ödüllü romancı ve edebiyat eleştirmeni.",
+    "slug": "selim-aras",
+    "avatar": "/covers/book-001.svg",
+    "bookCount": 7
+  },
+  {
+    "id": "aut-2",
+    "name": "Defne Karahan",
+    "country": "Türkiye",
+    "bio": "Tarihsel kurgu ve şehir anlatıları yazarı.",
+    "slug": "defne-karahan",
+    "avatar": "/covers/book-002.svg",
+    "bookCount": 7
+  },
+  {
+    "id": "aut-3",
+    "name": "Kerem Yalçın",
+    "country": "Türkiye",
+    "bio": "Popüler bilim ve fizik araştırmacısı.",
+    "slug": "kerem-yalcin",
+    "avatar": "/covers/book-003.svg",
+    "bookCount": 6
+  },
+  {
+    "id": "aut-4",
+    "name": "Eylül Demirtaş",
+    "country": "Türkiye",
+    "bio": "Psikoloji ve insan ilişkileri üzerine yazılar kaleme alır.",
+    "slug": "eylul-demirtas",
+    "avatar": "/covers/book-004.svg",
+    "bookCount": 7
+  },
+  {
+    "id": "aut-5",
+    "name": "Mert Özdemir",
+    "country": "Türkiye",
+    "bio": "Polisiye ve gerilim türünde sürükleyici eserler üretir.",
+    "slug": "mert-ozdemir",
+    "avatar": "/covers/book-005.svg",
+    "bookCount": 7
+  },
+  {
+    "id": "aut-6",
+    "name": "Zeynep Aksoy",
+    "country": "Türkiye",
+    "bio": "Çocuk edebiyatı ve masal yazarı.",
+    "slug": "zeynep-aksoy",
+    "avatar": "/covers/book-006.svg",
+    "bookCount": 7
+  },
+  {
+    "id": "aut-7",
+    "name": "Burak Şahin",
+    "country": "Türkiye",
+    "bio": "Ekonomi, girişimcilik ve iş stratejisi danışmanı.",
+    "slug": "burak-sahin",
+    "avatar": "/covers/book-007.svg",
+    "bookCount": 7
+  },
+  {
+    "id": "aut-8",
+    "name": "Aslı Aydın",
+    "country": "Türkiye",
+    "bio": "Modern şiir ve deneme kitaplarıyla tanınır.",
+    "slug": "asli-aydin",
+    "avatar": "/covers/book-008.svg",
+    "bookCount": 6
+  },
+  {
+    "id": "aut-9",
+    "name": "Emre Kılıç",
+    "country": "Türkiye",
+    "bio": "Osmanlı ve Cumhuriyet tarihi üzerine çalışan akademisyen.",
+    "slug": "emre-kilic",
+    "avatar": "/covers/book-009.svg",
+    "bookCount": 6
+  },
+  {
+    "id": "aut-10",
+    "name": "Ceren Yıldırım",
+    "country": "Türkiye",
+    "bio": "Felsefe ve etik üzerine çeviri ve inceleme yazarı.",
+    "slug": "ceren-yildirim",
+    "avatar": "/covers/book-010.svg",
+    "bookCount": 7
+  },
+  {
+    "id": "aut-11",
+    "name": "Kaan Çetin",
+    "country": "Türkiye",
+    "bio": "Kişisel gelişim ve alışkanlık yönetimi eğitmeni.",
+    "slug": "kaan-cetin",
+    "avatar": "/covers/book-001.svg",
+    "bookCount": 7
+  },
+  {
+    "id": "aut-12",
+    "name": "İrem Koç",
+    "country": "Türkiye",
+    "bio": "Grafik roman çizeri ve hikaye anlatıcısı.",
+    "slug": "i-rem-koc",
+    "avatar": "/covers/book-002.svg",
+    "bookCount": 7
+  },
+  {
+    "id": "aut-13",
+    "name": "Hakan Arslan",
+    "country": "Türkiye",
+    "bio": "Çağdaş Türk edebiyatında kısa öykü ve roman yazarı.",
+    "slug": "hakan-arslan",
+    "avatar": "/covers/book-003.svg",
+    "bookCount": 7
+  },
+  {
+    "id": "aut-14",
+    "name": "Melis Öztürk",
+    "country": "Türkiye",
+    "bio": "Gelişim psikolojisi ve aile rehberliği uzmanı.",
+    "slug": "melis-ozturk",
+    "avatar": "/covers/book-004.svg",
+    "bookCount": 6
+  },
+  {
+    "id": "aut-15",
+    "name": "Onur Güneş",
+    "country": "Türkiye",
+    "bio": "Evren, astronomi ve bilim tarihi yazarı.",
+    "slug": "onur-gunes",
+    "avatar": "/covers/book-005.svg",
+    "bookCount": 7
+  },
+  {
+    "id": "aut-16",
+    "name": "Derya Kaplan",
+    "country": "Türkiye",
+    "bio": "Dünya edebiyatı çevirmeni ve romancı.",
+    "slug": "derya-kaplan",
+    "avatar": "/covers/book-006.svg",
+    "bookCount": 7
+  }
+]

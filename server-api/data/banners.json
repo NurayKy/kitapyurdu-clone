@@ -1,0 +1,42 @@
+[
+  {
+    "id": "bnr-1",
+    "title": "Kış Okuma Festivali Başladı",
+    "subtitle": "Seçili edebiyat, roman ve tarih kitaplarında %40’a varan indirim.",
+    "ctaLabel": "Kampanyayı İncele",
+    "targetUrl": "/kampanya/ayin-cok-satanlari",
+    "image": "/covers/book-001.svg",
+    "backgroundColor": "#f37021",
+    "order": 1
+  },
+  {
+    "id": "bnr-2",
+    "title": "Yeni Çıkan Kitapları Keşfet",
+    "subtitle": "En yeni baskılar ve özel ciltli edisyonlar tek adreste.",
+    "ctaLabel": "Yeni Çıkanlar",
+    "targetUrl": "/kampanya/yeni-cikan-kitaplar",
+    "image": "/covers/book-010.svg",
+    "backgroundColor": "#2c3e50",
+    "order": 2
+  },
+  {
+    "id": "bnr-3",
+    "title": "Çocuk Kitapları Şenliği",
+    "subtitle": "Genç okurlar için renkli ve eğitici hikayelerde fırsat zamanı.",
+    "ctaLabel": "Çocuk Kitapları",
+    "targetUrl": "/kampanya/cocuk-kitaplari-senligi",
+    "image": "/covers/book-055.svg",
+    "backgroundColor": "#16a085",
+    "order": 3
+  },
+  {
+    "id": "bnr-4",
+    "title": "Polisiye & Gerilim Koleksiyonu",
+    "subtitle": "Elinizden bırakamayacağınız sürükleyici kurgular.",
+    "ctaLabel": "Koleksiyonu Gör",
+    "targetUrl": "/kampanya/polisiye-ve-gerilim-haftasi",
+    "image": "/covers/book-091.svg",
+    "backgroundColor": "#4b3b63",
+    "order": 4
+  }
+]

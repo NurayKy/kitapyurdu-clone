@@ -1,0 +1,98 @@
+[
+  {
+    "id": "cat-1",
+    "name": "Edebiyat",
+    "description": "Türk ve dünya edebiyatından seçkin eserler.",
+    "slug": "edebiyat",
+    "parentId": null,
+    "bookCount": 18
+  },
+  {
+    "id": "cat-2",
+    "name": "Roman",
+    "description": "Klasik ve çağdaş roman koleksiyonları.",
+    "slug": "roman",
+    "parentId": null,
+    "bookCount": 18
+  },
+  {
+    "id": "cat-3",
+    "name": "Tarih",
+    "description": "Osmanlı, Türkiye ve dünya tarihi incelemeleri.",
+    "slug": "tarih",
+    "parentId": null,
+    "bookCount": 18
+  },
+  {
+    "id": "cat-4",
+    "name": "Felsefe",
+    "description": "Düşünce tarihi, etik ve modern felsefe kitapları.",
+    "slug": "felsefe",
+    "parentId": null,
+    "bookCount": 18
+  },
+  {
+    "id": "cat-5",
+    "name": "Bilim",
+    "description": "Popüler bilim, fizik, biyoloji ve teknoloji.",
+    "slug": "bilim",
+    "parentId": null,
+    "bookCount": 18
+  },
+  {
+    "id": "cat-6",
+    "name": "Kişisel Gelişim",
+    "description": "Alışkanlık, verimlilik ve iletişim rehberleri.",
+    "slug": "kisisel-gelisim",
+    "parentId": null,
+    "bookCount": 18
+  },
+  {
+    "id": "cat-7",
+    "name": "Çocuk Kitapları",
+    "description": "Okul öncesi ve ilkokul yaş gruplarına özel.",
+    "slug": "cocuk-kitaplari",
+    "parentId": null,
+    "bookCount": 18
+  },
+  {
+    "id": "cat-8",
+    "name": "Psikoloji",
+    "description": "İnsan davranışı, gelişim ve bilişsel psikoloji.",
+    "slug": "psikoloji",
+    "parentId": null,
+    "bookCount": 18
+  },
+  {
+    "id": "cat-9",
+    "name": "Ekonomi ve İş",
+    "description": "Piyasalar, girişimcilik ve yönetim kitapları.",
+    "slug": "ekonomi-ve-i-s",
+    "parentId": null,
+    "bookCount": 18
+  },
+  {
+    "id": "cat-10",
+    "name": "Şiir",
+    "description": "Modern ve klasik şiir antolojileri.",
+    "slug": "siir",
+    "parentId": null,
+    "bookCount": 18
+  },
+  {
+    "id": "cat-11",
+    "name": "Polisiye ve Gerilim",
+    "description": "Gizem, dedektiflik ve sürükleyici kurgular.",
+    "slug": "polisiye-ve-gerilim",
+    "parentId": null,
+    "bookCount": 18
+  },
+  {
+    "id": "cat-12",
+    "name": "Çizgi Roman",
+    "description": "Grafik romanlar ve illüstrasyonlu seriler.",
+    "slug": "cizgi-roman",
+    "parentId": null,
+    "bookCount": 18
+  }
+]
