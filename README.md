@@ -61,7 +61,17 @@ Eğitim amaçlı geliştirilmiş **Nuxt 3 · Vue 3 · TypeScript · Pinia · SSR
 | `/giris`, `/kayit`, `/sifre-sifirla` | CSR | Kimlik doğrulama |
 | `/hesabim/**` | CSR | Giriş gerektiren hesap alt sayfaları |
 
-## Bilinen Eksikler (Geliştirme Aşamasında)
-- Yerel JSON katalog verileri (100+ kitap, 10 kategori, 8 yayınevi) ve Express uçları eklenecek.
-- Atomic Design bileşenleri, Pinia store'lar, composable'lar, middleware'ler ve sayfalar sırayla geliştirilecek.
-- Firebase Authentication ve Firestore güvenlik kuralları bağlanacak.
+## Sayısal Gereksinim Özeti
+- **Sayfa (`pages/`):** 25 `.vue` sayfası *(alt sınır: 15)*
+- **Layout / Template (`layouts/`):** 4 (`default`, `auth`, `checkout`, `account`) *(alt sınır: 4)*
+- **Atomic Design:** 15 Atom · 12 Molecule · 12 Organism *(alt sınır: 15 / 12 / 8)*
+- **Pinia Store (`stores/`):** 5 (`auth`, `cart`, `favorites`, `catalog`, `ui`) *(alt sınır: 5)*
+- **Composable (`composables/`):** 6 (`useAuth`, `useCart`, `useBooks`, `useDebounce`, `useFormValidation`, `useToast`) *(alt sınır: 6)*
+- **Route Middleware (`middleware/`):** 3 (`auth`, `guest`, `cart-not-empty`) *(alt sınır: 3)*
+- **Express API (`server-api/index.ts`):** 18 GET ucu · 108 kitap · 12 kategori · 10 yayınevi · 16 yazar · 4 kampanya · 4 banner *(alt sınır: 12 uç / 100 ürün / 10 kategori / 8 marka)*
+- **Firebase:** `plugins/firebase.client.ts` + `firestore.rules` (6 koleksiyon) *(alt sınır: 4)*
+
+## Bilinen Notlar / Teslim Öncesi Yapılacaklar
+- `npm install` sonrası `npm run api` ve `npm run dev` ile uygulamayı tarayıcıda açıp responsive kırılımları ve konsolu kontrol edin.
+- Demo videosu (3–5 dk) ve en çok 2 sayfalık kısa rapor ayrıca hazırlanıp teslime eklenmelidir.
+- İleride eklenecek küçük iyileştirmelerle Git commit sayısını 50+ seviyesine çıkarabilirsiniz.
