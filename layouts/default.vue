@@ -1,15 +1,24 @@
 <script setup lang="ts">
 // Ana sayfa ve katalog sayfaları için temel iskelet.
-// Header, Footer ve drawer/modal organism'leri Adım 4'te bağlanır.
+const catalog = useCatalogStore()
+
+// Navigasyon kategorileri SSR sırasında da gelsin
+await useAsyncData('layout-catalog-ref', () => catalog.fetchReferenceData())
 </script>
 
 <template>
   <div class="layout-default">
-    <slot name="header" />
+    <AppHeader />
     <main class="layout-default__main">
       <slot />
     </main>
-    <slot name="footer" />
+    <AppFooter />
+
+    <!-- Global çekmece ve modal'lar -->
+    <MiniCartDrawer />
+    <MobileMenuDrawer />
+    <AuthModal />
+    <QuickViewModal />
   </div>
 </template>
 
