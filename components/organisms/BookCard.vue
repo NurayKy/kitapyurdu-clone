@@ -93,20 +93,22 @@ const handleToggleFavorite = () => {
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
   overflow: hidden;
-  transition: box-shadow 0.2s ease, transform 0.2s ease;
+  transition: box-shadow 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
 }
 
 .book-card:hover {
   box-shadow: var(--shadow-md);
+  border-color: #f6b385;
   transform: translateY(-2px);
 }
 
 .book-card__media {
   position: relative;
-  padding: var(--space-3);
-  background-color: #fafafa;
+  padding: var(--space-4) var(--space-3) var(--space-3);
+  background: linear-gradient(180deg, #fafafa 0%, #ffffff 100%);
   display: flex;
   justify-content: center;
+  border-bottom: 1px solid #f2f2f2;
 }
 
 .book-card__cover-link {
