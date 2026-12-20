@@ -56,6 +56,7 @@ const year = 2026
 <style scoped>
 .app-footer {
   background-color: var(--color-header-dark);
+  border-top: 3px solid var(--color-primary);
   color: #e0e0e0;
   margin-top: auto;
 }
