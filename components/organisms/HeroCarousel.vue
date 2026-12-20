@@ -19,14 +19,14 @@ const prev = () => {
   activeIndex.value = (activeIndex.value - 1 + props.banners.length) % props.banners.length
 }
 
-let timer: ReturnType<typeof setInterval> | undefined
+let timer: number | undefined
 
 onMounted(() => {
   timer = window.setInterval(next, 6000)
 })
 
 onBeforeUnmount(() => {
-  if (timer) clearInterval(timer)
+  if (timer !== undefined) window.clearInterval(timer)
 })
 </script>
 
