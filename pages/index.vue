@@ -34,6 +34,38 @@ const { data: homeData, pending, error, refresh } = await useAsyncData('home-pag
     <template v-else>
       <HeroCarousel v-if="catalog.banners.length" :banners="catalog.banners" />
 
+      <!-- Avantajlar şeridi -->
+      <section class="trust-strip" aria-label="Mağaza avantajları">
+        <div class="trust-strip__item">
+          <BaseIcon name="truck" :size="20" class="trust-strip__icon" />
+          <div>
+            <strong>500 TL Üzeri Ücretsiz Kargo</strong>
+            <small>Hızlı ve özenli paketleme (demo)</small>
+          </div>
+        </div>
+        <div class="trust-strip__item">
+          <BaseIcon name="shield" :size="20" class="trust-strip__icon" />
+          <div>
+            <strong>Güvenli Alışveriş</strong>
+            <small>Simüle edilmiş ödeme akışı</small>
+          </div>
+        </div>
+        <div class="trust-strip__item">
+          <BaseIcon name="star" :size="20" class="trust-strip__icon" />
+          <div>
+            <strong>108 Örnek Kitap</strong>
+            <small>12 kategori ve 10 yayınevi</small>
+          </div>
+        </div>
+        <div class="trust-strip__item">
+          <BaseIcon name="check" :size="20" class="trust-strip__icon" />
+          <div>
+            <strong>Kolay İade Bilgisi</strong>
+            <small>14 gün bilgilendirme politikası</small>
+          </div>
+        </div>
+      </section>
+
       <!-- Kategori kısayolları -->
       <section class="home-section">
         <div class="home-section__header">
@@ -94,6 +126,27 @@ const { data: homeData, pending, error, refresh } = await useAsyncData('home-pag
         <BookGrid :books="homeData?.newReleases || []" :loading="pending" :skeleton-count="8" />
       </section>
 
+      <!-- Öne Çıkan Yazarlar -->
+      <section v-if="catalog.authors.length" class="home-section">
+        <div class="home-section__header">
+          <h2 class="home-section__title">Haftanın Yazarları</h2>
+        </div>
+        <div class="authors-grid">
+          <NuxtLink
+            v-for="author in catalog.authors.slice(0, 6)"
+            :key="author.id"
+            :to="`/yazar/${author.slug}`"
+            class="author-pill-card"
+          >
+            <BaseAvatar :name="author.name" size="md" />
+            <div class="author-pill-card__info">
+              <strong>{{ author.name }}</strong>
+              <small>{{ author.bookCount }} kitap</small>
+            </div>
+          </NuxtLink>
+        </div>
+      </section>
+
       <!-- Öne Çıkan Yayınevleri -->
       <section v-if="catalog.publishers.length" class="home-section">
         <div class="home-section__header">
@@ -120,6 +173,73 @@ const { data: homeData, pending, error, refresh } = await useAsyncData('home-pag
   display: flex;
   flex-direction: column;
   gap: var(--space-8);
+}
+
+.trust-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+.trust-strip__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+}
+
+.trust-strip__icon {
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.trust-strip__item strong {
+  display: block;
+  font-size: var(--text-xs);
+  color: var(--color-text);
+}
+
+.trust-strip__item small {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--color-text-muted);
+}
+
+.authors-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+.author-pill-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-2);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4) var(--space-2);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.author-pill-card:hover {
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+.author-pill-card__info strong {
+  display: block;
+  font-size: var(--text-xs);
+}
+
+.author-pill-card__info small {
+  color: var(--color-text-muted);
+  font-size: 0.7rem;
 }
 
 .home-section__header {
@@ -254,6 +374,14 @@ const { data: homeData, pending, error, refresh } = await useAsyncData('home-pag
 }
 
 @media (max-width: 1024px) {
+  .trust-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .authors-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
   .campaign-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -264,6 +392,14 @@ const { data: homeData, pending, error, refresh } = await useAsyncData('home-pag
 }
 
 @media (max-width: 640px) {
+  .trust-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .authors-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .campaign-grid {
     grid-template-columns: 1fr;
   }
