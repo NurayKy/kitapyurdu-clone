@@ -345,8 +345,9 @@ const hasSuggestions = computed(() => {
 }
 
 .app-header__nav {
-  background-color: #fafafa;
+  background-color: #ffffff;
   border-top: 1px solid var(--color-border);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
 }
 
 .app-header__nav-inner {
@@ -354,19 +355,25 @@ const hasSuggestions = computed(() => {
   align-items: center;
   gap: var(--space-5);
   overflow-x: auto;
-  padding-top: 0.55rem;
-  padding-bottom: 0.55rem;
+  padding-top: 0.65rem;
+  padding-bottom: 0.65rem;
 }
 
 .app-header__nav-link {
+  position: relative;
   font-size: var(--text-sm);
   font-weight: 600;
   color: var(--color-text);
   white-space: nowrap;
+  padding-bottom: 0.15rem;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
 }
 
-.app-header__nav-link:hover {
-  color: var(--color-primary);
+.app-header__nav-link:hover,
+.app-header__nav-link.router-link-active {
+  color: var(--color-primary-dark);
+  border-bottom-color: var(--color-primary);
 }
 
 @media (max-width: 900px) {
