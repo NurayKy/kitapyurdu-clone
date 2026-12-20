@@ -27,41 +27,36 @@ export default defineNuxtPlugin(() => {
     !firebaseApiKey.startsWith('your-')
   )
 
-  if (!isConfigured) {
-    return {
-      provide: {
-        firebase: {
-          app: null,
-          auth: null,
-          db: null,
-          isConfigured: false
-        } satisfies FirebaseClientServices
-      }
+  let firebase: FirebaseClientServices = {
+    app: null,
+    auth: null,
+    db: null,
+    isConfigured: false
+  }
+
+  if (isConfigured) {
+    const app = getApps().length
+      ? getApps()[0]!
+      : initializeApp({
+          apiKey: firebaseApiKey,
+          authDomain: firebaseAuthDomain,
+          projectId: firebaseProjectId,
+          storageBucket: firebaseStorageBucket,
+          messagingSenderId: firebaseMessagingSenderId,
+          appId: firebaseAppId
+        })
+
+    firebase = {
+      app,
+      auth: getAuth(app),
+      db: getFirestore(app),
+      isConfigured: true
     }
   }
 
-  const app = getApps().length
-    ? getApps()[0]!
-    : initializeApp({
-        apiKey: firebaseApiKey,
-        authDomain: firebaseAuthDomain,
-        projectId: firebaseProjectId,
-        storageBucket: firebaseStorageBucket,
-        messagingSenderId: firebaseMessagingSenderId,
-        appId: firebaseAppId
-      })
-
-  const auth = getAuth(app)
-  const db = getFirestore(app)
-
   return {
     provide: {
-      firebase: {
-        app,
-        auth,
-        db,
-        isConfigured: true
-      } satisfies FirebaseClientServices
+      firebase
     }
   }
 })
