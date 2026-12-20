@@ -12,14 +12,14 @@
   --color-danger: #d9534f;
 
   /* Nötr renkler */
-  --color-bg: #f5f5f5;
+  --color-bg: #f4f4f4;
   --color-surface: #ffffff;
-  --color-border: #e5e5e5;
-  --color-border-strong: #cccccc;
-  --color-text: #333333;
+  --color-border: #e6e6e6;
+  --color-border-strong: #d0d0d0;
+  --color-text: #2e2e2e;
   --color-text-muted: #666666;
   --color-text-light: #999999;
-  --color-header-dark: #2c2c2c;
+  --color-header-dark: #282828;
 
   /* Tipografi */
   --font-sans: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
