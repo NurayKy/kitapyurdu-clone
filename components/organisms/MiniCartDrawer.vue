@@ -11,6 +11,20 @@ const goToCheckout = async () => {
   ui.closeMiniCart()
   await navigateTo('/odeme')
 }
+
+const handleKeydown = (event: KeyboardEvent) => {
+  if (event.key === 'Escape' && ui.isMiniCartOpen) {
+    ui.closeMiniCart()
+  }
+}
+
+onMounted(() => {
+  window.addEventListener('keydown', handleKeydown)
+})
+
+onBeforeUnmount(() => {
+  window.removeEventListener('keydown', handleKeydown)
+})
 </script>
 
 <template>
