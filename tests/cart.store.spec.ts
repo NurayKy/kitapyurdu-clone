@@ -15,11 +15,13 @@ const sampleBook: Book = {
   publisherSlug: 'ornek-yayinevi',
   publisherName: 'Örnek Yayınevi',
   categoryIds: ['cat-1'],
+  primaryCategorySlug: 'roman',
   isbn: '9780000000001',
   pageCount: 250,
   publishYear: 2024,
   language: 'Türkçe',
-  format: 'karton-kapak',
+  paperType: '2. Hamur',
+  dimensions: '13.5 x 21 cm',
   listPrice: 300,
   price: 200,
   discountRate: 33,
@@ -32,6 +34,7 @@ const sampleBook: Book = {
   isBestseller: true,
   isNewRelease: false,
   isFeatured: true,
+  badges: ['Çok Satan'],
   variants: []
 }
 
