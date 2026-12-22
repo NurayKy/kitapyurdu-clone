@@ -194,7 +194,12 @@ for (const cat of categoriesRaw) {
       categoryIds: [cat.id, secondCat.id],
       primaryCategorySlug: slugify(cat.name),
       coverImage: coverUrl,
-      gallery: [coverUrl],
+      gallery: [
+        coverUrl,
+        '/covers/preview-back.svg',
+        '/covers/preview-page.svg',
+        '/covers/preview-spine.svg'
+      ],
       listPrice,
       price,
       discountRate,

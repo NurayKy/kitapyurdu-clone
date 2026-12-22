@@ -1,7 +1,10 @@
 <script setup lang="ts">
 useSeoMeta({
   title: 'SSS / Yardım — KitapYurdu Klon',
-  description: 'Sıkça sorulan sorular ve yardım merkezi.'
+  description: 'Sıkça sorulan sorular ve yardım merkezi.',
+  ogTitle: 'SSS / Yardım — KitapYurdu Klon',
+  ogDescription: 'Sıkça sorulan sorular ve yardım merkezi.',
+  ogType: 'website'
 })
 
 const faqs = [

@@ -1,7 +1,10 @@
 <script setup lang="ts">
 useSeoMeta({
   title: 'İletişim — KitapYurdu Klon',
-  description: 'Örnek iletişim bilgileri ve mesaj formu.'
+  description: 'Örnek iletişim bilgileri ve mesaj formu.',
+  ogTitle: 'İletişim — KitapYurdu Klon',
+  ogDescription: 'Örnek iletişim bilgileri ve mesaj formu.',
+  ogType: 'website'
 })
 
 const toast = useToast()

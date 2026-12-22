@@ -1,7 +1,10 @@
 <script setup lang="ts">
 useSeoMeta({
   title: 'Gizlilik Politikası — KitapYurdu Klon',
-  description: 'Örnek gizlilik politikası ve veri koruma ilkeleri.'
+  description: 'Örnek gizlilik politikası ve veri koruma ilkeleri.',
+  ogTitle: 'Gizlilik Politikası — KitapYurdu Klon',
+  ogDescription: 'Örnek gizlilik politikası ve veri koruma ilkeleri.',
+  ogType: 'website'
 })
 </script>
 

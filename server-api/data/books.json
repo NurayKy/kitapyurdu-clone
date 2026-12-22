@@ -17,7 +17,10 @@
     "primaryCategorySlug": "edebiyat",
     "coverImage": "/covers/book-001.svg",
     "gallery": [
-      "/covers/book-001.svg"
+      "/covers/book-001.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 137,
     "price": 116.45,
@@ -75,7 +78,10 @@
     "primaryCategorySlug": "edebiyat",
     "coverImage": "/covers/book-002.svg",
     "gallery": [
-      "/covers/book-002.svg"
+      "/covers/book-002.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 154,
     "price": 123.2,
@@ -133,7 +139,10 @@
     "primaryCategorySlug": "edebiyat",
     "coverImage": "/covers/book-003.svg",
     "gallery": [
-      "/covers/book-003.svg"
+      "/covers/book-003.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 171,
     "price": 128.25,
@@ -191,7 +200,10 @@
     "primaryCategorySlug": "edebiyat",
     "coverImage": "/covers/book-004.svg",
     "gallery": [
-      "/covers/book-004.svg"
+      "/covers/book-004.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 188,
     "price": 131.6,
@@ -249,7 +261,10 @@
     "primaryCategorySlug": "edebiyat",
     "coverImage": "/covers/book-005.svg",
     "gallery": [
-      "/covers/book-005.svg"
+      "/covers/book-005.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 205,
     "price": 133.25,
@@ -310,7 +325,10 @@
     "primaryCategorySlug": "edebiyat",
     "coverImage": "/covers/book-006.svg",
     "gallery": [
-      "/covers/book-006.svg"
+      "/covers/book-006.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 222,
     "price": 133.2,
@@ -370,7 +388,10 @@
     "primaryCategorySlug": "edebiyat",
     "coverImage": "/covers/book-007.svg",
     "gallery": [
-      "/covers/book-007.svg"
+      "/covers/book-007.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 239,
     "price": 215.1,
@@ -428,7 +449,10 @@
     "primaryCategorySlug": "edebiyat",
     "coverImage": "/covers/book-008.svg",
     "gallery": [
-      "/covers/book-008.svg"
+      "/covers/book-008.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 256,
     "price": 217.6,
@@ -486,7 +510,10 @@
     "primaryCategorySlug": "edebiyat",
     "coverImage": "/covers/book-009.svg",
     "gallery": [
-      "/covers/book-009.svg"
+      "/covers/book-009.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 273,
     "price": 218.4,
@@ -546,7 +573,10 @@
     "primaryCategorySlug": "roman",
     "coverImage": "/covers/book-010.svg",
     "gallery": [
-      "/covers/book-010.svg"
+      "/covers/book-010.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 290,
     "price": 217.5,
@@ -607,7 +637,10 @@
     "primaryCategorySlug": "roman",
     "coverImage": "/covers/book-011.svg",
     "gallery": [
-      "/covers/book-011.svg"
+      "/covers/book-011.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 307,
     "price": 214.9,
@@ -665,7 +698,10 @@
     "primaryCategorySlug": "roman",
     "coverImage": "/covers/book-012.svg",
     "gallery": [
-      "/covers/book-012.svg"
+      "/covers/book-012.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 324,
     "price": 210.6,
@@ -725,7 +761,10 @@
     "primaryCategorySlug": "roman",
     "coverImage": "/covers/book-013.svg",
     "gallery": [
-      "/covers/book-013.svg"
+      "/covers/book-013.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 341,
     "price": 204.6,
@@ -785,7 +824,10 @@
     "primaryCategorySlug": "roman",
     "coverImage": "/covers/book-014.svg",
     "gallery": [
-      "/covers/book-014.svg"
+      "/covers/book-014.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 358,
     "price": 322.2,
@@ -843,7 +885,10 @@
     "primaryCategorySlug": "roman",
     "coverImage": "/covers/book-015.svg",
     "gallery": [
-      "/covers/book-015.svg"
+      "/covers/book-015.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 375,
     "price": 318.75,
@@ -903,7 +948,10 @@
     "primaryCategorySlug": "roman",
     "coverImage": "/covers/book-016.svg",
     "gallery": [
-      "/covers/book-016.svg"
+      "/covers/book-016.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 392,
     "price": 313.6,
@@ -961,7 +1009,10 @@
     "primaryCategorySlug": "roman",
     "coverImage": "/covers/book-017.svg",
     "gallery": [
-      "/covers/book-017.svg"
+      "/covers/book-017.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 409,
     "price": 306.75,
@@ -1019,7 +1070,10 @@
     "primaryCategorySlug": "roman",
     "coverImage": "/covers/book-018.svg",
     "gallery": [
-      "/covers/book-018.svg"
+      "/covers/book-018.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 426,
     "price": 298.2,
@@ -1077,7 +1131,10 @@
     "primaryCategorySlug": "tarih",
     "coverImage": "/covers/book-019.svg",
     "gallery": [
-      "/covers/book-019.svg"
+      "/covers/book-019.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 443,
     "price": 287.95,
@@ -1137,7 +1194,10 @@
     "primaryCategorySlug": "tarih",
     "coverImage": "/covers/book-020.svg",
     "gallery": [
-      "/covers/book-020.svg"
+      "/covers/book-020.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 120,
     "price": 72,
@@ -1199,7 +1259,10 @@
     "primaryCategorySlug": "tarih",
     "coverImage": "/covers/book-021.svg",
     "gallery": [
-      "/covers/book-021.svg"
+      "/covers/book-021.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 137,
     "price": 123.3,
@@ -1259,7 +1322,10 @@
     "primaryCategorySlug": "tarih",
     "coverImage": "/covers/book-022.svg",
     "gallery": [
-      "/covers/book-022.svg"
+      "/covers/book-022.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 154,
     "price": 130.9,
@@ -1317,7 +1383,10 @@
     "primaryCategorySlug": "tarih",
     "coverImage": "/covers/book-023.svg",
     "gallery": [
-      "/covers/book-023.svg"
+      "/covers/book-023.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 171,
     "price": 136.8,
@@ -1375,7 +1444,10 @@
     "primaryCategorySlug": "tarih",
     "coverImage": "/covers/book-024.svg",
     "gallery": [
-      "/covers/book-024.svg"
+      "/covers/book-024.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 188,
     "price": 141,
@@ -1433,7 +1505,10 @@
     "primaryCategorySlug": "tarih",
     "coverImage": "/covers/book-025.svg",
     "gallery": [
-      "/covers/book-025.svg"
+      "/covers/book-025.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 205,
     "price": 143.5,
@@ -1493,7 +1568,10 @@
     "primaryCategorySlug": "tarih",
     "coverImage": "/covers/book-026.svg",
     "gallery": [
-      "/covers/book-026.svg"
+      "/covers/book-026.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 222,
     "price": 144.3,
@@ -1553,7 +1631,10 @@
     "primaryCategorySlug": "tarih",
     "coverImage": "/covers/book-027.svg",
     "gallery": [
-      "/covers/book-027.svg"
+      "/covers/book-027.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 239,
     "price": 143.4,
@@ -1613,7 +1694,10 @@
     "primaryCategorySlug": "felsefe",
     "coverImage": "/covers/book-028.svg",
     "gallery": [
-      "/covers/book-028.svg"
+      "/covers/book-028.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 256,
     "price": 230.4,
@@ -1671,7 +1755,10 @@
     "primaryCategorySlug": "felsefe",
     "coverImage": "/covers/book-029.svg",
     "gallery": [
-      "/covers/book-029.svg"
+      "/covers/book-029.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 273,
     "price": 232.05,
@@ -1729,7 +1816,10 @@
     "primaryCategorySlug": "felsefe",
     "coverImage": "/covers/book-030.svg",
     "gallery": [
-      "/covers/book-030.svg"
+      "/covers/book-030.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 290,
     "price": 232,
@@ -1789,7 +1879,10 @@
     "primaryCategorySlug": "felsefe",
     "coverImage": "/covers/book-031.svg",
     "gallery": [
-      "/covers/book-031.svg"
+      "/covers/book-031.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 307,
     "price": 230.25,
@@ -1849,7 +1942,10 @@
     "primaryCategorySlug": "felsefe",
     "coverImage": "/covers/book-032.svg",
     "gallery": [
-      "/covers/book-032.svg"
+      "/covers/book-032.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 324,
     "price": 226.8,
@@ -1909,7 +2005,10 @@
     "primaryCategorySlug": "felsefe",
     "coverImage": "/covers/book-033.svg",
     "gallery": [
-      "/covers/book-033.svg"
+      "/covers/book-033.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 341,
     "price": 221.65,
@@ -1969,7 +2068,10 @@
     "primaryCategorySlug": "felsefe",
     "coverImage": "/covers/book-034.svg",
     "gallery": [
-      "/covers/book-034.svg"
+      "/covers/book-034.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 358,
     "price": 214.8,
@@ -2029,7 +2131,10 @@
     "primaryCategorySlug": "felsefe",
     "coverImage": "/covers/book-035.svg",
     "gallery": [
-      "/covers/book-035.svg"
+      "/covers/book-035.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 375,
     "price": 337.5,
@@ -2089,7 +2194,10 @@
     "primaryCategorySlug": "felsefe",
     "coverImage": "/covers/book-036.svg",
     "gallery": [
-      "/covers/book-036.svg"
+      "/covers/book-036.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 392,
     "price": 333.2,
@@ -2147,7 +2255,10 @@
     "primaryCategorySlug": "bilim",
     "coverImage": "/covers/book-037.svg",
     "gallery": [
-      "/covers/book-037.svg"
+      "/covers/book-037.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 409,
     "price": 327.2,
@@ -2205,7 +2316,10 @@
     "primaryCategorySlug": "bilim",
     "coverImage": "/covers/book-038.svg",
     "gallery": [
-      "/covers/book-038.svg"
+      "/covers/book-038.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 426,
     "price": 319.5,
@@ -2263,7 +2377,10 @@
     "primaryCategorySlug": "bilim",
     "coverImage": "/covers/book-039.svg",
     "gallery": [
-      "/covers/book-039.svg"
+      "/covers/book-039.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 443,
     "price": 310.1,
@@ -2321,7 +2438,10 @@
     "primaryCategorySlug": "bilim",
     "coverImage": "/covers/book-040.svg",
     "gallery": [
-      "/covers/book-040.svg"
+      "/covers/book-040.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 120,
     "price": 78,
@@ -2382,7 +2502,10 @@
     "primaryCategorySlug": "bilim",
     "coverImage": "/covers/book-041.svg",
     "gallery": [
-      "/covers/book-041.svg"
+      "/covers/book-041.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 137,
     "price": 82.2,
@@ -2442,7 +2565,10 @@
     "primaryCategorySlug": "bilim",
     "coverImage": "/covers/book-042.svg",
     "gallery": [
-      "/covers/book-042.svg"
+      "/covers/book-042.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 154,
     "price": 138.6,
@@ -2502,7 +2628,10 @@
     "primaryCategorySlug": "bilim",
     "coverImage": "/covers/book-043.svg",
     "gallery": [
-      "/covers/book-043.svg"
+      "/covers/book-043.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 171,
     "price": 145.35,
@@ -2562,7 +2691,10 @@
     "primaryCategorySlug": "bilim",
     "coverImage": "/covers/book-044.svg",
     "gallery": [
-      "/covers/book-044.svg"
+      "/covers/book-044.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 188,
     "price": 150.4,
@@ -2620,7 +2752,10 @@
     "primaryCategorySlug": "bilim",
     "coverImage": "/covers/book-045.svg",
     "gallery": [
-      "/covers/book-045.svg"
+      "/covers/book-045.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 205,
     "price": 153.75,
@@ -2680,7 +2815,10 @@
     "primaryCategorySlug": "kisisel-gelisim",
     "coverImage": "/covers/book-046.svg",
     "gallery": [
-      "/covers/book-046.svg"
+      "/covers/book-046.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 222,
     "price": 155.4,
@@ -2738,7 +2876,10 @@
     "primaryCategorySlug": "kisisel-gelisim",
     "coverImage": "/covers/book-047.svg",
     "gallery": [
-      "/covers/book-047.svg"
+      "/covers/book-047.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 239,
     "price": 155.35,
@@ -2798,7 +2939,10 @@
     "primaryCategorySlug": "kisisel-gelisim",
     "coverImage": "/covers/book-048.svg",
     "gallery": [
-      "/covers/book-048.svg"
+      "/covers/book-048.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 256,
     "price": 153.6,
@@ -2858,7 +3002,10 @@
     "primaryCategorySlug": "kisisel-gelisim",
     "coverImage": "/covers/book-049.svg",
     "gallery": [
-      "/covers/book-049.svg"
+      "/covers/book-049.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 273,
     "price": 245.7,
@@ -2916,7 +3063,10 @@
     "primaryCategorySlug": "kisisel-gelisim",
     "coverImage": "/covers/book-050.svg",
     "gallery": [
-      "/covers/book-050.svg"
+      "/covers/book-050.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 290,
     "price": 246.5,
@@ -2976,7 +3126,10 @@
     "primaryCategorySlug": "kisisel-gelisim",
     "coverImage": "/covers/book-051.svg",
     "gallery": [
-      "/covers/book-051.svg"
+      "/covers/book-051.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 307,
     "price": 245.6,
@@ -3034,7 +3187,10 @@
     "primaryCategorySlug": "kisisel-gelisim",
     "coverImage": "/covers/book-052.svg",
     "gallery": [
-      "/covers/book-052.svg"
+      "/covers/book-052.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 324,
     "price": 243,
@@ -3092,7 +3248,10 @@
     "primaryCategorySlug": "kisisel-gelisim",
     "coverImage": "/covers/book-053.svg",
     "gallery": [
-      "/covers/book-053.svg"
+      "/covers/book-053.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 341,
     "price": 238.7,
@@ -3152,7 +3311,10 @@
     "primaryCategorySlug": "kisisel-gelisim",
     "coverImage": "/covers/book-054.svg",
     "gallery": [
-      "/covers/book-054.svg"
+      "/covers/book-054.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 358,
     "price": 232.7,
@@ -3213,7 +3375,10 @@
     "primaryCategorySlug": "cocuk-kitaplari",
     "coverImage": "/covers/book-055.svg",
     "gallery": [
-      "/covers/book-055.svg"
+      "/covers/book-055.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 375,
     "price": 225,
@@ -3274,7 +3439,10 @@
     "primaryCategorySlug": "cocuk-kitaplari",
     "coverImage": "/covers/book-056.svg",
     "gallery": [
-      "/covers/book-056.svg"
+      "/covers/book-056.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 392,
     "price": 352.8,
@@ -3332,7 +3500,10 @@
     "primaryCategorySlug": "cocuk-kitaplari",
     "coverImage": "/covers/book-057.svg",
     "gallery": [
-      "/covers/book-057.svg"
+      "/covers/book-057.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 409,
     "price": 347.65,
@@ -3390,7 +3561,10 @@
     "primaryCategorySlug": "cocuk-kitaplari",
     "coverImage": "/covers/book-058.svg",
     "gallery": [
-      "/covers/book-058.svg"
+      "/covers/book-058.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 426,
     "price": 340.8,
@@ -3448,7 +3622,10 @@
     "primaryCategorySlug": "cocuk-kitaplari",
     "coverImage": "/covers/book-059.svg",
     "gallery": [
-      "/covers/book-059.svg"
+      "/covers/book-059.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 443,
     "price": 332.25,
@@ -3506,7 +3683,10 @@
     "primaryCategorySlug": "cocuk-kitaplari",
     "coverImage": "/covers/book-060.svg",
     "gallery": [
-      "/covers/book-060.svg"
+      "/covers/book-060.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 120,
     "price": 84,
@@ -3566,7 +3746,10 @@
     "primaryCategorySlug": "cocuk-kitaplari",
     "coverImage": "/covers/book-061.svg",
     "gallery": [
-      "/covers/book-061.svg"
+      "/covers/book-061.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 137,
     "price": 89.05,
@@ -3626,7 +3809,10 @@
     "primaryCategorySlug": "cocuk-kitaplari",
     "coverImage": "/covers/book-062.svg",
     "gallery": [
-      "/covers/book-062.svg"
+      "/covers/book-062.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 154,
     "price": 92.4,
@@ -3686,7 +3872,10 @@
     "primaryCategorySlug": "cocuk-kitaplari",
     "coverImage": "/covers/book-063.svg",
     "gallery": [
-      "/covers/book-063.svg"
+      "/covers/book-063.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 171,
     "price": 153.9,
@@ -3744,7 +3933,10 @@
     "primaryCategorySlug": "psikoloji",
     "coverImage": "/covers/book-064.svg",
     "gallery": [
-      "/covers/book-064.svg"
+      "/covers/book-064.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 188,
     "price": 159.8,
@@ -3804,7 +3996,10 @@
     "primaryCategorySlug": "psikoloji",
     "coverImage": "/covers/book-065.svg",
     "gallery": [
-      "/covers/book-065.svg"
+      "/covers/book-065.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 205,
     "price": 164,
@@ -3865,7 +4060,10 @@
     "primaryCategorySlug": "psikoloji",
     "coverImage": "/covers/book-066.svg",
     "gallery": [
-      "/covers/book-066.svg"
+      "/covers/book-066.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 222,
     "price": 166.5,
@@ -3923,7 +4121,10 @@
     "primaryCategorySlug": "psikoloji",
     "coverImage": "/covers/book-067.svg",
     "gallery": [
-      "/covers/book-067.svg"
+      "/covers/book-067.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 239,
     "price": 167.3,
@@ -3981,7 +4182,10 @@
     "primaryCategorySlug": "psikoloji",
     "coverImage": "/covers/book-068.svg",
     "gallery": [
-      "/covers/book-068.svg"
+      "/covers/book-068.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 256,
     "price": 166.4,
@@ -4041,7 +4245,10 @@
     "primaryCategorySlug": "psikoloji",
     "coverImage": "/covers/book-069.svg",
     "gallery": [
-      "/covers/book-069.svg"
+      "/covers/book-069.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 273,
     "price": 163.8,
@@ -4101,7 +4308,10 @@
     "primaryCategorySlug": "psikoloji",
     "coverImage": "/covers/book-070.svg",
     "gallery": [
-      "/covers/book-070.svg"
+      "/covers/book-070.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 290,
     "price": 261,
@@ -4161,7 +4371,10 @@
     "primaryCategorySlug": "psikoloji",
     "coverImage": "/covers/book-071.svg",
     "gallery": [
-      "/covers/book-071.svg"
+      "/covers/book-071.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 307,
     "price": 260.95,
@@ -4219,7 +4432,10 @@
     "primaryCategorySlug": "psikoloji",
     "coverImage": "/covers/book-072.svg",
     "gallery": [
-      "/covers/book-072.svg"
+      "/covers/book-072.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 324,
     "price": 259.2,
@@ -4277,7 +4493,10 @@
     "primaryCategorySlug": "ekonomi-ve-i-s",
     "coverImage": "/covers/book-073.svg",
     "gallery": [
-      "/covers/book-073.svg"
+      "/covers/book-073.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 341,
     "price": 255.75,
@@ -4335,7 +4554,10 @@
     "primaryCategorySlug": "ekonomi-ve-i-s",
     "coverImage": "/covers/book-074.svg",
     "gallery": [
-      "/covers/book-074.svg"
+      "/covers/book-074.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 358,
     "price": 250.6,
@@ -4393,7 +4615,10 @@
     "primaryCategorySlug": "ekonomi-ve-i-s",
     "coverImage": "/covers/book-075.svg",
     "gallery": [
-      "/covers/book-075.svg"
+      "/covers/book-075.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 375,
     "price": 243.75,
@@ -4455,7 +4680,10 @@
     "primaryCategorySlug": "ekonomi-ve-i-s",
     "coverImage": "/covers/book-076.svg",
     "gallery": [
-      "/covers/book-076.svg"
+      "/covers/book-076.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 392,
     "price": 235.2,
@@ -4516,7 +4744,10 @@
     "primaryCategorySlug": "ekonomi-ve-i-s",
     "coverImage": "/covers/book-077.svg",
     "gallery": [
-      "/covers/book-077.svg"
+      "/covers/book-077.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 409,
     "price": 368.1,
@@ -4574,7 +4805,10 @@
     "primaryCategorySlug": "ekonomi-ve-i-s",
     "coverImage": "/covers/book-078.svg",
     "gallery": [
-      "/covers/book-078.svg"
+      "/covers/book-078.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 426,
     "price": 362.1,
@@ -4632,7 +4866,10 @@
     "primaryCategorySlug": "ekonomi-ve-i-s",
     "coverImage": "/covers/book-079.svg",
     "gallery": [
-      "/covers/book-079.svg"
+      "/covers/book-079.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 443,
     "price": 354.4,
@@ -4690,7 +4927,10 @@
     "primaryCategorySlug": "ekonomi-ve-i-s",
     "coverImage": "/covers/book-080.svg",
     "gallery": [
-      "/covers/book-080.svg"
+      "/covers/book-080.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 120,
     "price": 90,
@@ -4750,7 +4990,10 @@
     "primaryCategorySlug": "ekonomi-ve-i-s",
     "coverImage": "/covers/book-081.svg",
     "gallery": [
-      "/covers/book-081.svg"
+      "/covers/book-081.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 137,
     "price": 95.9,
@@ -4808,7 +5051,10 @@
     "primaryCategorySlug": "siir",
     "coverImage": "/covers/book-082.svg",
     "gallery": [
-      "/covers/book-082.svg"
+      "/covers/book-082.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 154,
     "price": 100.1,
@@ -4868,7 +5114,10 @@
     "primaryCategorySlug": "siir",
     "coverImage": "/covers/book-083.svg",
     "gallery": [
-      "/covers/book-083.svg"
+      "/covers/book-083.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 171,
     "price": 102.6,
@@ -4928,7 +5177,10 @@
     "primaryCategorySlug": "siir",
     "coverImage": "/covers/book-084.svg",
     "gallery": [
-      "/covers/book-084.svg"
+      "/covers/book-084.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 188,
     "price": 169.2,
@@ -4986,7 +5238,10 @@
     "primaryCategorySlug": "siir",
     "coverImage": "/covers/book-085.svg",
     "gallery": [
-      "/covers/book-085.svg"
+      "/covers/book-085.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 205,
     "price": 174.25,
@@ -5046,7 +5301,10 @@
     "primaryCategorySlug": "siir",
     "coverImage": "/covers/book-086.svg",
     "gallery": [
-      "/covers/book-086.svg"
+      "/covers/book-086.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 222,
     "price": 177.6,
@@ -5106,7 +5364,10 @@
     "primaryCategorySlug": "siir",
     "coverImage": "/covers/book-087.svg",
     "gallery": [
-      "/covers/book-087.svg"
+      "/covers/book-087.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 239,
     "price": 179.25,
@@ -5166,7 +5427,10 @@
     "primaryCategorySlug": "siir",
     "coverImage": "/covers/book-088.svg",
     "gallery": [
-      "/covers/book-088.svg"
+      "/covers/book-088.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 256,
     "price": 179.2,
@@ -5224,7 +5488,10 @@
     "primaryCategorySlug": "siir",
     "coverImage": "/covers/book-089.svg",
     "gallery": [
-      "/covers/book-089.svg"
+      "/covers/book-089.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 273,
     "price": 177.45,
@@ -5284,7 +5551,10 @@
     "primaryCategorySlug": "siir",
     "coverImage": "/covers/book-090.svg",
     "gallery": [
-      "/covers/book-090.svg"
+      "/covers/book-090.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 290,
     "price": 174,
@@ -5345,7 +5615,10 @@
     "primaryCategorySlug": "polisiye-ve-gerilim",
     "coverImage": "/covers/book-091.svg",
     "gallery": [
-      "/covers/book-091.svg"
+      "/covers/book-091.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 307,
     "price": 276.3,
@@ -5403,7 +5676,10 @@
     "primaryCategorySlug": "polisiye-ve-gerilim",
     "coverImage": "/covers/book-092.svg",
     "gallery": [
-      "/covers/book-092.svg"
+      "/covers/book-092.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 324,
     "price": 275.4,
@@ -5461,7 +5737,10 @@
     "primaryCategorySlug": "polisiye-ve-gerilim",
     "coverImage": "/covers/book-093.svg",
     "gallery": [
-      "/covers/book-093.svg"
+      "/covers/book-093.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 341,
     "price": 272.8,
@@ -5519,7 +5798,10 @@
     "primaryCategorySlug": "polisiye-ve-gerilim",
     "coverImage": "/covers/book-094.svg",
     "gallery": [
-      "/covers/book-094.svg"
+      "/covers/book-094.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 358,
     "price": 268.5,
@@ -5577,7 +5859,10 @@
     "primaryCategorySlug": "polisiye-ve-gerilim",
     "coverImage": "/covers/book-095.svg",
     "gallery": [
-      "/covers/book-095.svg"
+      "/covers/book-095.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 375,
     "price": 262.5,
@@ -5637,7 +5922,10 @@
     "primaryCategorySlug": "polisiye-ve-gerilim",
     "coverImage": "/covers/book-096.svg",
     "gallery": [
-      "/covers/book-096.svg"
+      "/covers/book-096.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 392,
     "price": 254.8,
@@ -5697,7 +5985,10 @@
     "primaryCategorySlug": "polisiye-ve-gerilim",
     "coverImage": "/covers/book-097.svg",
     "gallery": [
-      "/covers/book-097.svg"
+      "/covers/book-097.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 409,
     "price": 245.4,
@@ -5758,7 +6049,10 @@
     "primaryCategorySlug": "polisiye-ve-gerilim",
     "coverImage": "/covers/book-098.svg",
     "gallery": [
-      "/covers/book-098.svg"
+      "/covers/book-098.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 426,
     "price": 383.4,
@@ -5818,7 +6112,10 @@
     "primaryCategorySlug": "polisiye-ve-gerilim",
     "coverImage": "/covers/book-099.svg",
     "gallery": [
-      "/covers/book-099.svg"
+      "/covers/book-099.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 443,
     "price": 376.55,
@@ -5876,7 +6173,10 @@
     "primaryCategorySlug": "cizgi-roman",
     "coverImage": "/covers/book-100.svg",
     "gallery": [
-      "/covers/book-100.svg"
+      "/covers/book-100.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 120,
     "price": 96,
@@ -5936,7 +6236,10 @@
     "primaryCategorySlug": "cizgi-roman",
     "coverImage": "/covers/book-101.svg",
     "gallery": [
-      "/covers/book-101.svg"
+      "/covers/book-101.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 137,
     "price": 102.75,
@@ -5994,7 +6297,10 @@
     "primaryCategorySlug": "cizgi-roman",
     "coverImage": "/covers/book-102.svg",
     "gallery": [
-      "/covers/book-102.svg"
+      "/covers/book-102.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 154,
     "price": 107.8,
@@ -6052,7 +6358,10 @@
     "primaryCategorySlug": "cizgi-roman",
     "coverImage": "/covers/book-103.svg",
     "gallery": [
-      "/covers/book-103.svg"
+      "/covers/book-103.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 171,
     "price": 111.15,
@@ -6112,7 +6421,10 @@
     "primaryCategorySlug": "cizgi-roman",
     "coverImage": "/covers/book-104.svg",
     "gallery": [
-      "/covers/book-104.svg"
+      "/covers/book-104.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 188,
     "price": 112.8,
@@ -6172,7 +6484,10 @@
     "primaryCategorySlug": "cizgi-roman",
     "coverImage": "/covers/book-105.svg",
     "gallery": [
-      "/covers/book-105.svg"
+      "/covers/book-105.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 205,
     "price": 184.5,
@@ -6232,7 +6547,10 @@
     "primaryCategorySlug": "cizgi-roman",
     "coverImage": "/covers/book-106.svg",
     "gallery": [
-      "/covers/book-106.svg"
+      "/covers/book-106.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 222,
     "price": 188.7,
@@ -6290,7 +6608,10 @@
     "primaryCategorySlug": "cizgi-roman",
     "coverImage": "/covers/book-107.svg",
     "gallery": [
-      "/covers/book-107.svg"
+      "/covers/book-107.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 239,
     "price": 191.2,
@@ -6348,7 +6669,10 @@
     "primaryCategorySlug": "cizgi-roman",
     "coverImage": "/covers/book-108.svg",
     "gallery": [
-      "/covers/book-108.svg"
+      "/covers/book-108.svg",
+      "/covers/preview-back.svg",
+      "/covers/preview-page.svg",
+      "/covers/preview-spine.svg"
     ],
     "listPrice": 256,
     "price": 192,

@@ -23,7 +23,10 @@ const campaign = computed(() => data.value?.data || null)
 
 useSeoMeta({
   title: () => `${campaign.value?.title || 'Kampanya'} — KitapYurdu Klon`,
-  description: () => campaign.value?.description || 'Özel kitap kampanyası.'
+  description: () => campaign.value?.description || 'Özel kitap kampanyası.',
+  ogTitle: () => `${campaign.value?.title || 'Kampanya'} — KitapYurdu Klon`,
+  ogDescription: () => campaign.value?.description || 'Özel kitap kampanyası.',
+  ogType: 'website'
 })
 </script>
 

@@ -22,7 +22,10 @@ const { data, pending, error, refresh } = await useAsyncData(
 
 useSeoMeta({
   title: () => `${data.value?.publisher.name || 'Yayınevi'} Kitapları — KitapYurdu Klon`,
-  description: () => data.value?.publisher.description || 'Yayınevi kitapları.'
+  description: () => data.value?.publisher.description || 'Yayınevi kitapları.',
+  ogTitle: () => `${data.value?.publisher.name || 'Yayınevi'} Kitapları — KitapYurdu Klon`,
+  ogDescription: () => data.value?.publisher.description || 'Yayınevi kitapları.',
+  ogType: 'website'
 })
 
 const handlePage = async (page: number) => {

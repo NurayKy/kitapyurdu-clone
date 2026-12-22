@@ -1,7 +1,10 @@
 <script setup lang="ts">
 useSeoMeta({
   title: 'Hakkımızda — KitapYurdu Klon',
-  description: 'Eğitim amaçlı geliştirilen KitapYurdu Klon projesi hakkında bilgi.'
+  description: 'Eğitim amaçlı geliştirilen KitapYurdu Klon projesi hakkında bilgi.',
+  ogTitle: 'Hakkımızda — KitapYurdu Klon',
+  ogDescription: 'Eğitim amaçlı geliştirilen KitapYurdu Klon projesi hakkında bilgi.',
+  ogType: 'website'
 })
 </script>
 

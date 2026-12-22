@@ -21,7 +21,10 @@ const { data, pending, error, refresh } = await useAsyncData(
 
 useSeoMeta({
   title: () => `${data.value?.author.name || 'Yazar'} Kitapları — KitapYurdu Klon`,
-  description: () => data.value?.author.bio || 'Yazar biyografisi ve kitapları.'
+  description: () => data.value?.author.bio || 'Yazar biyografisi ve kitapları.',
+  ogTitle: () => `${data.value?.author.name || 'Yazar'} Kitapları — KitapYurdu Klon`,
+  ogDescription: () => data.value?.author.bio || 'Yazar biyografisi ve kitapları.',
+  ogType: 'profile'
 })
 </script>
 

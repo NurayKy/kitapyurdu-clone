@@ -28,10 +28,25 @@ const relatedBooks = computed(() => detailData.value?.related || [])
 
 const selectedVariant = ref<BookVariant | undefined>(undefined)
 const quantity = ref(1)
+const activeImage = ref('')
+
+const galleryImages = computed<string[]>(() => {
+  if (!book.value) return []
+  if (book.value.gallery && book.value.gallery.length > 0) {
+    return book.value.gallery
+  }
+  return [book.value.coverImage]
+})
+
+const getGalleryLabel = (index: number): string => {
+  const labels = ['Ön Kapak', 'Arka Kapak', 'İç Sayfa Örneği', 'Baskı & Cilt Detayı']
+  return labels[index] || `Görsel ${index + 1}`
+}
 
 watch(book, (val) => {
   selectedVariant.value = val?.variants?.[0]
   quantity.value = 1
+  activeImage.value = val?.gallery?.[0] || val?.coverImage || ''
 }, { immediate: true })
 
 const activePrice = computed(() => selectedVariant.value?.price ?? book.value?.price ?? 0)
@@ -69,7 +84,9 @@ const submitReview = () => {
 useSeoMeta({
   title: () => (book.value ? `${book.value.title} — ${book.value.authorName}` : 'Kitap Detayı'),
   description: () => book.value?.description || 'Kitap detay sayfası.',
-  ogTitle: () => book.value?.title || 'Kitap Detayı'
+  ogTitle: () => book.value?.title || 'Kitap Detayı',
+  ogDescription: () => book.value?.description || 'Kitap detay sayfası.',
+  ogType: 'book'
 })
 </script>
 
@@ -98,7 +115,25 @@ useSeoMeta({
 
       <section class="detail-card">
         <div class="detail-card__media">
-          <img :src="book.coverImage" :alt="book.title" class="detail-card__cover">
+          <img
+            :src="activeImage || book.coverImage"
+            :alt="book.title"
+            class="detail-card__cover"
+          >
+          <div v-if="galleryImages.length > 1" class="detail-gallery" role="group" aria-label="Ürün görsel galerisi">
+            <button
+              v-for="(imgUrl, index) in galleryImages"
+              :key="imgUrl"
+              type="button"
+              :class="['detail-gallery__thumb', { 'detail-gallery__thumb--active': (activeImage || book.coverImage) === imgUrl }]"
+              :aria-label="`${book.title} — ${getGalleryLabel(index)}`"
+              :aria-pressed="(activeImage || book.coverImage) === imgUrl"
+              :title="getGalleryLabel(index)"
+              @click="activeImage = imgUrl"
+            >
+              <img :src="imgUrl" :alt="getGalleryLabel(index)">
+            </button>
+          </div>
         </div>
 
         <div class="detail-card__info">
@@ -254,6 +289,41 @@ useSeoMeta({
   object-fit: cover;
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-md);
+}
+
+.detail-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+
+.detail-gallery__thumb {
+  padding: 0;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background-color: var(--color-surface);
+  cursor: pointer;
+  aspect-ratio: 3 / 4.4;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.detail-gallery__thumb:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-1px);
+}
+
+.detail-gallery__thumb--active {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 2px rgba(232, 106, 36, 0.2);
+}
+
+.detail-gallery__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .detail-card__info {

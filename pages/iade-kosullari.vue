@@ -1,7 +1,10 @@
 <script setup lang="ts">
 useSeoMeta({
   title: 'İade ve Değişim Koşulları — KitapYurdu Klon',
-  description: 'Örnek iade ve değişim koşulları bilgilendirmesi.'
+  description: 'Örnek iade ve değişim koşulları bilgilendirmesi.',
+  ogTitle: 'İade ve Değişim Koşulları — KitapYurdu Klon',
+  ogDescription: 'Örnek iade ve değişim koşulları bilgilendirmesi.',
+  ogType: 'website'
 })
 </script>
 

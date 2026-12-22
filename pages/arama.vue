@@ -23,7 +23,11 @@ const { data: result, pending, error, refresh } = await useAsyncData(
 useSeoMeta({
   title: () =>
     searchTerm.value ? `"${searchTerm.value}" Arama Sonuçları` : 'Kitap Arama — KitapYurdu Klon',
-  description: 'Kitap adı, yazar, yayınevi veya ISBN ile arama yapın.'
+  description: 'Kitap adı, yazar, yayınevi veya ISBN ile arama yapın.',
+  ogTitle: () =>
+    searchTerm.value ? `"${searchTerm.value}" Arama Sonuçları` : 'Kitap Arama — KitapYurdu Klon',
+  ogDescription: 'Kitap adı, yazar, yayınevi veya ISBN ile arama yapın.',
+  ogType: 'website'
 })
 
 const handleSort = async (value: string) => {

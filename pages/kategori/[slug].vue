@@ -42,7 +42,10 @@ const { data: result, pending, error, refresh } = await useAsyncData(
 
 useSeoMeta({
   title: () => `${category.value?.name || 'Kategori'} Kitapları — KitapYurdu Klon`,
-  description: () => category.value?.description || 'Seçkin kitap kategorisini inceleyin.'
+  description: () => category.value?.description || 'Seçkin kitap kategorisini inceleyin.',
+  ogTitle: () => `${category.value?.name || 'Kategori'} Kitapları — KitapYurdu Klon`,
+  ogDescription: () => category.value?.description || 'Seçkin kitap kategorisini inceleyin.',
+  ogType: 'website'
 })
 
 const applyFilters = async () => {

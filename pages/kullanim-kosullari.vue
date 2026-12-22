@@ -1,7 +1,10 @@
 <script setup lang="ts">
 useSeoMeta({
   title: 'Kullanım Koşulları — KitapYurdu Klon',
-  description: 'Örnek kullanım koşulları metni.'
+  description: 'Örnek kullanım koşulları metni.',
+  ogTitle: 'Kullanım Koşulları — KitapYurdu Klon',
+  ogDescription: 'Örnek kullanım koşulları metni.',
+  ogType: 'website'
 })
 </script>
 

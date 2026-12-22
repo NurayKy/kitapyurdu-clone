@@ -63,7 +63,12 @@ Eğitim amaçlı geliştirilmiş **Nuxt 3 · Vue 3 · TypeScript · Pinia · SSR
 | `/hakkimizda`, `/sss`, `/iletisim`, `/gizlilik-politikasi`, `/iade-kosullari`, `/kullanim-kosullari` | SSG (prerender) | Nadir değişen statik içerik |
 | `/sepet`, `/odeme`, `/siparis-onayi` | CSR | Kullanıcıya özel satın alma akışı |
 | `/giris`, `/kayit`, `/sifre-sifirla` | CSR | Kimlik doğrulama |
-| `/hesabim/**` | CSR | Giriş gerektiren hesap alt sayfaları |
+| `/hesabim` | CSR | Profilim sayfası (`auth` middleware, `account` layout) |
+| `/hesabim/siparislerim` | CSR | Sipariş listesi (`auth` middleware, `account` layout) |
+| `/hesabim/siparislerim/[id]` | CSR | Sipariş detayı (`auth` middleware, `account` layout) |
+| `/hesabim/adreslerim` | CSR | Adres yönetimi ve ekle/düzenle modalı (`auth` middleware, `account` layout) |
+| `/hesabim/favorilerim` | CSR | Favori kitaplarım (`auth` middleware, `account` layout) |
+| `/hesabim/yorumlarim` | CSR | Yorumlarım ve değerlendirmelerim (`auth` middleware, `account` layout) |
 
 ## Sayısal Gereksinim Özeti
 - **Sayfa (`pages/`):** 25 `.vue` sayfası *(alt sınır: 15)*
