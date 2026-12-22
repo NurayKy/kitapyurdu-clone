@@ -393,7 +393,7 @@ useSeoMeta({
   gap: var(--space-3);
   margin: var(--space-2) 0 0;
   padding: var(--space-4);
-  background-color: #fafafa;
+  background-color: var(--color-bg);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-sm);
   font-size: var(--text-xs);

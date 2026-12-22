@@ -69,8 +69,10 @@ const onInput = (event: Event) => {
 }
 
 .base-input:disabled {
-  background-color: #f0f0f0;
+  background-color: var(--color-bg);
+  color: var(--color-text-muted);
   cursor: not-allowed;
+  opacity: 0.85;
 }
 
 .base-input--invalid {
