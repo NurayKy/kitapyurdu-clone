@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /sepet
+Disallow: /odeme
+Disallow: /siparis-onayi
+Disallow: /hesabim/
+Allow: /
