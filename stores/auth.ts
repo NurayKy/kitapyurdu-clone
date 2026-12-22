@@ -6,8 +6,18 @@ import {
   signOut,
   updateProfile
 } from 'firebase/auth'
-import { doc, setDoc } from 'firebase/firestore'
+import {
+  collection,
+  deleteDoc,
+  doc,
+  getDoc,
+  getDocs,
+  query,
+  setDoc,
+  where
+} from 'firebase/firestore'
 import type { Address, Order, Review, UserProfile } from '~/types'
+import { getAuthenticatedFirebaseUid, getFirebaseClient, logFirestoreError } from '~/utils/firebase'
 
 const USER_KEY = 'ky_user_profile'
 const ADDRESSES_KEY = 'ky_user_addresses'
@@ -52,15 +62,52 @@ export const useAuthStore = defineStore('auth', () => {
     reviews.value = loadLocal<Review[]>(REVIEWS_KEY, [])
   }
 
-  const getFirebase = () => {
-    const nuxtApp = useNuxtApp()
-    return nuxtApp.$firebase as
-      | {
-          auth: ReturnType<typeof import('firebase/auth').getAuth> | null
-          db: ReturnType<typeof import('firebase/firestore').getFirestore> | null
-          isConfigured: boolean
-        }
-      | undefined
+  const getFirebase = () => getFirebaseClient()
+
+  const loadUserDataFromFirestore = async (uid: string): Promise<void> => {
+    const fb = getFirebaseClient()
+    if (!fb?.db) return
+    try {
+      const [profileSnap, addrSnap, ordSnap, revSnap] = await Promise.all([
+        getDoc(doc(fb.db, 'users', uid)),
+        getDocs(query(collection(fb.db, 'addresses'), where('userId', '==', uid))),
+        getDocs(query(collection(fb.db, 'orders'), where('userId', '==', uid))),
+        getDocs(query(collection(fb.db, 'reviews'), where('userId', '==', uid)))
+      ])
+
+      if (profileSnap.exists()) {
+        user.value = profileSnap.data() as UserProfile
+        saveLocal(USER_KEY, user.value)
+      }
+
+      if (!addrSnap.empty) {
+        addresses.value = addrSnap.docs.map((d) => d.data() as Address)
+        saveLocal(ADDRESSES_KEY, addresses.value)
+      }
+
+      if (!ordSnap.empty) {
+        orders.value = ordSnap.docs
+          .map((d) => d.data() as Order)
+          .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
+        saveLocal(ORDERS_KEY, orders.value)
+      }
+
+      if (!revSnap.empty) {
+        reviews.value = revSnap.docs
+          .map((d) => d.data() as Review)
+          .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
+        saveLocal(REVIEWS_KEY, reviews.value)
+      }
+
+      const cartStore = useCartStore()
+      const favoritesStore = useFavoritesStore()
+      await Promise.all([
+        cartStore.loadFromFirestore(uid),
+        favoritesStore.loadFromFirestore(uid)
+      ])
+    } catch (err: unknown) {
+      logFirestoreError('userData:read', err)
+    }
   }
 
   const login = async (email: string, password: string): Promise<void> => {
@@ -75,6 +122,7 @@ export const useAuthStore = defineStore('auth', () => {
           displayName: cred.user.displayName || email.split('@')[0] || 'Okur',
           createdAt: new Date().toISOString()
         }
+        await loadUserDataFromFirestore(cred.user.uid)
       } else {
         // Firebase anahtarları henüz girilmediyse yerel demo oturumu aç
         user.value = {
@@ -141,19 +189,33 @@ export const useAuthStore = defineStore('auth', () => {
     if (!user.value) return
     user.value = { ...user.value, ...patch }
     saveLocal(USER_KEY, user.value)
+    const uid = getAuthenticatedFirebaseUid()
+    const fb = getFirebaseClient()
+    if (uid && fb?.db) {
+      setDoc(doc(fb.db, 'users', uid), user.value, { merge: true }).catch((err: unknown) =>
+        logFirestoreError('users:update', err)
+      )
+    }
   }
 
   const addAddress = (address: Omit<Address, 'id' | 'userId'>) => {
+    const uid = getAuthenticatedFirebaseUid()
     const newAddress: Address = {
       ...address,
       id: `addr-${Date.now()}`,
-      userId: user.value?.uid || 'guest'
+      userId: uid || user.value?.uid || 'guest'
     }
     if (newAddress.isDefault) {
       addresses.value = addresses.value.map((a) => ({ ...a, isDefault: false }))
     }
     addresses.value.push(newAddress)
     saveLocal(ADDRESSES_KEY, addresses.value)
+    const fb = getFirebaseClient()
+    if (uid && fb?.db) {
+      setDoc(doc(fb.db, 'addresses', newAddress.id), newAddress).catch((err: unknown) =>
+        logFirestoreError('addresses:create', err)
+      )
+    }
     return newAddress
   }
 
@@ -161,40 +223,73 @@ export const useAuthStore = defineStore('auth', () => {
     if (patch.isDefault) {
       addresses.value = addresses.value.map((a) => ({ ...a, isDefault: false }))
     }
-    addresses.value = addresses.value.map((a) =>
-      a.id === id ? { ...a, ...patch } : a
-    )
+    let updatedAddress: Address | undefined
+    addresses.value = addresses.value.map((a) => {
+      if (a.id === id) {
+        updatedAddress = { ...a, ...patch }
+        return updatedAddress
+      }
+      return a
+    })
     saveLocal(ADDRESSES_KEY, addresses.value)
+    const uid = getAuthenticatedFirebaseUid()
+    const fb = getFirebaseClient()
+    if (uid && fb?.db && updatedAddress) {
+      setDoc(doc(fb.db, 'addresses', id), updatedAddress, { merge: true }).catch((err: unknown) =>
+        logFirestoreError('addresses:update', err)
+      )
+    }
   }
 
   const removeAddress = (id: string) => {
     addresses.value = addresses.value.filter((a) => a.id !== id)
     saveLocal(ADDRESSES_KEY, addresses.value)
+    const uid = getAuthenticatedFirebaseUid()
+    const fb = getFirebaseClient()
+    if (uid && fb?.db) {
+      deleteDoc(doc(fb.db, 'addresses', id)).catch((err: unknown) =>
+        logFirestoreError('addresses:delete', err)
+      )
+    }
   }
 
   const addOrder = (order: Omit<Order, 'id' | 'orderNumber' | 'createdAt' | 'userId'>): Order => {
+    const uid = getAuthenticatedFirebaseUid()
     const created: Order = {
       ...order,
       id: `ord-${Date.now()}`,
       orderNumber: `KY-${String(Math.floor(100000 + Math.random() * 900000))}`,
-      userId: user.value?.uid || 'guest',
+      userId: uid || user.value?.uid || 'guest',
       createdAt: new Date().toISOString()
     }
     orders.value.unshift(created)
     saveLocal(ORDERS_KEY, orders.value)
+    const fb = getFirebaseClient()
+    if (uid && fb?.db) {
+      setDoc(doc(fb.db, 'orders', created.id), created).catch((err: unknown) =>
+        logFirestoreError('orders:create', err)
+      )
+    }
     return created
   }
 
   const addReview = (review: Omit<Review, 'id' | 'userId' | 'userName' | 'createdAt'>): Review => {
+    const uid = getAuthenticatedFirebaseUid()
     const created: Review = {
       ...review,
       id: `rev-${Date.now()}`,
-      userId: user.value?.uid || 'guest',
+      userId: uid || user.value?.uid || 'guest',
       userName: user.value?.displayName || 'Okur',
       createdAt: new Date().toISOString()
     }
     reviews.value.unshift(created)
     saveLocal(REVIEWS_KEY, reviews.value)
+    const fb = getFirebaseClient()
+    if (uid && fb?.db) {
+      setDoc(doc(fb.db, 'reviews', created.id), created).catch((err: unknown) =>
+        logFirestoreError('reviews:create', err)
+      )
+    }
     return created
   }
 

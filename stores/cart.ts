@@ -1,5 +1,7 @@
 import { defineStore } from 'pinia'
+import { doc, getDoc, setDoc } from 'firebase/firestore'
 import type { Book, BookVariant, CartItem } from '~/types'
+import { getAuthenticatedFirebaseUid, getFirebaseClient, logFirestoreError } from '~/utils/firebase'
 
 const STORAGE_KEY = 'ky_cart_items'
 const FREE_SHIPPING_THRESHOLD = 500
@@ -38,12 +40,47 @@ export const useCartStore = defineStore('cart', () => {
     Number((subtotal.value + shippingFee.value).toFixed(2))
   )
 
+  const syncCartToFirestore = (uid: string) => {
+    const fb = getFirebaseClient()
+    if (!fb?.db) return
+    setDoc(doc(fb.db, 'carts', uid), {
+      items: items.value,
+      updatedAt: new Date().toISOString()
+    }).catch((err: unknown) => logFirestoreError('carts:write', err))
+  }
+
   const persist = () => {
     if (!import.meta.client) return
     try {
       window.localStorage.setItem(STORAGE_KEY, JSON.stringify(items.value))
     } catch {
       // Depolama hatası sessizce yok sayılır
+    }
+    const uid = getAuthenticatedFirebaseUid()
+    if (uid) syncCartToFirestore(uid)
+  }
+
+  const loadFromFirestore = async (uid: string): Promise<void> => {
+    const fb = getFirebaseClient()
+    if (!fb?.db) return
+    try {
+      const snap = await getDoc(doc(fb.db, 'carts', uid))
+      if (snap.exists()) {
+        const data = snap.data() as { items?: CartItem[] }
+        if (Array.isArray(data.items) && data.items.length > 0) {
+          items.value = data.items
+          if (import.meta.client) {
+            window.localStorage.setItem(STORAGE_KEY, JSON.stringify(items.value))
+          }
+          return
+        }
+      }
+      // Firestore boşsa yereldeki sepeti buluta aktar
+      if (items.value.length > 0) {
+        syncCartToFirestore(uid)
+      }
+    } catch (err: unknown) {
+      logFirestoreError('carts:read', err)
     }
   }
 
@@ -123,6 +160,7 @@ export const useCartStore = defineStore('cart', () => {
     remainingForFreeShipping,
     total,
     hydrate,
+    loadFromFirestore,
     addItem,
     updateQuantity,
     removeItem,

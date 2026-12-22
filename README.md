@@ -4,6 +4,10 @@ Eğitim amaçlı geliştirilmiş **Nuxt 3 · Vue 3 · TypeScript · Pinia · SSR
 
 > **Etik ve Telif Notu:** Bu proje yalnızca eğitim amaçlıdır, ticari olarak kullanılmaz ve yayımlanmaz. Hedef sitenin logosu, gerçek ürün fotoğrafları ve metinleri doğrudan kopyalanmaz; örnek veriler ve yer tutucu/telifsiz görseller kullanılır.
 
+## Hedef Site ve Seçim Gerekçesi
+- **Hedef Site:** Kitapyurdu (`kitapyurdu.com`)
+- **Seçim Gerekçesi:** Türkiye'nin en bilinen ve zengin katalog yapısına sahip kitap e-ticaret sitelerinden biridir. Kategori/alt kategori filtreleme, yayınevi ve yazar sayfaları, baskı varyantları (karton kapak / ciltli), çok adımlı ödeme akışı, yorum/değerlendirme ve kampanya sayfaları sayesinde Nuxt 3 + SSR/SSG/CSR + Pinia + Atomic Design mimarisini eksiksiz uygulamaya elverişlidir.
+
 ## Kurulum ve Çalıştırma
 
 1. Bağımlılıkları yükleyin:
@@ -69,11 +73,16 @@ Eğitim amaçlı geliştirilmiş **Nuxt 3 · Vue 3 · TypeScript · Pinia · SSR
 - **Composable (`composables/`):** 6 (`useAuth`, `useCart`, `useBooks`, `useDebounce`, `useFormValidation`, `useToast`) *(alt sınır: 6)*
 - **Route Middleware (`middleware/`):** 3 (`auth`, `guest`, `cart-not-empty`) *(alt sınır: 3)*
 - **Express API (`server-api/index.ts`):** 18 GET ucu · 108 kitap · 12 kategori · 10 yayınevi · 16 yazar · 4 kampanya · 4 banner *(alt sınır: 12 uç / 100 ürün / 10 kategori / 8 marka)*
-- **Firebase:** `plugins/firebase.client.ts` + `firestore.rules` (6 koleksiyon) *(alt sınır: 4)*
+- **Firebase:** `plugins/firebase.client.ts` + `utils/firebase.ts` + `firestore.rules` — 6 koleksiyon (`users`, `carts`, `favorites`, `addresses`, `orders`, `reviews`) *(alt sınır: 4)*; giriş yapmış Firebase kullanıcılarında Firestore ile senkronize olur, misafir/demo kullanımda `localStorage` fallback çalışır.
+
+## Bilinen Eksikler ve Sınırlamalar
+- Gerçek ödeme, kargo takibi ve stok düşümü yapılmaz; satın alma adımları eğitim amaçlı simüle edilir.
+- Kitap kapakları telif kuralları gereği gerçek Kitapyurdu görselleri yerine otomatik üretilmiş SVG kitap kapaklarıdır (`public/covers/`).
+- Uzak depo (GitHub/GitLab) bağlantısı ve 3–5 dakikalık demo videosu teslim aşamasında eklenecektir.
 
 ## Ek Teslim Belgeleri
 - [AGENTS.md](./AGENTS.md) — Yapay zeka ajanı kural dosyası
-- [AI-LOG.md](./AI-LOG.md) — Yapay zeka kullanım günlüğü (15 anlamlı kayıt)
+- [AI-LOG.md](./AI-LOG.md) — Yapay zeka kullanım günlüğü (16 anlamlı kayıt)
 - [DEMO-REHBERI.md](./DEMO-REHBERI.md) — 3–5 dakikalık demo videosu (arayüz + kod) anlatım rehberi
 - [RAPOR.md](./RAPOR.md) — Kısa proje raporu (en çok 2 sayfa)
 
@@ -81,5 +90,5 @@ Eğitim amaçlı geliştirilmiş **Nuxt 3 · Vue 3 · TypeScript · Pinia · SSR
 - `npm run build` → 0 hata
 - `npm run generate` → 29 rota prerender edildi (0 hata)
 - `npm run typecheck` → 0 hata (açık `any` yok)
-- Firebase Auth + Cloud Firestore (`firestore.rules`) bağlandı ve canlı doğrulandı.
-- Git commit geçmişi → **51 anlamlı commit**.
+- Firebase Auth + Cloud Firestore (`firestore.rules` + 6 koleksiyon senkronizasyonu) bağlı; anahtar yoksa `localStorage` fallback çalışır.
+- Git commit geçmişi → **51+ anlamlı commit**.
