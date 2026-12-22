@@ -97,5 +97,7 @@ Eğitim amaçlı geliştirilmiş **Nuxt 3 · Vue 3 · TypeScript · Pinia · SSR
 - `npm run generate` → 29 rota prerender edildi (0 hata)
 - `npm run typecheck` → 0 hata (açık `any` yok)
 - Firebase Auth + Cloud Firestore (`firestore.rules` + 6 koleksiyon senkronizasyonu) bağlı; anahtar yoksa `localStorage` fallback çalışır.
-- **Bonus özellik:** Karanlık tema (Dark Mode) — üst menüden değiştirilebilir, `localStorage` ile kalıcıdır ve sistem tercihini algılar.
+- **Bonus özellikler:**
+  - Karanlık tema (Dark Mode) — üst menüden değiştirilebilir, `localStorage` ile kalıcıdır ve sistem tercihini algılar.
+  - Birim testleri (Vitest) — `npm test` → 4 dosya, 15/15 test geçti (`useFormValidation`, `cart`, `favorites`, `ui` store).
 - Git commit geçmişi → **53+ anlamlı commit** ([github.com/NurayKy/kitapyurdu-clone](https://github.com/NurayKy/kitapyurdu-clone)).
