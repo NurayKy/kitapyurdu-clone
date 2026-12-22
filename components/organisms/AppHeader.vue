@@ -8,6 +8,9 @@ const auth = useAuthStore()
 const ui = useUiStore()
 const { fetchSuggestions } = useBooks()
 
+// Navigasyon kategorileri SSR sırasında da gelsin (Atomic Design: veri çekimi organism katmanında)
+await useAsyncData('header-catalog-ref', () => catalog.fetchReferenceData())
+
 const searchQuery = ref('')
 const debouncedQuery = useDebounce(searchQuery, 250)
 const suggestions = ref<SearchSuggestionsResponse | null>(null)

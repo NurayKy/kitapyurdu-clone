@@ -1,9 +1,5 @@
 <script setup lang="ts">
-// Ana sayfa ve katalog sayfaları için temel iskelet.
-const catalog = useCatalogStore()
-
-// Navigasyon kategorileri SSR sırasında da gelsin
-await useAsyncData('layout-catalog-ref', () => catalog.fetchReferenceData())
+// Ana sayfa ve katalog sayfaları için temel iskelet (yalnızca yerleşim ve slot).
 </script>
 
 <template>
