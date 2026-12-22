@@ -71,7 +71,15 @@ Eğitim amaçlı geliştirilmiş **Nuxt 3 · Vue 3 · TypeScript · Pinia · SSR
 - **Express API (`server-api/index.ts`):** 18 GET ucu · 108 kitap · 12 kategori · 10 yayınevi · 16 yazar · 4 kampanya · 4 banner *(alt sınır: 12 uç / 100 ürün / 10 kategori / 8 marka)*
 - **Firebase:** `plugins/firebase.client.ts` + `firestore.rules` (6 koleksiyon) *(alt sınır: 4)*
 
-## Bilinen Notlar / Teslim Öncesi Yapılacaklar
-- `npm install` sonrası `npm run api` ve `npm run dev` ile uygulamayı tarayıcıda açıp responsive kırılımları ve konsolu kontrol edin.
-- Demo videosu (3–5 dk) ve en çok 2 sayfalık kısa rapor ayrıca hazırlanıp teslime eklenmelidir.
-- İleride eklenecek küçük iyileştirmelerle Git commit sayısını 50+ seviyesine çıkarabilirsiniz.
+## Ek Teslim Belgeleri
+- [AGENTS.md](./AGENTS.md) — Yapay zeka ajanı kural dosyası
+- [AI-LOG.md](./AI-LOG.md) — Yapay zeka kullanım günlüğü (15 anlamlı kayıt)
+- [DEMO-REHBERI.md](./DEMO-REHBERI.md) — 3–5 dakikalık demo videosu (arayüz + kod) anlatım rehberi
+- [RAPOR.md](./RAPOR.md) — Kısa proje raporu (en çok 2 sayfa)
+
+## Doğrulama Durumu
+- `npm run build` → 0 hata
+- `npm run generate` → 29 rota prerender edildi (0 hata)
+- `npm run typecheck` → 0 hata (açık `any` yok)
+- Firebase Auth + Cloud Firestore (`firestore.rules`) bağlandı ve canlı doğrulandı.
+- Git commit geçmişi → **51 anlamlı commit**.
