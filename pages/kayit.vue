@@ -4,6 +4,8 @@ definePageMeta({
   middleware: 'guest'
 })
 
+useHead({ title: 'Üye Ol — KitapYurdu Klon' })
+
 const { signUp, isLoading } = useAuth()
 const { errors, required, email, minLength, validateAll } = useFormValidation()
 

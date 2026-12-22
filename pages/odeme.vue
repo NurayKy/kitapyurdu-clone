@@ -4,6 +4,8 @@ definePageMeta({
   middleware: 'cart-not-empty'
 })
 
+useHead({ title: 'Ödeme — KitapYurdu Klon' })
+
 const cart = useCartStore()
 const auth = useAuthStore()
 const toast = useToast()

@@ -4,6 +4,8 @@ definePageMeta({
   middleware: 'guest'
 })
 
+useHead({ title: 'Giriş Yap — KitapYurdu Klon' })
+
 const route = useRoute()
 const { signIn, isLoading } = useAuth()
 const { errors, required, email, minLength, validateAll } = useFormValidation()

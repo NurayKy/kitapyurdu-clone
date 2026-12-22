@@ -3,6 +3,8 @@ definePageMeta({
   layout: 'checkout'
 })
 
+useHead({ title: 'Sepetim — KitapYurdu Klon' })
+
 const cart = useCartStore()
 </script>
 
