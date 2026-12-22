@@ -9,6 +9,20 @@ const handleAdd = () => {
   addToCart(book.value, 1, undefined, true)
   ui.closeQuickView()
 }
+
+const handleKeydown = (event: KeyboardEvent) => {
+  if (event.key === 'Escape' && ui.quickViewBook) {
+    ui.closeQuickView()
+  }
+}
+
+onMounted(() => {
+  window.addEventListener('keydown', handleKeydown)
+})
+
+onBeforeUnmount(() => {
+  window.removeEventListener('keydown', handleKeydown)
+})
 </script>
 
 <template>
