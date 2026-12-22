@@ -1,6 +1,20 @@
 <script setup lang="ts">
 const ui = useUiStore()
 const catalog = useCatalogStore()
+
+const handleKeydown = (event: KeyboardEvent) => {
+  if (event.key === 'Escape' && ui.isMobileMenuOpen) {
+    ui.closeMobileMenu()
+  }
+}
+
+onMounted(() => {
+  window.addEventListener('keydown', handleKeydown)
+})
+
+onBeforeUnmount(() => {
+  window.removeEventListener('keydown', handleKeydown)
+})
 </script>
 
 <template>
