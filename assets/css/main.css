@@ -52,6 +52,22 @@
   --container-max: 1240px;
 }
 
+[data-theme='dark'] {
+  --color-primary-light: #3b2619;
+  --color-bg: #121212;
+  --color-surface: #1e1e1e;
+  --color-border: #333333;
+  --color-border-strong: #4a4a4a;
+  --color-text: #f0f0f0;
+  --color-text-muted: #b3b3b3;
+  --color-text-light: #8a8a8a;
+  --color-header-dark: #0a0a0a;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.45);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.6);
+  color-scheme: dark;
+}
+
 *,
 *::before,
 *::after {

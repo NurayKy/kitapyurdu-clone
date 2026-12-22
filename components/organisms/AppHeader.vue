@@ -125,6 +125,16 @@ const hasSuggestions = computed(() => {
         </div>
 
         <div class="app-header__actions">
+          <button
+            type="button"
+            class="header-action header-action--theme"
+            :aria-label="ui.isDark ? 'Açık temaya geç' : 'Karanlık temaya geç'"
+            :title="ui.isDark ? 'Açık tema' : 'Karanlık tema'"
+            @click="ui.toggleTheme()"
+          >
+            <BaseIcon :name="ui.isDark ? 'sun' : 'moon'" :size="19" />
+          </button>
+
           <NuxtLink to="/hesabim/favorilerim" class="header-action">
             <BaseIcon name="heart" :size="20" />
             <span class="header-action__label">Favoriler</span>
@@ -345,7 +355,7 @@ const hasSuggestions = computed(() => {
 }
 
 .app-header__nav {
-  background-color: #ffffff;
+  background-color: var(--color-surface);
   border-top: 1px solid var(--color-border);
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
 }

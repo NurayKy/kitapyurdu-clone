@@ -9,6 +9,32 @@ export const useUiStore = defineStore('ui', () => {
   const authModalTab = ref<'login' | 'register'>('login')
   const quickViewBook = ref<Book | null>(null)
   const toasts = ref<ToastNotification[]>([])
+  const isDark = ref(false)
+
+  const applyTheme = (dark: boolean) => {
+    isDark.value = dark
+    if (import.meta.client) {
+      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light')
+      localStorage.setItem('ky-theme', dark ? 'dark' : 'light')
+    }
+  }
+
+  const toggleTheme = () => {
+    applyTheme(!isDark.value)
+  }
+
+  const hydrateTheme = () => {
+    if (!import.meta.client) return
+    const saved = localStorage.getItem('ky-theme')
+    if (saved === 'dark') {
+      applyTheme(true)
+    } else if (saved === 'light') {
+      applyTheme(false)
+    } else {
+      const prefersDark = window.matchMedia?.('(prefers-color-scheme: dark)').matches ?? false
+      applyTheme(prefersDark)
+    }
+  }
 
   const openMiniCart = () => {
     isMiniCartOpen.value = true
@@ -77,6 +103,9 @@ export const useUiStore = defineStore('ui', () => {
     authModalTab,
     quickViewBook,
     toasts,
+    isDark,
+    toggleTheme,
+    hydrateTheme,
     openMiniCart,
     closeMiniCart,
     openMobileMenu,

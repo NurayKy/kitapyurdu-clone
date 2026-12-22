@@ -83,7 +83,8 @@ Eğitim amaçlı geliştirilmiş **Nuxt 3 · Vue 3 · TypeScript · Pinia · SSR
 ## Bilinen Eksikler ve Sınırlamalar
 - Gerçek ödeme, kargo takibi ve stok düşümü yapılmaz; satın alma adımları eğitim amaçlı simüle edilir.
 - Kitap kapakları telif kuralları gereği gerçek Kitapyurdu görselleri yerine otomatik üretilmiş SVG kitap kapaklarıdır (`public/covers/`).
-- Uzak depo (GitHub/GitLab) bağlantısı ve 3–5 dakikalık demo videosu teslim aşamasında eklenecektir.
+- Uzak depo bağlantısı: [github.com/NurayKy/kitapyurdu-clone](https://github.com/NurayKy/kitapyurdu-clone)
+- 3–5 dakikalık demo videosu teslim aşamasında eklenecektir ([DEMO-REHBERI.md](./DEMO-REHBERI.md) hazır).
 
 ## Ek Teslim Belgeleri
 - [AGENTS.md](./AGENTS.md) — Yapay zeka ajanı kural dosyası
@@ -96,4 +97,5 @@ Eğitim amaçlı geliştirilmiş **Nuxt 3 · Vue 3 · TypeScript · Pinia · SSR
 - `npm run generate` → 29 rota prerender edildi (0 hata)
 - `npm run typecheck` → 0 hata (açık `any` yok)
 - Firebase Auth + Cloud Firestore (`firestore.rules` + 6 koleksiyon senkronizasyonu) bağlı; anahtar yoksa `localStorage` fallback çalışır.
-- Git commit geçmişi → **51+ anlamlı commit**.
+- **Bonus özellik:** Karanlık tema (Dark Mode) — üst menüden değiştirilebilir, `localStorage` ile kalıcıdır ve sistem tercihini algılar.
+- Git commit geçmişi → **53+ anlamlı commit** ([github.com/NurayKy/kitapyurdu-clone](https://github.com/NurayKy/kitapyurdu-clone)).
