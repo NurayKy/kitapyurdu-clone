@@ -140,8 +140,8 @@ onBeforeUnmount(() => {
   height: 2.25rem;
   border-radius: 50%;
   border: none;
-  background-color: rgba(255, 255, 255, 0.9);
-  color: var(--color-text);
+  background-color: rgba(255, 255, 255, 0.92);
+  color: #1f2937;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
