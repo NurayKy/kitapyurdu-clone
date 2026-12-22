@@ -150,6 +150,16 @@ export const useCartStore = defineStore('cart', () => {
     persist()
   }
 
+  const resetLocal = () => {
+    items.value = []
+    if (!import.meta.client) return
+    try {
+      window.localStorage.removeItem(STORAGE_KEY)
+    } catch {
+      // Yok say
+    }
+  }
+
   return {
     items,
     itemCount,
@@ -164,6 +174,7 @@ export const useCartStore = defineStore('cart', () => {
     addItem,
     updateQuantity,
     removeItem,
-    clear
+    clear,
+    resetLocal
   }
 })

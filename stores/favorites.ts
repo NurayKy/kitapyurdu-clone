@@ -85,6 +85,16 @@ export const useFavoritesStore = defineStore('favorites', () => {
     persist()
   }
 
+  const resetLocal = () => {
+    bookIds.value = []
+    if (!import.meta.client) return
+    try {
+      window.localStorage.removeItem(STORAGE_KEY)
+    } catch {
+      // Yok say
+    }
+  }
+
   return {
     bookIds,
     count,
@@ -92,6 +102,7 @@ export const useFavoritesStore = defineStore('favorites', () => {
     hydrate,
     loadFromFirestore,
     toggle,
-    remove
+    remove,
+    resetLocal
   }
 })

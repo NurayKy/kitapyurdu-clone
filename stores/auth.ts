@@ -182,7 +182,15 @@ export const useAuthStore = defineStore('auth', () => {
       await signOut(fb.auth)
     }
     user.value = null
+    addresses.value = []
+    orders.value = []
+    reviews.value = []
     saveLocal(USER_KEY, null)
+    saveLocal(ADDRESSES_KEY, [])
+    saveLocal(ORDERS_KEY, [])
+    saveLocal(REVIEWS_KEY, [])
+    useCartStore().resetLocal()
+    useFavoritesStore().resetLocal()
   }
 
   const updateUserProfile = (patch: Partial<Pick<UserProfile, 'displayName' | 'phone'>>) => {
