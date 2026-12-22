@@ -16,6 +16,20 @@ watch(() => ui.authModalTab, () => {
   submitError.value = ''
 })
 
+const handleKeydown = (event: KeyboardEvent) => {
+  if (event.key === 'Escape' && ui.isAuthModalOpen) {
+    ui.closeAuthModal()
+  }
+}
+
+onMounted(() => {
+  window.addEventListener('keydown', handleKeydown)
+})
+
+onBeforeUnmount(() => {
+  window.removeEventListener('keydown', handleKeydown)
+})
+
 const handleSubmit = async () => {
   submitError.value = ''
   const checks = isLoginTab.value
